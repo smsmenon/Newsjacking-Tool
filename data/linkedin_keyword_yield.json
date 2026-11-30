@@ -1,164 +1,164 @@
 {
   "Carolyn Healey": {
-    "fetched": 900,
-    "qualified": 29,
-    "runs": 9,
-    "tiered": 66
+    "fetched": 1000,
+    "qualified": 32,
+    "runs": 10,
+    "tiered": 72
   },
   "Daniel Stanton, DBA": {
-    "fetched": 900,
+    "fetched": 1000,
     "qualified": 1,
-    "runs": 9,
-    "tiered": 14
+    "runs": 10,
+    "tiered": 15
   },
   "Jeff Winter ": {
-    "fetched": 900,
-    "qualified": 7,
-    "runs": 9,
-    "tiered": 52
+    "fetched": 1000,
+    "qualified": 8,
+    "runs": 10,
+    "tiered": 59
   },
   "Kai Hoberg": {
-    "fetched": 900,
+    "fetched": 1000,
     "qualified": 0,
-    "runs": 9,
+    "runs": 10,
     "tiered": 1
   },
   "Knut Alicke": {
-    "fetched": 800,
+    "fetched": 900,
     "qualified": 2,
-    "runs": 8,
-    "tiered": 13
+    "runs": 9,
+    "tiered": 14
   },
   "Liz Young": {
-    "fetched": 800,
+    "fetched": 900,
     "qualified": 0,
-    "runs": 8,
+    "runs": 9,
     "tiered": 1
   },
   "Lora Cecere": {
-    "fetched": 800,
+    "fetched": 900,
     "qualified": 0,
-    "runs": 8,
+    "runs": 9,
     "tiered": 9
   },
   "Michael Schank": {
-    "fetched": 893,
+    "fetched": 992,
     "qualified": 1,
-    "runs": 9,
+    "runs": 10,
     "tiered": 1
   },
   "SEARCH:AI agents supply chain": {
-    "fetched": 76,
-    "qualified": 0,
-    "runs": 8,
-    "tiered": 8
-  },
-  "SEARCH:AI supply chain planning": {
-    "fetched": 53,
-    "qualified": 0,
-    "runs": 8,
-    "tiered": 1
-  },
-  "SEARCH:ERP data quality": {
-    "fetched": 52,
-    "qualified": 0,
-    "runs": 8,
-    "tiered": 1
-  },
-  "SEARCH:S&OP process": {
-    "fetched": 90,
-    "qualified": 1,
-    "runs": 9,
-    "tiered": 7
-  },
-  "SEARCH:critical minerals supply chain": {
-    "fetched": 90,
-    "qualified": 0,
-    "runs": 9,
-    "tiered": 0
-  },
-  "SEARCH:demand forecast accuracy": {
-    "fetched": 65,
-    "qualified": 0,
-    "runs": 8,
-    "tiered": 7
-  },
-  "SEARCH:export controls supply chain": {
-    "fetched": 61,
-    "qualified": 1,
-    "runs": 7,
-    "tiered": 1
-  },
-  "SEARCH:freight capacity": {
-    "fetched": 80,
-    "qualified": 0,
-    "runs": 8,
-    "tiered": 0
-  },
-  "SEARCH:geopolitical risk supply chain": {
-    "fetched": 81,
-    "qualified": 0,
-    "runs": 9,
-    "tiered": 1
-  },
-  "SEARCH:inventory visibility": {
-    "fetched": 90,
-    "qualified": 0,
-    "runs": 9,
-    "tiered": 0
-  },
-  "SEARCH:landed cost visibility": {
-    "fetched": 53,
-    "qualified": 0,
-    "runs": 9,
-    "tiered": 0
-  },
-  "SEARCH:nearshoring manufacturing": {
-    "fetched": 70,
-    "qualified": 0,
-    "runs": 7,
-    "tiered": 0
-  },
-  "SEARCH:port congestion": {
-    "fetched": 79,
-    "qualified": 0,
-    "runs": 8,
-    "tiered": 0
-  },
-  "SEARCH:sanctions supply chain": {
     "fetched": 86,
     "qualified": 0,
     "runs": 9,
-    "tiered": 1
+    "tiered": 10
   },
-  "SEARCH:shipping chokepoint": {
-    "fetched": 90,
+  "SEARCH:AI supply chain planning": {
+    "fetched": 60,
     "qualified": 0,
     "runs": 9,
     "tiered": 2
   },
-  "SEARCH:single source supplier risk": {
-    "fetched": 9,
+  "SEARCH:ERP data quality": {
+    "fetched": 57,
     "qualified": 0,
-    "runs": 6,
+    "runs": 9,
     "tiered": 1
   },
-  "SEARCH:supplier financial health": {
+  "SEARCH:S&OP process": {
+    "fetched": 100,
+    "qualified": 1,
+    "runs": 10,
+    "tiered": 8
+  },
+  "SEARCH:critical minerals supply chain": {
+    "fetched": 100,
+    "qualified": 0,
+    "runs": 10,
+    "tiered": 0
+  },
+  "SEARCH:demand forecast accuracy": {
+    "fetched": 75,
+    "qualified": 0,
+    "runs": 9,
+    "tiered": 7
+  },
+  "SEARCH:export controls supply chain": {
+    "fetched": 71,
+    "qualified": 1,
+    "runs": 8,
+    "tiered": 1
+  },
+  "SEARCH:freight capacity": {
+    "fetched": 90,
+    "qualified": 0,
+    "runs": 9,
+    "tiered": 0
+  },
+  "SEARCH:geopolitical risk supply chain": {
+    "fetched": 91,
+    "qualified": 0,
+    "runs": 10,
+    "tiered": 1
+  },
+  "SEARCH:inventory visibility": {
+    "fetched": 100,
+    "qualified": 0,
+    "runs": 10,
+    "tiered": 0
+  },
+  "SEARCH:landed cost visibility": {
+    "fetched": 61,
+    "qualified": 0,
+    "runs": 10,
+    "tiered": 0
+  },
+  "SEARCH:nearshoring manufacturing": {
     "fetched": 80,
     "qualified": 0,
     "runs": 8,
+    "tiered": 0
+  },
+  "SEARCH:port congestion": {
+    "fetched": 89,
+    "qualified": 0,
+    "runs": 9,
+    "tiered": 0
+  },
+  "SEARCH:sanctions supply chain": {
+    "fetched": 94,
+    "qualified": 0,
+    "runs": 10,
+    "tiered": 1
+  },
+  "SEARCH:shipping chokepoint": {
+    "fetched": 100,
+    "qualified": 0,
+    "runs": 10,
     "tiered": 2
   },
-  "SEARCH:supplier risk management": {
+  "SEARCH:single source supplier risk": {
+    "fetched": 11,
+    "qualified": 0,
+    "runs": 7,
+    "tiered": 2
+  },
+  "SEARCH:supplier financial health": {
     "fetched": 90,
     "qualified": 0,
     "runs": 9,
     "tiered": 3
   },
+  "SEARCH:supplier risk management": {
+    "fetched": 100,
+    "qualified": 0,
+    "runs": 10,
+    "tiered": 4
+  },
   "SEARCH:supply chain AI pilot": {
-    "fetched": 18,
+    "fetched": 21,
     "qualified": 3,
-    "runs": 7,
+    "runs": 8,
     "tiered": 3
   },
   "SEARCH:supply chain decoupling": {
@@ -168,51 +168,51 @@
     "tiered": 0
   },
   "SEARCH:supply chain resilience": {
-    "fetched": 79,
+    "fetched": 89,
     "qualified": 0,
-    "runs": 8,
+    "runs": 9,
     "tiered": 0
   },
   "SEARCH:supply chain volatility": {
-    "fetched": 80,
+    "fetched": 90,
     "qualified": 0,
-    "runs": 8,
+    "runs": 9,
     "tiered": 1
   },
   "SEARCH:tariff supply chain": {
+    "fetched": 100,
+    "qualified": 0,
+    "runs": 10,
+    "tiered": 3
+  },
+  "SEARCH:trade war supply chain": {
+    "fetched": 15,
+    "qualified": 0,
+    "runs": 7,
+    "tiered": 0
+  },
+  "SEARCH:working capital inventory": {
     "fetched": 90,
     "qualified": 0,
     "runs": 9,
     "tiered": 3
   },
-  "SEARCH:trade war supply chain": {
-    "fetched": 14,
-    "qualified": 0,
-    "runs": 6,
-    "tiered": 0
-  },
-  "SEARCH:working capital inventory": {
-    "fetched": 80,
-    "qualified": 0,
-    "runs": 8,
-    "tiered": 2
-  },
   "Sanjay Brahmawar": {
-    "fetched": 801,
+    "fetched": 890,
     "qualified": 1,
-    "runs": 9,
+    "runs": 10,
     "tiered": 3
   },
   "Scott Luton": {
-    "fetched": 900,
+    "fetched": 1000,
     "qualified": 0,
-    "runs": 9,
+    "runs": 10,
     "tiered": 23
   },
   "Yossi Sheffi": {
-    "fetched": 800,
+    "fetched": 900,
     "qualified": 0,
-    "runs": 8,
+    "runs": 9,
     "tiered": 0
   }
 }
