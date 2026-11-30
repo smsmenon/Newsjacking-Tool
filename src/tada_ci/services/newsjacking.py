@@ -139,12 +139,14 @@ def _build_html(website_articles: list[dict], linkedin_groups: list[dict],
             f'<a href="{_post_link(p)}" style="color:#475569;text-decoration:underline;">Post {i}</a>'
             for i, p in enumerate(posts, start=1)
         )
-        label = f"Raised in {count} posts:" if count > 1 else "Post:"
+        # The links already read "Post 1", "Post 2", so a "Post:" label in front of a single
+        # one rendered as "Post: Post 1". Only the multi-post case needs words.
+        label = f"Raised in {count} posts: " if count > 1 else ""
 
         return f"""
         <div style="margin-bottom:26px;padding-bottom:26px;border-bottom:1px solid #e2e8f0;">
           <p style="margin:0 0 6px;font-size:15px;font-weight:600;color:#0f172a;line-height:1.4;">{index}. {_clean_title(group.get('label','LinkedIn post'))}</p>
-          <p style="margin:0 0 8px;font-size:12px;color:#94a3b8;">{label} {links}</p>
+          <p style="margin:0 0 8px;font-size:12px;color:#94a3b8;">{label}{links}</p>
           <p style="margin:0;font-size:13px;color:#475569;line-height:1.6;"><strong>TADA's POV:</strong> {group.get('pov','')}</p>
         </div>"""
 
@@ -264,12 +266,14 @@ def run_newsjacking(root: Path, to_email: str, hours_window: int | None = None) 
     # Competitor tracking reuses the articles the website pipeline already fetched, so the
     # trade-press half of it costs no extra requests.
     competitor_seen_pending: list[str] = []
+    competitor_verdicts: list[dict] = []
     try:
         competitor_items = run_competitor_watch(
             root,
             trade_articles=website_result.get("all_candidates") or website_articles,
             hours_window=24,
             seen_sink=competitor_seen_pending,
+            verdict_sink=competitor_verdicts,
         )
         competitor_items = [c for c in competitor_items if c.get("url") not in already_sent]
     except Exception as exc:
@@ -289,6 +293,7 @@ def run_newsjacking(root: Path, to_email: str, hours_window: int | None = None) 
         website_result=website_result,
         linkedin_result=linkedin_result,
         competitor_items=competitor_items,
+        competitor_verdicts=competitor_verdicts,
         emailed_website=website_articles,
         emailed_linkedin=groups,
     )

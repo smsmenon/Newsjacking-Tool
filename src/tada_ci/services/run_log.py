@@ -60,6 +60,7 @@ def write_run_log(
     website_result: dict,
     linkedin_result: dict,
     competitor_items: list[dict],
+    competitor_verdicts: list[dict] | None = None,
     emailed_website: list[dict],
     emailed_linkedin: list[dict],
 ) -> Path | None:
@@ -103,6 +104,8 @@ def write_run_log(
                 ],
             },
             "competitors": competitor_items,
+            # Every candidate classified this run, kept or dropped, with the reason.
+            "competitor_verdicts": competitor_verdicts or [],
         }
 
         directory = _runs_dir(root)

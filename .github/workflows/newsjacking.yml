@@ -61,11 +61,12 @@ jobs:
           # A manual run can collect and log without mailing anyone.
           SEND_EMAIL: ${{ github.event.inputs.send_email || 'true' }}
         run: |
-          # Two crons fire daily; only the one that lands on 08:00 in Chicago does the work.
-          # A manual run always proceeds, whatever the hour.
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=America/Chicago date +%H)" != "08" ]; then
-            echo "Local time in Chicago is $(TZ=America/Chicago date +%H:%M), not 08:00 — this is the off-season cron. Skipping."
-            exit 0
+          # Two crons fire each weekday; only the one that MEANS 08:00 in Chicago does the
+          # work. Decide that from which cron fired, never from the current clock: GitHub's
+          # scheduler lags, and on 30 Nov the 13:00 cron started at 14:27 UTC — 08:27 in
+          # Chicago — so an hour check saw "08" for both and mailed the digest twice.
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/is_todays_run.py "${{ github.event.schedule }}" || exit 0
           fi
           python -m tada_ci.run_newsjacking
 

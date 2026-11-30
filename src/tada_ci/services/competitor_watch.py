@@ -390,7 +390,8 @@ OVERLAP: [true/false — true if they claim something TADA also claims]"""
 
 def run_competitor_watch(root: Path, trade_articles: list[dict] | None = None,
                          hours_window: int = 24,
-                         seen_sink: list[str] | None = None) -> list[dict]:
+                         seen_sink: list[str] | None = None,
+                         verdict_sink: list[dict] | None = None) -> list[dict]:
     """Collect, classify, cap. Returns the items for the digest's competitor section.
 
     Pass `seen_sink` to defer recording: the candidate URLs are appended to it instead of
@@ -434,6 +435,18 @@ def run_competitor_watch(root: Path, trade_articles: list[dict] | None = None,
         if not competitor:
             continue
         verdict = classify(item, competitor, reference_docs)
+        if verdict_sink is not None:
+            # Record every verdict, not just the keepers. With only the keepers logged, a
+            # digest with no competitor section is indistinguishable from one where nothing
+            # was collected — the verdicts had to be reproduced by re-running classification.
+            verdict_sink.append({
+                "competitor": item.get("competitor"),
+                "title": item.get("title"),
+                "url": item.get("url"),
+                "include": bool(verdict.get("include")),
+                "category": verdict.get("category", ""),
+                "why": verdict.get("why", ""),
+            })
         if verdict.get("include"):
             kept.append(verdict)
 
