@@ -18,16 +18,22 @@ from zoneinfo import ZoneInfo
 
 CHICAGO = ZoneInfo("America/Chicago")
 
+# Both crons sit at 13 past rather than on the hour. GitHub's shared scheduler is busiest at
+# :00, when everyone's hourly jobs queue at once; on 30 Nov that cost 87 minutes. An odd
+# minute is not a guarantee — the scheduler is best-effort either way — but it misses the
+# worst of the crush. Must match the cron minute in .github/workflows/newsjacking.yml.
+RUN_MINUTE = 13
+
 
 def wanted_utc_hour(on: datetime | None = None) -> int:
-    """The UTC hour that is 08:00 in Chicago on that date — 14 on CST, 13 on CDT."""
+    """The UTC hour holding 08:13 Chicago on that date — 14 on CST, 13 on CDT."""
     today = (on or datetime.now(CHICAGO)).date()
-    target = datetime.combine(today, time(8), tzinfo=CHICAGO)
+    target = datetime.combine(today, time(8, RUN_MINUTE), tzinfo=CHICAGO)
     return target.astimezone(timezone.utc).hour
 
 
 def should_run(fired_cron: str, on: datetime | None = None) -> bool:
-    return fired_cron.strip() == f"0 {wanted_utc_hour(on)} * * 1-5"
+    return fired_cron.strip() == f"{RUN_MINUTE} {wanted_utc_hour(on)} * * 1-5"
 
 
 if __name__ == "__main__":

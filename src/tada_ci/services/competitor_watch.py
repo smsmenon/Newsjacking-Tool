@@ -342,6 +342,11 @@ INCLUDE only if it is one of:
 - a C-suite or head-of-product change
 - a public position on a theme TADA owns: system of action, autonomous execution, AI agents
   in planning, or execution versus visibility
+- a security incident at the competitor itself: a breach, intrusion, source-code or token
+  compromise, ransomware, a customer-data exposure, or a critical vulnerability in their
+  product. Keep these whatever product line they touch — a planning vendor's own breach is
+  a supply-chain-software risk story, and buyers raise it in deals. Routine patch notes and
+  generic advisories that merely mention them are not incidents.
 - anything named in this competitor's ALWAYS KEEP list
 
 SKIP everything else, including: other blog posts and thought leadership, job postings,
@@ -353,7 +358,7 @@ attribute it to this competitor — do not treat the platform as the subject.
 
 Answer with ONLY these labelled lines:
 INCLUDE: [true/false]
-CATEGORY: [launch | customer | partnership | funding | analyst | people | positioning | other]
+CATEGORY: [launch | customer | partnership | funding | analyst | people | positioning | security | other]
 WHAT: [one sentence, paraphrased, no copied article text]
 WHY: [one line on why it matters for TADA]
 ANGLE: [one line content angle, or NONE if there is no real one]

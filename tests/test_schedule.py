@@ -13,7 +13,8 @@ CHI = ZoneInfo("America/Chicago")
 text = open(".github/workflows/newsjacking.yml", encoding="utf-8").read()
 crons = re.findall(r'- cron: "([^"]+)"', text)
 print("crons:", crons)
-assert crons == ["0 13 * * 1-5", "0 14 * * 1-5"], crons
+assert crons == ["13 13 * * 1-5", "13 14 * * 1-5"], crons
+RUN_MINUTE = 13
 
 # Walk a full year. Collect the moment each run actually fires, in Chicago terms.
 runs = []
@@ -21,10 +22,11 @@ day = datetime.date(2026, 1, 1)
 while day < datetime.date(2027, 1, 1):
     if day.weekday() < 5:  # cron "1-5"
         fired = [
-            datetime.datetime(day.year, day.month, day.day, h, tzinfo=datetime.timezone.utc)
+            datetime.datetime(day.year, day.month, day.day, h, RUN_MINUTE,
+                              tzinfo=datetime.timezone.utc)
             for h in (13, 14)
         ]
-        # The guard in the workflow keeps only the one that is 08:00 in Chicago.
+        # The guard in the workflow keeps only the one that is 08:xx in Chicago.
         kept = [t for t in fired if t.astimezone(CHI).hour == 8]
         assert len(kept) == 1, f"{day}: {len(kept)} runs survived the guard"
         runs.append(kept[0])

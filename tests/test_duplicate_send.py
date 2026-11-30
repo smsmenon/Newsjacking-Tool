@@ -11,11 +11,18 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 
-from is_todays_run import should_run, wanted_utc_hour  # noqa: E402
+from is_todays_run import RUN_MINUTE, should_run, wanted_utc_hour  # noqa: E402
 
 CHI = ZoneInfo("America/Chicago")
-SUMMER = "0 13 * * 1-5"
-WINTER = "0 14 * * 1-5"
+SUMMER = f"{RUN_MINUTE} 13 * * 1-5"
+WINTER = f"{RUN_MINUTE} 14 * * 1-5"
+
+# The guard and the workflow must agree on the minute, or every scheduled run is skipped.
+_WORKFLOW = (os.path.join(os.path.dirname(__file__), "..", ".github", "workflows",
+                          "newsjacking.yml"))
+_yaml = open(_WORKFLOW, encoding="utf-8").read()
+for _cron in (SUMMER, WINTER):
+    assert f'- cron: "{_cron}"' in _yaml, f"workflow is missing cron {_cron!r}"
 
 # Winter (CST): the 14:00 cron is the real one.
 nov30 = datetime(2026, 11, 30, 8, 0, tzinfo=CHI)
