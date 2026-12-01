@@ -1,54 +1,44 @@
-"""Does every weekday run's lookback reach exactly back to the previous run?
+"""Does each weekday's lookback reach exactly back to the previous digest?
 
 No gap (a story published in between is missed) and no overlap (it gets re-reported).
+Which cron actually sends is tests/test_duplicate_send.py's job; this one assumes the
+digest goes out at 08:13 Chicago and checks the window maths around that.
 """
 import datetime
-import re
+import os
+import sys
 from zoneinfo import ZoneInfo
 
-from tada_ci.services.time_filter import _WINDOW_BY_WEEKDAY, _DEFAULT_WINDOW_HOURS
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
+
+from is_todays_run import SEND_AT  # noqa: E402
+from tada_ci.services.time_filter import _DEFAULT_WINDOW_HOURS, _WINDOW_BY_WEEKDAY  # noqa: E402
 
 CHI = ZoneInfo("America/Chicago")
 
-text = open(".github/workflows/newsjacking.yml", encoding="utf-8").read()
-crons = re.findall(r'- cron: "([^"]+)"', text)
-print("crons:", crons)
-assert crons == ["13 13 * * 1-5", "13 14 * * 1-5"], crons
-RUN_MINUTE = 13
-
-# Walk a full year. Collect the moment each run actually fires, in Chicago terms.
-runs = []
+# When the digest goes out on each weekday of 2026.
+sends = []
 day = datetime.date(2026, 1, 1)
 while day < datetime.date(2027, 1, 1):
-    if day.weekday() < 5:  # cron "1-5"
-        fired = [
-            datetime.datetime(day.year, day.month, day.day, h, RUN_MINUTE,
-                              tzinfo=datetime.timezone.utc)
-            for h in (13, 14)
-        ]
-        # The guard in the workflow keeps only the one that is 08:xx in Chicago.
-        kept = [t for t in fired if t.astimezone(CHI).hour == 8]
-        assert len(kept) == 1, f"{day}: {len(kept)} runs survived the guard"
-        runs.append(kept[0])
+    if day.weekday() < 5:
+        sends.append(datetime.datetime.combine(day, SEND_AT, tzinfo=CHI))
     day += datetime.timedelta(days=1)
-
-print(f"{len(runs)} runs in 2026 (weekdays only)")
+print(f"{len(sends)} weekday digests in 2026")
 
 names = ["Mon", "Tue", "Wed", "Thu", "Fri"]
-for prev, cur in zip(runs, runs[1:]):
-    weekday = cur.astimezone(CHI).weekday()
+for prev, cur in zip(sends, sends[1:]):
+    weekday = cur.weekday()
     window = _WINDOW_BY_WEEKDAY.get(weekday, _DEFAULT_WINDOW_HOURS)
     cutoff = cur - datetime.timedelta(hours=window)
     drift = (cutoff - prev).total_seconds() / 3600
-    # A DST changeover shifts the wall clock by an hour; anything larger is a real gap.
+    # A DST changeover shifts the wall clock an hour; more than that is a real gap.
     assert abs(drift) <= 1, (
-        f"{names[weekday]} {cur.astimezone(CHI):%Y-%m-%d}: {window}h window reaches "
-        f"{cutoff:%a %H:%M} but the previous run was {prev:%a %H:%M} ({drift:+.0f}h off)"
-    )
+        f"{names[weekday]} {cur:%Y-%m-%d}: the {window}h window reaches {cutoff:%a %H:%M} "
+        f"but the previous digest was {prev:%a %H:%M} ({drift:+.0f}h off)")
 
-# Spot-check the shape the user asked for.
-mon = next(r for r in runs if r.astimezone(CHI).weekday() == 0)
-assert _WINDOW_BY_WEEKDAY[0] == 72
-print(f"Monday {mon.astimezone(CHI):%Y-%m-%d %H:%M %Z} covers back to "
-      f"{(mon - datetime.timedelta(hours=72)).astimezone(CHI):%a %d %b %H:%M}")
+mon = next(s for s in sends if s.weekday() == 0)
+assert _WINDOW_BY_WEEKDAY[0] == 72, "Monday must reach back past the weekend"
+print(f"Monday {mon:%Y-%m-%d %H:%M %Z} covers back to "
+      f"{(mon - datetime.timedelta(hours=72)):%a %d %b %H:%M}")
 print("OK: no gaps, no overlaps, all year")

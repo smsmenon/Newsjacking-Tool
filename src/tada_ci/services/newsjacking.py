@@ -31,6 +31,27 @@ _SSL_CTX.check_hostname = False
 _SSL_CTX.verify_mode = ssl.CERT_NONE
 
 
+def _record_send_date(root: Path) -> None:
+    """Note that a digest went out today, in Chicago terms.
+
+    scripts/is_todays_run.py reads this: each weekday has several crons so that a dropped or
+    badly delayed one cannot silence the digest, and this marker is what stops the others
+    sending a second copy. Written only after a successful send — never on a dry run or a
+    failed one, which must leave the day still open.
+    """
+    try:
+        from zoneinfo import ZoneInfo
+        path = root / "data" / "last_sent_date.txt"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        today = datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
+        path.write_text(today, encoding="utf-8")
+        log.info("Recorded send date %s", today)
+    except Exception as exc:
+        # A missing marker means a later cron may send a duplicate; a crash here would lose
+        # the whole run after the mail already went. The duplicate is the lesser failure.
+        log.warning("Could not record send date: %s", exc)
+
+
 def _post_url(item: dict) -> str:
     """Stable identity for a LinkedIn post. Falls back to the urn so posts without a
     resolved permalink still dedupe against each other instead of colliding on a shared
@@ -300,6 +321,7 @@ def run_newsjacking(root: Path, to_email: str, hours_window: int | None = None) 
 
     # Only remember what actually went out — a failed send must not suppress tomorrow's run.
     if send_result.get("success"):
+        _record_send_date(root)
         record_competitors_seen(root, competitor_seen_pending)
         record_sent_urls(
             root,
