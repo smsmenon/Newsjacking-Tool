@@ -203,7 +203,7 @@ def _shell(eyebrow: str, heading: str, body: str) -> str:
 </body></html>"""
 
 
-def _send_via_resend(subject: str, html_body: str, to_email: str,
+def _send_via_resend(subject: str, html_body: str, to_email: str | list[str],
                      sender_name: str = "Newsjacking Articles") -> dict[str, Any]:
     # A dry run still collects, scores and writes the run log — useful for checking which
     # sources survive a move to new infrastructure without mailing anyone the result.
@@ -216,9 +216,17 @@ def _send_via_resend(subject: str, html_body: str, to_email: str,
         return {"success": False, "error": "RESEND_API_KEY not configured"}
     from_addr = os.environ.get("RESEND_FROM", "onboarding@resend.dev")
 
+    # One message addressed to everyone, not one message each: a single Resend call with
+    # several addresses in `to` puts them all on the same email, so replies keep the thread
+    # together and nobody wonders whether the others got it.
+    recipients = [to_email] if isinstance(to_email, str) else list(to_email)
+    recipients = [r.strip() for r in recipients if r and r.strip()]
+    if not recipients:
+        return {"success": False, "error": "no recipients configured"}
+
     payload = json.dumps({
         "from": f"{sender_name} <{from_addr}>",
-        "to": [to_email],
+        "to": recipients,
         "subject": subject,
         "html": html_body,
     }).encode()
@@ -241,12 +249,16 @@ def _send_via_resend(subject: str, html_body: str, to_email: str,
         return {"success": False, "error": str(exc)}
 
 
-def run_newsjacking(root: Path, to_email: str, hours_window: int | None = None) -> dict[str, Any]:
-    """The full daily job: run both pipelines, build the email, send it via Resend.
+def run_newsjacking(root: Path, to_email: str | list[str],
+                    hours_window: int | None = None) -> dict[str, Any]:
+    """The full job: run both pipelines, build the email, send it via Resend.
 
-    `hours_window` defaults to the weekday-aware window (72h on Monday so it reaches back to
-    Friday's run, 24h otherwise). It is resolved to a concrete number here so the website and
-    LinkedIn halves always cover the same period.
+    `to_email` may be one address or several; several go on one message rather than one
+    message each.
+
+    `hours_window` defaults to the edition-aware window (72h on Thursday, back to Monday's
+    edition; 96h on Monday, back to Thursday's). It is resolved to a concrete number here so
+    the website and LinkedIn halves always cover the same period.
     """
     hours_window = get_window_hours(hours_window)
     website_result = run_discovery_pipeline(root=root, hours_window=hours_window)

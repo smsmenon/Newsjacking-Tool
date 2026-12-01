@@ -59,6 +59,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           RESEND_FROM: ${{ secrets.RESEND_FROM }}
+          # Comma-separated. A secret rather than source, because this repository is public
+          # and a committed address cannot be unpublished.
+          NEWSJACKING_TO: ${{ secrets.NEWSJACKING_TO }}
           LINKDAPI_API_KEY: ${{ secrets.LINKDAPI_API_KEY }}
           PYTHONPATH: src
           PYTHONIOENCODING: utf-8
