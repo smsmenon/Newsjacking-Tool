@@ -17,6 +17,11 @@ from __future__ import annotations
 import logging
 import os
 import time
+
+# Ceiling, not a target: the gate walks candidates in score order and stops once this many
+# pass, so a thin day still sends only what cleared. Raised from 3 because on a strong day
+# the fourth and fifth were being dropped unexamined, while the usual yield is 0-3.
+MAX_WEBSITE_ARTICLES = 5
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from typing import Any
@@ -657,7 +662,7 @@ def run_discovery_pipeline(root: Any = None, sources: list[dict] | None = None, 
     # 11b. Gate candidates against the written SOURCE SELECTION CRITERIA
     # (redundant status-updates, no-claim announcements, wrong audience, etc.) —
     # this makes the reference-doc criteria an actual filter, not just prompt flavor.
-    # Walk top10 in score order, keep the first 3 that pass, backfill from the rest.
+    # Walk top10 in score order, keep the first MAX_WEBSITE_ARTICLES that pass.
     # ------------------------------------------------------------------
     ref_docs_for_gate = ""
     if check_source_criteria is not None:
@@ -677,7 +682,7 @@ def run_discovery_pipeline(root: Any = None, sources: list[dict] | None = None, 
     gated: list[dict] = []  # every candidate the gate actually reviewed, in order, pass or fail
     if check_source_criteria is not None:
         for article in top10:
-            if len(top3) >= 3:
+            if len(top3) >= MAX_WEBSITE_ARTICLES:
                 break
             gate = check_source_criteria(article, ref_docs_for_gate)
             llm_calls_made += 1
@@ -700,7 +705,7 @@ def run_discovery_pipeline(root: Any = None, sources: list[dict] | None = None, 
                      len(gated), worst.get("title", "")[:50], worst.get("relevance_score", 0.0),
                      (worst.get("source_gate") or {}).get("reason", "")[:120])
     else:
-        top3 = top10[:3]
+        top3 = top10[:MAX_WEBSITE_ARTICLES]
     top_3_selected = len(top3)
 
     for article in top3:

@@ -32,12 +32,12 @@ _SSL_CTX.verify_mode = ssl.CERT_NONE
 
 
 def _record_send_date(root: Path) -> None:
-    """Note that a digest went out today, in Chicago terms.
+    """Note that today's digest is settled, in Chicago terms.
 
     scripts/is_todays_run.py reads this: each weekday has several crons so that a dropped or
     badly delayed one cannot silence the digest, and this marker is what stops the others
-    sending a second copy. Written only after a successful send — never on a dry run or a
-    failed one, which must leave the day still open.
+    repeating it. Written after a successful send, and after a run that completed and found
+    nothing to send — never after a dry run or a failed send, which leave the day open.
     """
     try:
         from zoneinfo import ZoneInfo
@@ -172,19 +172,23 @@ def _build_html(website_articles: list[dict], linkedin_groups: list[dict],
         </div>"""
 
     def competitor_block(item: dict, index: int) -> str:
+        # Competitor entries are the plain fact and its sources. No POV, no "why it matters",
+        # no content angle — those belong to the website and LinkedIn sections, which exist
+        # to be posted about. This section is for knowing what they did.
         flag = ('<span style="color:#b45309;" title="Claims something TADA also claims">⚠️ </span>'
                 if item.get("overlap") else "")
         date = (item.get("published_at") or "")[:10]
         meta = " · ".join(part for part in (item.get("competitor", ""), date) if part)
-        angle = item.get("angle") or ""
-        angle_html = (f'<p style="margin:6px 0 0;font-size:13px;color:#475569;line-height:1.6;">'
-                      f'<strong>Content angle:</strong> {angle}</p>') if angle else ""
+        urls = [u for u in (item.get("sources") or [item.get("url", "")]) if u]
+        links = " &nbsp;·&nbsp; ".join(
+            f'<a href="{u}" style="color:#475569;text-decoration:underline;">'
+            f'{"Source" if len(urls) == 1 else f"Source {n}"}</a>'
+            for n, u in enumerate(urls, start=1)
+        )
         return f"""
-        <div style="margin-bottom:26px;padding-bottom:26px;border-bottom:1px solid #e2e8f0;">
+        <div style="margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #e2e8f0;">
           <p style="margin:0 0 6px;font-size:15px;font-weight:600;color:#0f172a;line-height:1.4;">{index}. {flag}{item.get('what','')}</p>
-          <p style="margin:0 0 8px;font-size:12px;color:#94a3b8;">{meta} &nbsp;·&nbsp; <a href="{item.get('url','#')}" style="color:#475569;text-decoration:underline;">Source</a></p>
-          <p style="margin:0;font-size:13px;color:#475569;line-height:1.6;"><strong>Why it matters:</strong> {item.get('why','')}</p>
-          {angle_html}
+          <p style="margin:0;font-size:12px;color:#94a3b8;">{meta} &nbsp;·&nbsp; {links}</p>
         </div>"""
 
     # Busiest conversation first — that is the strongest repost target.
@@ -303,7 +307,14 @@ def run_newsjacking(root: Path, to_email: str, hours_window: int | None = None) 
 
     subject = f"Newsjacking Articles - {format_month_day_year(datetime.now(timezone.utc))}"
     html = _build_html(website_articles, groups, competitor_items)
-    send_result = _send_via_resend(subject, html, to_email)
+
+    if not website_articles and not groups and not competitor_items:
+        # Nothing cleared any of the three sections, so there is nothing to say. A digest of
+        # three empty headings asks to be opened and then wastes the opening.
+        log.info("Nothing qualified in any section — no email sent.")
+        send_result = {"success": False, "skipped": True, "reason": "nothing qualified"}
+    else:
+        send_result = _send_via_resend(subject, html, to_email)
 
     # Every score, gate verdict and reason behind this digest — including the candidates
     # that were rejected — so "why did you pick that?" has an answer after the fact.
@@ -319,9 +330,14 @@ def run_newsjacking(root: Path, to_email: str, hours_window: int | None = None) 
         emailed_linkedin=groups,
     )
 
+    # The day is settled once the digest has gone out, and also when the pipeline ran in full
+    # and found nothing worth sending — in both cases a later cron re-running would only
+    # repeat the work. A dry run or a failed send settles nothing and leaves the day open.
+    if send_result.get("success") or send_result.get("reason") == "nothing qualified":
+        _record_send_date(root)
+
     # Only remember what actually went out — a failed send must not suppress tomorrow's run.
     if send_result.get("success"):
-        _record_send_date(root)
         record_competitors_seen(root, competitor_seen_pending)
         record_sent_urls(
             root,

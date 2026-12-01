@@ -33,7 +33,8 @@ WIRE_FEEDS = {
 
 # One competitor publishing five things shouldn't crowd out the other eight. SAP and
 # Palantir are the likely offenders given how much they announce.
-MAX_ITEMS_PER_COMPETITOR = 2
+# No cap on competitor items: ten genuinely different moves in a day should all be reported.
+# Repetition is handled by grouping the same story into one entry, not by truncating.
 
 # Google News RSS pacing. Unauthenticated and free, so politeness is the only rate control
 # available — and the only thing standing between a run and a wall of 429s.
@@ -455,16 +456,81 @@ def run_competitor_watch(root: Path, trade_articles: list[dict] | None = None,
         if verdict.get("include"):
             kept.append(verdict)
 
-    # Cap per competitor, keeping the ones that overlap TADA's own claims first.
-    by_competitor: dict[str, list[dict]] = {}
-    for item in kept:
-        by_competitor.setdefault(item["competitor"], []).append(item)
-
-    final: list[dict] = []
-    for name, items in by_competitor.items():
-        items.sort(key=lambda i: (not i["overlap"],))
-        final.extend(items[:MAX_ITEMS_PER_COMPETITOR])
-
+    # One entry per story, however many outlets covered it. There is no cap: a day with ten
+    # genuinely different competitor moves should report ten. The old per-competitor cap of
+    # two counted articles rather than stories, so a story carried by two outlets filled both
+    # slots and pushed a real second story out of the digest entirely.
+    final = group_by_story(kept)
     final.sort(key=lambda i: (not i["overlap"], i["competitor"]))
-    log.info("competitor_watch: %d item(s) kept for the digest", len(final))
+    log.info("competitor_watch: %d item(s) kept -> %d distinct story/stories",
+             len(kept), len(final))
     return final
+
+
+def _claude_grouper(prompt: str, max_tokens: int) -> str:
+    from .contrarian_pipeline import _claude
+    return _claude(prompt, max_tokens=max_tokens)
+
+
+def group_by_story(items: list[dict]) -> list[dict]:
+    """Merge items reporting the same event into one, keeping every source.
+
+    Two outlets covering one announcement is not two pieces of news. Each returned item keeps
+    the fullest description and gains a `sources` list of every URL that carried it.
+    """
+    for item in items:
+        item.setdefault("sources", [item.get("url", "")])
+    if len(items) < 2:
+        return items
+
+    listing = "\n\n".join(
+        f"[{i}] {it.get('competitor', '')}: {it.get('what', '')[:300]}"
+        for i, it in enumerate(items)
+    )
+    prompt = f"""Group these competitor news items by the EVENT they report. Two items belong
+together only if they describe the same underlying announcement, incident or deal — the same
+event covered by different outlets, or reported twice with different wording.
+
+Different events about the same company stay in SEPARATE groups. A funding round and a
+product launch at one company are two events, not one.
+
+{listing}
+
+Return one line per group, nothing else:
+GROUP: <comma-separated indices> | <one factual sentence describing the event, max 25 words>
+
+Every index must appear exactly once. An item sharing no event with the others forms its own
+group."""
+
+    try:
+        raw = _claude_grouper(prompt, max_tokens=700)
+    except Exception as exc:
+        log.warning("group_by_story failed (%s) — reporting every item separately", exc)
+        return items
+
+    grouped: list[dict] = []
+    claimed: set[int] = set()
+    for line in raw.splitlines():
+        if "GROUP:" not in line:
+            continue
+        index_part, _, label = line.split("GROUP:", 1)[1].partition("|")
+        members = []
+        for token in index_part.replace("[", " ").replace("]", " ").split(","):
+            token = token.strip()
+            if token.isdigit() and 0 <= int(token) < len(items) and int(token) not in claimed:
+                claimed.add(int(token))
+                members.append(int(token))
+        if not members:
+            continue
+        # Keep the fullest write-up; a one-line wire note should not beat a fuller report.
+        lead = max((items[i] for i in members), key=lambda it: len(it.get("what") or ""))
+        merged = dict(lead)
+        if label.strip() and len(members) > 1:
+            merged["what"] = label.strip()
+        merged["sources"] = [items[i].get("url", "") for i in members if items[i].get("url")]
+        merged["overlap"] = any(items[i].get("overlap") for i in members)
+        grouped.append(merged)
+
+    # Anything the model dropped still has to reach the digest.
+    grouped.extend(items[i] for i in range(len(items)) if i not in claimed)
+    return grouped
