@@ -28,7 +28,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 CHICAGO = ZoneInfo("America/Chicago")
-SEND_AT = time(8, 13)
+SEND_AT = time(8, 0)
 
 # Written by the pipeline only after a digest has actually been mailed, and committed back
 # to the repo with the rest of the run state, so the next cron of the day can see it.

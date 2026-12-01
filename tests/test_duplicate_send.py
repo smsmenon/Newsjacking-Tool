@@ -20,13 +20,20 @@ UTC = ZoneInfo("UTC")
 
 _WORKFLOW = os.path.join(os.path.dirname(__file__), "..", ".github", "workflows",
                          "newsjacking.yml")
-CRON_HOURS = sorted(int(h) for h in
-                    re.findall(r'- cron: "13 (\d+) \* \* 1-5"', open(_WORKFLOW, encoding="utf-8").read()))
-assert CRON_HOURS, "no crons found in the workflow"
-print("cron hours (UTC):", CRON_HOURS)
+_CRONS = re.findall(r'- cron: "(\d+) (\d+) \* \* 1-5"',
+                    open(_WORKFLOW, encoding="utf-8").read())
+assert _CRONS, "no crons found in the workflow"
+CRON_MINUTE = int(_CRONS[0][0])
+CRON_HOURS = sorted(int(h) for _, h in _CRONS)
+assert all(int(m) == CRON_MINUTE for m, _ in _CRONS), "crons disagree on the minute"
+# The crons exist to hit SEND_AT; if the workflow's minute drifts from it the early-cron
+# check silently shifts, so hold them together.
+assert CRON_MINUTE == SEND_AT.minute, (
+    f"workflow fires at :{CRON_MINUTE:02d} but SEND_AT is {SEND_AT:%H:%M}")
+print(f"crons: :{CRON_MINUTE:02d} past hours (UTC) {CRON_HOURS}; send at {SEND_AT:%H:%M} Chicago")
 
 
-def utc(y, m, d, h, mi=13):
+def utc(y, m, d, h, mi=CRON_MINUTE):
     return datetime(y, m, d, h, mi, tzinfo=UTC)
 
 

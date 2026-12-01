@@ -11,14 +11,18 @@ on:
     # whichever one isn't 08:00 locally. Both land on the same calendar day in Chicago, so
     # "1-5" means Monday-Friday there too.
     # GitHub's scheduler is best-effort and can lag under load, so treat it as approximate.
-    # Three chances, not one. 13:13 UTC is 08:13 Chicago on CDT and 14:13 UTC is 08:13 on
-    # CST, so one of those two is the intended time and the other is an hour early; 16:13 is
+    # Three chances, not one. 13:00 UTC is 08:00 Chicago on CDT and 14:00 UTC is 08:00 on
+    # CST, so one of those two is the intended time and the other is an hour early; 16:00 is
     # a catch-up for the days GitHub delivers neither on time. scripts/is_todays_run.py
     # decides which of them actually sends — it will not send twice in a day, and will not
-    # send before 08:13 Chicago. At 13 past because the scheduler is busiest on the hour.
-    - cron: "13 13 * * 1-5"
-    - cron: "13 14 * * 1-5"
-    - cron: "13 16 * * 1-5"
+    # send before 08:00 Chicago.
+    #
+    # On the hour is the worst slot for GitHub's shared scheduler (the 30 Nov run queued 87
+    # minutes), so expect these to arrive late. That is now a cosmetic problem rather than a
+    # correctness one: whichever cron is delivered first past 08:00 sends, and the rest skip.
+    - cron: "0 13 * * 1-5"
+    - cron: "0 14 * * 1-5"
+    - cron: "0 16 * * 1-5"
   workflow_dispatch:
     # Lets the run be triggered by hand from the GitHub website or mobile app — the point
     # being that it needs no laptop at all.
