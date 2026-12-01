@@ -91,10 +91,26 @@ jobs:
           git add data/ || true
           if git diff --staged --quiet; then
             echo "No state changes to commit."
-          else
-            git commit -m "chore: update run state [skip ci]"
-            git push
+            exit 0
           fi
+          git commit -m "chore: update run state [skip ci]"
+          # A commit pushed while the digest was running makes this a non-fast-forward. That
+          # happened on 1 Dec: the mail had already gone out, but the push failed, the job
+          # was marked failed, and last_sent_date.txt never reached the repo — which would
+          # have let a later cron send the whole digest a second time. Rebase and retry.
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "State pushed on attempt $attempt."
+              exit 0
+            fi
+            echo "Push rejected; rebasing onto origin/main and retrying."
+            git pull --rebase --autostash origin main || true
+            sleep $((attempt * 5))
+          done
+          echo "::error::Could not push run state after 3 attempts. The digest itself may"
+          echo "::error::have been sent — check the log above before re-running, since the"
+          echo "::error::send marker is not in the repo and another cron may duplicate it."
+          exit 1
 
       - name: Upload run log
         if: always()

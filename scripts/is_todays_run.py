@@ -37,8 +37,11 @@ MARKER = Path(__file__).resolve().parents[1] / "data" / "last_sent_date.txt"
 
 def last_sent(marker: Path = MARKER) -> date | None:
     """The Chicago date of the last successful send, or None if nothing is recorded."""
+    # utf-8-sig, because a marker written on Windows can carry a byte-order mark that
+    # strip() does not remove — and an unparsed marker reads as "nothing sent today",
+    # which is exactly how a duplicate digest goes out.
     try:
-        return date.fromisoformat(marker.read_text(encoding="utf-8").strip())
+        return date.fromisoformat(marker.read_text(encoding="utf-8-sig").strip())
     except (OSError, ValueError):
         return None
 
