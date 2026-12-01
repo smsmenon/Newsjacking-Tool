@@ -38,11 +38,11 @@ with tempfile.TemporaryDirectory() as tmp:
 
 print("OK: deferred recording leaves the cache untouched until the send succeeds")
 
-# The wiring itself: newsjacking must pass a sink and record only on success.
-src = Path(__file__).resolve().parents[1] / "src" / "tada_ci" / "services" / "newsjacking.py"
+# The wiring itself: the competitor digest must pass a sink and record only on success.
+src = Path(__file__).resolve().parents[1] / "src" / "tada_ci" / "services" / "competitor_digest.py"
 text = src.read_text(encoding="utf-8")
-assert "seen_sink=competitor_seen_pending" in text, "competitor watch is not deferring"
-gate = text.index('if send_result.get("success")')
+assert "seen_sink=seen_pending" in text, "competitor watch is not deferring"
+gate = text.rindex('if send_result.get("success"):')
 assert "record_competitors_seen" in text[gate:gate + 400], \
     "competitor URLs are not recorded inside the send-success gate"
-print("OK: newsjacking defers, and records inside the success gate")
+print("OK: the competitor digest defers, and records inside the success gate")

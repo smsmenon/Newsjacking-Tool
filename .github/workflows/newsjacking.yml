@@ -2,27 +2,21 @@ name: Newsjacking Articles
 
 on:
   schedule:
-    # Target: 08:00 America/Chicago, Monday to Friday. Monday's digest covers Friday through
-    # Monday morning (see _WINDOW_BY_WEEKDAY in time_filter.py); the rest cover 24h.
+    # Target: 08:00 America/Chicago on Monday and Thursday. Thursday's edition covers the 72h
+    # since Monday's; Monday's covers the 96h since Thursday's (_WINDOW_BY_WEEKDAY in
+    # time_filter.py), so the two hand off with no gap and no repeat.
     #
-    # GitHub cron is UTC-only and has no concept of daylight saving, so one fixed time drifts
-    # by an hour for half the year. Instead we fire at both candidate hours — 13:00 UTC
-    # (= 08:00 CDT, summer) and 14:00 UTC (= 08:00 CST, winter) — and the run step drops
-    # whichever one isn't 08:00 locally. Both land on the same calendar day in Chicago, so
-    # "1-5" means Monday-Friday there too.
-    # GitHub's scheduler is best-effort and can lag under load, so treat it as approximate.
-    # Three chances, not one. 13:00 UTC is 08:00 Chicago on CDT and 14:00 UTC is 08:00 on
-    # CST, so one of those two is the intended time and the other is an hour early; 16:00 is
-    # a catch-up for the days GitHub delivers neither on time. scripts/is_todays_run.py
-    # decides which of them actually sends — it will not send twice in a day, and will not
-    # send before 08:00 Chicago.
+    # Three chances per day, not one. GitHub cron is UTC-only with no daylight saving, so
+    # 13:00 UTC is 08:00 Chicago in summer and 14:00 UTC is 08:00 in winter — one of those is
+    # the intended time and the other is an hour early. 16:00 is a catch-up for days GitHub
+    # delivers neither on time, which it does: on 1 Dec one cron arrived 127 minutes late and
+    # the other never arrived at all. scripts/is_todays_run.py decides which one acts.
     #
-    # On the hour is the worst slot for GitHub's shared scheduler (the 30 Nov run queued 87
-    # minutes), so expect these to arrive late. That is now a cosmetic problem rather than a
-    # correctness one: whichever cron is delivered first past 08:00 sends, and the rest skip.
-    - cron: "0 13 * * 1-5"
-    - cron: "0 14 * * 1-5"
-    - cron: "0 16 * * 1-5"
+    # Both candidate hours land on the same calendar day in Chicago, so "1,4" is Monday and
+    # Thursday there too.
+    - cron: "0 13 * * 1,4"
+    - cron: "0 14 * * 1,4"
+    - cron: "0 16 * * 1,4"
   workflow_dispatch:
     # Lets the run be triggered by hand from the GitHub website or mobile app — the point
     # being that it needs no laptop at all.
@@ -71,19 +65,17 @@ jobs:
           # A manual run can collect and log without mailing anyone.
           SEND_EMAIL: ${{ github.event.inputs.send_email || 'true' }}
         run: |
-          # Two crons fire each weekday; only the one that MEANS 08:00 in Chicago does the
-          # work. Decide that from which cron fired, never from the current clock: GitHub's
-          # scheduler lags, and on 30 Nov the 13:00 cron started at 14:27 UTC — 08:27 in
-          # Chicago — so an hour check saw "08" for both and mailed the digest twice.
+          # Several crons fire on each digest day; the first one past 08:00 Chicago does the
+          # work and the rest see the marker and skip. A manual run always proceeds.
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            python scripts/is_todays_run.py "${{ github.event.schedule }}" || exit 0
+            python scripts/is_todays_run.py newsjacking || exit 0
           fi
           python -m tada_ci.run_newsjacking
 
       - name: Persist state caches
         # Runners are wiped after each run. Without committing these back, every run would
-        # look like a first run: the same articles resent daily and the competitor
-        # seen-list rebuilt from scratch.
+        # look like a first run: the same articles sent again each edition, and the send
+        # marker lost so the day's later crons repeat it.
         if: always()
         run: |
           git config user.name "newsjacking-bot"
@@ -93,11 +85,12 @@ jobs:
             echo "No state changes to commit."
             exit 0
           fi
-          git commit -m "chore: update run state [skip ci]"
+          git commit -m "chore: update newsjacking state [skip ci]"
           # A commit pushed while the digest was running makes this a non-fast-forward. That
           # happened on 1 Dec: the mail had already gone out, but the push failed, the job
-          # was marked failed, and last_sent_date.txt never reached the repo — which would
-          # have let a later cron send the whole digest a second time. Rebase and retry.
+          # was marked failed, and the send marker never reached the repo — which would have
+          # let a later cron send the whole digest a second time. The competitor digest can
+          # also be committing its own state. Rebase and retry.
           for attempt in 1 2 3; do
             if git push; then
               echo "State pushed on attempt $attempt."

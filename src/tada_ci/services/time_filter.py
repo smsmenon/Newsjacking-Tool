@@ -7,17 +7,25 @@ from zoneinfo import ZoneInfo
 log = logging.getLogger(__name__)
 
 
-# The job runs each weekday at 08:00 America/Chicago, so a 24h window hands off cleanly from
-# one run to the next. Monday is the exception: the previous run was Friday morning, leaving
-# Friday's own reporting plus the weekend uncovered. 72h puts Monday's cutoff exactly on
-# Friday's run time — no gap, and nothing Friday already sent gets re-reported.
+# The newsjacking digest goes out Monday and Thursday at 08:00 America/Chicago, so each
+# edition reaches back exactly to the previous one: Thursday covers the 72h since Monday,
+# Monday covers the 96h since Thursday. No gap between editions, and nothing already sent
+# comes round again.
 #
 # The weekday is read in Chicago, not UTC, because that is what the schedule is anchored to.
 # They agree at the scheduled hour, but not for a manual run late in the evening: 02:00 UTC
-# Monday is still Sunday in Chicago, and should not claim Monday's 72h window.
+# Monday is still Sunday in Chicago, and should not claim Monday's window.
 _SCHEDULE_TZ = ZoneInfo("America/Chicago")
-_WINDOW_BY_WEEKDAY = {0: 72}  # Monday → back to Friday's run
-_DEFAULT_WINDOW_HOURS = 24
+_WINDOW_BY_WEEKDAY = {
+    0: 96,  # Monday    → back to Thursday's edition
+    3: 72,  # Thursday  → back to Monday's edition
+}
+# A run on any other day (a manual one, or a catch-up after a missed edition) has no previous
+# edition to hand off from, so it takes the longer of the two rather than risk a gap.
+_DEFAULT_WINDOW_HOURS = 96
+
+# The competitor digest is weekly, so it looks back a full week.
+COMPETITOR_WINDOW_HOURS = 168
 
 
 def get_window_hours(hours: int | None = None) -> int:

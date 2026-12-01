@@ -87,6 +87,10 @@ def write_run_log(
             },
             "linkedin": {
                 "total_fetched": linkedin_result.get("total_fetched"),
+                # Named profiles vs keyword search across public LinkedIn. Both routes run
+                # every time; a route that quietly stops returning anything otherwise looks
+                # identical to a quiet week.
+                "fetched_by_route": linkedin_result.get("fetched_by_route", {}),
                 "api_calls_used": linkedin_result.get("api_calls_used"),
                 "errors": linkedin_result.get("errors", []),
                 "groups": [
@@ -122,4 +126,43 @@ def write_run_log(
         return path
     except Exception as exc:
         log.warning("could not write run log: %s", exc)
+        return None
+
+
+def write_competitor_log(root: Path, *, subject: str, send_result: dict,
+                         items: list[dict], verdicts: list[dict],
+                         window_hours: int) -> Path | None:
+    """One audit file per competitor digest, kept apart from the newsjacking runs.
+
+    Records every verdict, not just the keepers: a digest with no competitor section is
+    otherwise indistinguishable from one where nothing was collected.
+    """
+    try:
+        now = datetime.now(timezone.utc)
+        payload = {
+            "run_at": now.isoformat(),
+            "subject": subject,
+            "sent": bool(send_result.get("success")),
+            "send_result": send_result,
+            "window_hours": window_hours,
+            "items": items,
+            "verdicts": verdicts,
+            "counts": {
+                "classified": len(verdicts),
+                "kept": sum(1 for v in verdicts if v.get("include")),
+                "stories_after_grouping": len(items),
+            },
+        }
+        directory = _runs_dir(root) / "competitor"
+        directory.mkdir(parents=True, exist_ok=True)
+        path = directory / f"{now.strftime('%Y-%m-%d_%H%M')}.json"
+        path.write_text(json.dumps(payload, indent=2, default=str), encoding="utf-8")
+
+        for stale in sorted(directory.glob("*.json"))[:-_KEEP_RUNS]:
+            stale.unlink(missing_ok=True)
+
+        log.info("competitor run log written: %s", path)
+        return path
+    except Exception as exc:
+        log.warning("could not write competitor run log: %s", exc)
         return None

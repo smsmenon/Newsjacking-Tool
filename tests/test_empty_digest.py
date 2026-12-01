@@ -1,43 +1,54 @@
-"""An empty day sends nothing, and settles the day so later crons do not repeat the work.
+"""An empty edition sends nothing, and settles the day so later crons do not repeat it.
 
-A digest of three empty headings asks to be opened and then wastes the opening.
+A digest of empty headings asks to be opened and then wastes the opening. This holds for
+both tools: the newsjacking edition and the weekly competitor digest.
 """
 import os
 import sys
 from pathlib import Path
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 
-SRC = Path(__file__).resolve().parents[1] / "src" / "tada_ci" / "services" / "newsjacking.py"
-text = SRC.read_text(encoding="utf-8")
+SERVICES = Path(__file__).resolve().parents[1] / "src" / "tada_ci" / "services"
 
-# The guard exists and precedes the send.
-guard = "if not website_articles and not groups and not competitor_items:"
-assert guard in text, "no empty-digest guard"
-assert text.index(guard) < text.index("_send_via_resend(subject, html, to_email)"), \
+# --- Newsjacking: website + LinkedIn only, and no send when both are empty. ---
+nj = (SERVICES / "newsjacking.py").read_text(encoding="utf-8")
+guard = "if not website_articles and not groups:"
+assert guard in nj, "no empty-digest guard in newsjacking"
+assert nj.index(guard) < nj.index("_send_via_resend(subject, html, to_email)"), \
     "the guard must come before the send"
-assert '"reason": "nothing qualified"' in text, "the skip must say why"
+assert 'record_settled(root, "newsjacking")' in nj, "an empty edition must still settle"
+assert "run_competitor_watch" not in nj, "competitor tracking must not run in newsjacking"
+assert "Competitor Updates" not in nj, "the newsjacking email must not mention competitors"
 
-# An empty day settles, so the other crons that day do not re-run the whole pipeline.
-settle = 'send_result.get("success") or send_result.get("reason") == "nothing qualified"'
-assert settle in text, "an empty day must still settle the day"
+# --- Competitor: its own guard, its own marker. ---
+cd = (SERVICES / "competitor_digest.py").read_text(encoding="utf-8")
+assert "if not items:" in cd, "no empty-digest guard in the competitor digest"
+assert cd.index("if not items:") < cd.index("_send_via_resend(subject, html, to_email,"), \
+    "the guard must come before the send"
+assert 'record_settled(root, "competitor")' in cd, "an empty week must still settle"
 
-# ...but it must NOT record anything as sent, or tomorrow would skip real items.
-record = text.index("record_competitors_seen(root, competitor_seen_pending)")
-gate = text.rindex('if send_result.get("success"):', 0, record)
-assert "nothing qualified" not in text[gate:record], \
-    "competitor URLs must only be recorded after a real send"
-print("OK: empty digest is not sent, settles the day, and records nothing as sent")
+# Neither may record anything as sent on a skipped send.
+for name, text, recorder in [("newsjacking", nj, "record_sent_urls("),
+                             ("competitor", cd, "record_competitors_seen(root, seen_pending)")]:
+    at = text.index(recorder)
+    gate = text.rindex('if send_result.get("success"):', 0, at)
+    assert "nothing qualified" not in text[gate:at], \
+        f"{name}: URLs must only be recorded after a real send"
+print("OK: both digests skip an empty send, settle the day, and record nothing as sent")
 
-# A dry run must leave the day open: its reason is different, so it does not settle.
-from is_todays_run import should_run  # noqa: E402
-from datetime import date, datetime  # noqa: E402
-from zoneinfo import ZoneInfo  # noqa: E402
+# --- The competitor section is gone from the newsjacking email, and is self-contained. ---
+from tada_ci.services.competitor_digest import build_html  # noqa: E402
+from tada_ci.services.newsjacking import _build_html  # noqa: E402
 
-noon = datetime(2026, 12, 2, 12, 0, tzinfo=ZoneInfo("America/Chicago"))
-go, _ = should_run(noon, already_sent=None)
-assert go, "with nothing settled, a cron past send time must run"
-go, _ = should_run(noon, already_sent=date(2026, 12, 2))
-assert not go, "once settled, later crons must not repeat the day"
-print("OK: an unsettled day runs, a settled day does not repeat")
+news_html = _build_html([], [])
+assert "Website Articles" in news_html and "LinkedIn Posts" in news_html
+assert "Competitor" not in news_html, "competitor content leaked into the newsjacking email"
+
+comp_html = build_html([{"competitor": "SAP", "what": "SAP did a thing.",
+                         "published_at": "2026-12-08", "sources": ["https://a", "https://b"]}])
+assert "Competitor Updates" in comp_html
+assert "Source 1" in comp_html and "Source 2" in comp_html, "every source must be cited"
+for banned in ("Why it matters", "Content angle", "TADA's POV"):
+    assert banned not in comp_html, f"{banned!r} does not belong in the competitor digest"
+print("OK: the two emails are self-contained, and the competitor one carries facts only")

@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from .competitor_watch import record_seen as record_competitors_seen, run_competitor_watch
+# Competitor tracking lives in competitor_digest.py — a separate tool on its own schedule.
 from .discovery_pipeline import load_sent_urls, record_sent_urls, run_discovery_pipeline
 from .run_log import write_run_log
 from .discovery_emailer import format_month_day_year
@@ -31,25 +31,28 @@ _SSL_CTX.check_hostname = False
 _SSL_CTX.verify_mode = ssl.CERT_NONE
 
 
-def _record_send_date(root: Path) -> None:
-    """Note that today's digest is settled, in Chicago terms.
+def record_settled(root: Path, digest: str) -> None:
+    """Note that this digest is settled for today, in Chicago terms.
 
-    scripts/is_todays_run.py reads this: each weekday has several crons so that a dropped or
-    badly delayed one cannot silence the digest, and this marker is what stops the others
+    scripts/is_todays_run.py reads this: each digest day has several crons so that a dropped
+    or badly delayed one cannot silence it, and this marker is what stops the others
     repeating it. Written after a successful send, and after a run that completed and found
     nothing to send — never after a dry run or a failed send, which leave the day open.
+
+    Each digest has its own marker, so the newsjacking and competitor schedules cannot block
+    or trigger one another.
     """
     try:
         from zoneinfo import ZoneInfo
-        path = root / "data" / "last_sent_date.txt"
+        path = root / "data" / f"last_sent_{digest}.txt"
         path.parent.mkdir(parents=True, exist_ok=True)
         today = datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
         path.write_text(today, encoding="utf-8")
-        log.info("Recorded send date %s", today)
+        log.info("Recorded %s digest as settled for %s", digest, today)
     except Exception as exc:
         # A missing marker means a later cron may send a duplicate; a crash here would lose
         # the whole run after the mail already went. The duplicate is the lesser failure.
-        log.warning("Could not record send date: %s", exc)
+        log.warning("Could not record %s send date: %s", digest, exc)
 
 
 def _post_url(item: dict) -> str:
@@ -72,7 +75,6 @@ def _post_link(post: dict | None) -> str:
     return f"https://www.linkedin.com/feed/update/{urn}" if urn else "#"
 
 
-COMPETITOR_EMPTY_LINE = "No major competitor updates today."
 
 _TITLE_JUNK = re.compile(
     r"\s*(learn more|read more|read the full (story|article)|click here|view all|continue reading)\s*$",
@@ -122,8 +124,7 @@ def build_group_title(article: dict) -> str:
         return ""
 
 
-def _build_html(website_articles: list[dict], linkedin_groups: list[dict],
-                competitor_items: list[dict] | None = None) -> str:
+def _build_html(website_articles: list[dict], linkedin_groups: list[dict]) -> str:
     def website_block(a: dict, index: int) -> str:
         # A grouped story gets a title covering both pieces; a single one keeps its headline.
         title = _clean_title(a.get("group_title") or a.get("title", "Untitled"))
@@ -171,57 +172,39 @@ def _build_html(website_articles: list[dict], linkedin_groups: list[dict],
           <p style="margin:0;font-size:13px;color:#475569;line-height:1.6;"><strong>TADA's POV:</strong> {group.get('pov','')}</p>
         </div>"""
 
-    def competitor_block(item: dict, index: int) -> str:
-        # Competitor entries are the plain fact and its sources. No POV, no "why it matters",
-        # no content angle — those belong to the website and LinkedIn sections, which exist
-        # to be posted about. This section is for knowing what they did.
-        flag = ('<span style="color:#b45309;" title="Claims something TADA also claims">⚠️ </span>'
-                if item.get("overlap") else "")
-        date = (item.get("published_at") or "")[:10]
-        meta = " · ".join(part for part in (item.get("competitor", ""), date) if part)
-        urls = [u for u in (item.get("sources") or [item.get("url", "")]) if u]
-        links = " &nbsp;·&nbsp; ".join(
-            f'<a href="{u}" style="color:#475569;text-decoration:underline;">'
-            f'{"Source" if len(urls) == 1 else f"Source {n}"}</a>'
-            for n, u in enumerate(urls, start=1)
-        )
-        return f"""
-        <div style="margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #e2e8f0;">
-          <p style="margin:0 0 6px;font-size:15px;font-weight:600;color:#0f172a;line-height:1.4;">{index}. {flag}{item.get('what','')}</p>
-          <p style="margin:0;font-size:12px;color:#94a3b8;">{meta} &nbsp;·&nbsp; {links}</p>
-        </div>"""
-
     # Busiest conversation first — that is the strongest repost target.
     groups = sorted(linkedin_groups, key=lambda g: g.get("total_comments", 0), reverse=True)
-    website_html = "".join(website_block(a, i) for i, a in enumerate(website_articles, start=1)) or "<p style='font-size:13px;color:#94a3b8;'>No website articles cleared today.</p>"
-    linkedin_html = "".join(linkedin_block(g, i) for i, g in enumerate(groups, start=1)) or "<p style='font-size:13px;color:#94a3b8;'>No LinkedIn posts cleared today.</p>"
-    # One flat line when nothing qualifies — the section is not padded.
-    competitor_html = "".join(
-        competitor_block(c, i) for i, c in enumerate(competitor_items or [], start=1)
-    ) or f"<p style='font-size:13px;color:#94a3b8;'>{COMPETITOR_EMPTY_LINE}</p>"
+    website_html = "".join(website_block(a, i) for i, a in enumerate(website_articles, start=1)) or "<p style='font-size:13px;color:#94a3b8;'>No website articles cleared this edition.</p>"
+    linkedin_html = "".join(linkedin_block(g, i) for i, g in enumerate(groups, start=1)) or "<p style='font-size:13px;color:#94a3b8;'>No LinkedIn posts cleared this edition.</p>"
 
+    return _shell(
+        eyebrow="Newsjacking Articles",
+        heading="Website + LinkedIn Picks",
+        body=f"""
+      <p style="margin:0 0 8px;font-size:15px;font-weight:700;color:#0f172a;">Website Articles</p>
+      {website_html}
+
+      <p style="margin:20px 0 8px;font-size:15px;font-weight:700;color:#0f172a;">LinkedIn Posts</p>
+      {linkedin_html}""")
+
+
+def _shell(eyebrow: str, heading: str, body: str) -> str:
+    """The card both digests sit in, so they stay visually one family."""
     return f"""<!DOCTYPE html>
 <html><head><meta charset="UTF-8"></head>
 <body style="margin:0;padding:0;background:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
   <div style="max-width:600px;margin:0 auto;padding:32px 16px;">
     <div style="background:#ffffff;border-radius:8px;padding:32px;border:1px solid #e2e8f0;">
-      <p style="margin:0 0 4px;font-size:11px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:0.08em;">Newsjacking Articles</p>
-      <p style="margin:0 0 28px;font-size:20px;font-weight:700;color:#0f172a;">Today's Website + LinkedIn Picks</p>
-
-      <p style="margin:0 0 8px;font-size:15px;font-weight:700;color:#0f172a;">Website Articles</p>
-      {website_html}
-
-      <p style="margin:20px 0 8px;font-size:15px;font-weight:700;color:#0f172a;">LinkedIn Posts</p>
-      {linkedin_html}
-
-      <p style="margin:20px 0 8px;font-size:15px;font-weight:700;color:#0f172a;">Competitor Updates</p>
-      {competitor_html}
+      <p style="margin:0 0 4px;font-size:11px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:0.08em;">{eyebrow}</p>
+      <p style="margin:0 0 28px;font-size:20px;font-weight:700;color:#0f172a;">{heading}</p>
+{body}
     </div>
   </div>
 </body></html>"""
 
 
-def _send_via_resend(subject: str, html_body: str, to_email: str) -> dict[str, Any]:
+def _send_via_resend(subject: str, html_body: str, to_email: str,
+                     sender_name: str = "Newsjacking Articles") -> dict[str, Any]:
     # A dry run still collects, scores and writes the run log — useful for checking which
     # sources survive a move to new infrastructure without mailing anyone the result.
     if os.environ.get("SEND_EMAIL", "true").strip().lower() in ("false", "0", "no"):
@@ -234,7 +217,7 @@ def _send_via_resend(subject: str, html_body: str, to_email: str) -> dict[str, A
     from_addr = os.environ.get("RESEND_FROM", "onboarding@resend.dev")
 
     payload = json.dumps({
-        "from": f"Newsjacking Articles <{from_addr}>",
+        "from": f"{sender_name} <{from_addr}>",
         "to": [to_email],
         "subject": subject,
         "html": html_body,
@@ -288,30 +271,15 @@ def run_newsjacking(root: Path, to_email: str, hours_window: int | None = None) 
         if article.get("coverage"):
             article["group_title"] = build_group_title(article)
 
-    # Competitor tracking reuses the articles the website pipeline already fetched, so the
-    # trade-press half of it costs no extra requests.
-    competitor_seen_pending: list[str] = []
-    competitor_verdicts: list[dict] = []
-    try:
-        competitor_items = run_competitor_watch(
-            root,
-            trade_articles=website_result.get("all_candidates") or website_articles,
-            hours_window=24,
-            seen_sink=competitor_seen_pending,
-            verdict_sink=competitor_verdicts,
-        )
-        competitor_items = [c for c in competitor_items if c.get("url") not in already_sent]
-    except Exception as exc:
-        log.warning("competitor watch failed, sending without that section: %s", exc)
-        competitor_items = []
-
+    # Competitor tracking is a separate digest on its own weekly schedule — see
+    # competitor_digest.py. It is deliberately not part of this email.
     subject = f"Newsjacking Articles - {format_month_day_year(datetime.now(timezone.utc))}"
-    html = _build_html(website_articles, groups, competitor_items)
+    html = _build_html(website_articles, groups)
 
-    if not website_articles and not groups and not competitor_items:
-        # Nothing cleared any of the three sections, so there is nothing to say. A digest of
-        # three empty headings asks to be opened and then wastes the opening.
-        log.info("Nothing qualified in any section — no email sent.")
+    if not website_articles and not groups:
+        # Nothing cleared either section, so there is nothing to say. A digest of two empty
+        # headings asks to be opened and then wastes the opening.
+        log.info("Nothing qualified in either section — no email sent.")
         send_result = {"success": False, "skipped": True, "reason": "nothing qualified"}
     else:
         send_result = _send_via_resend(subject, html, to_email)
@@ -324,8 +292,7 @@ def run_newsjacking(root: Path, to_email: str, hours_window: int | None = None) 
         send_result=send_result,
         website_result=website_result,
         linkedin_result=linkedin_result,
-        competitor_items=competitor_items,
-        competitor_verdicts=competitor_verdicts,
+        competitor_items=[],
         emailed_website=website_articles,
         emailed_linkedin=groups,
     )
@@ -334,16 +301,14 @@ def run_newsjacking(root: Path, to_email: str, hours_window: int | None = None) 
     # and found nothing worth sending — in both cases a later cron re-running would only
     # repeat the work. A dry run or a failed send settles nothing and leaves the day open.
     if send_result.get("success") or send_result.get("reason") == "nothing qualified":
-        _record_send_date(root)
+        record_settled(root, "newsjacking")
 
-    # Only remember what actually went out — a failed send must not suppress tomorrow's run.
+    # Only remember what actually went out — a failed send must not suppress the next edition.
     if send_result.get("success"):
-        record_competitors_seen(root, competitor_seen_pending)
         record_sent_urls(
             root,
             [a.get("url") for a in website_articles]
-            + [_post_url(p) for g in groups for p in g.get("posts", [])]
-            + [c.get("url") for c in competitor_items],
+            + [_post_url(p) for g in groups for p in g.get("posts", [])],
         )
 
     return {

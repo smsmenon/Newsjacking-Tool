@@ -503,6 +503,16 @@ def run_linkedin_pipeline(root: Path, hours_window: int = 24) -> dict[str, Any]:
     reset_call_budget()
     posts, errors = fetch_all_posts(root)
     log.info("linkedin: %d/%d LinkdAPI calls used fetching", calls_used(), MAX_CALLS_PER_RUN)
+
+    # Both routes run every time: the named profiles, and keyword search across public
+    # LinkedIn. Counting them separately makes that visible in the run log — a route that
+    # silently stops returning anything otherwise looks exactly like a quiet week.
+    route_counts = {"profiles": 0, "keyword_search": 0}
+    for p in posts:
+        tag = str(p.get("_profile") or "")
+        route_counts["keyword_search" if tag.startswith("SEARCH:") else "profiles"] += 1
+    log.info("linkedin routes: %d post(s) from named profiles, %d from keyword search",
+             route_counts["profiles"], route_counts["keyword_search"])
     tier1_raw, tier2_raw = tier_posts(posts, hours_window)
     ref_docs = _load_reference_docs(root)
 
@@ -552,6 +562,7 @@ def run_linkedin_pipeline(root: Path, hours_window: int = 24) -> dict[str, Any]:
         "tier2": tier2_out,
         "errors": errors,
         "total_fetched": len(posts),
+        "fetched_by_route": route_counts,
         "api_calls_used": calls_used(),
     }
 

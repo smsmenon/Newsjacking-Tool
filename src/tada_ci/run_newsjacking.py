@@ -1,7 +1,9 @@
 """
-CLI entry point for the daily "Newsjacking Articles" job. Meant to be invoked by an external
-scheduler (Windows Task Scheduler), not by a live Claude session — loads .env itself so it
-runs standalone.
+CLI entry point for the "Newsjacking Articles" digest — website articles and LinkedIn posts,
+Mondays and Thursdays. Competitor news is a separate tool: tada_ci.run_competitor_digest.
+
+Meant to be invoked by a scheduler (GitHub Actions), not by a live Claude session — loads
+.env itself so it runs standalone.
 
 Usage: python -m tada_ci.run_newsjacking
 """
@@ -36,7 +38,7 @@ def main() -> int:
 
     from tada_ci.services.newsjacking import run_newsjacking
 
-    # No explicit window: 72h on Monday (back to Friday's run), 24h Tuesday-Friday.
+    # No explicit window: 96h on Monday (back to Thursday's edition), 72h on Thursday.
     result = run_newsjacking(root=_ROOT, to_email="sidelle.menon@tadanow.com")
 
     print(f"Subject: {result['subject']}")

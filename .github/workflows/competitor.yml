@@ -1,0 +1,104 @@
+name: Competitor Updates
+
+on:
+  schedule:
+    # Target: 08:00 America/Chicago on Tuesday, covering the previous seven days.
+    #
+    # Three chances, not one. GitHub cron is UTC-only with no daylight saving, so 13:00 UTC
+    # is 08:00 Chicago in summer and 14:00 UTC is 08:00 in winter — one of those is the
+    # intended time and the other is an hour early. 16:00 is a catch-up for the days GitHub
+    # delivers neither on time, which it does. scripts/is_todays_run.py decides which one
+    # acts: it will not run before 08:00 Chicago, will not run twice in a day, and will not
+    # run on a day that is not Tuesday there.
+    - cron: "0 13 * * 2"
+    - cron: "0 14 * * 2"
+    - cron: "0 16 * * 2"
+  workflow_dispatch:
+    inputs:
+      send_email:
+        description: "Send the digest (false = collect and log only)"
+        type: boolean
+        default: true
+        required: false
+
+# The job commits its seen-cache and send marker back to the repo.
+permissions:
+  contents: write
+
+concurrency:
+  # Separate from the newsjacking group: the two digests are independent tools and must not
+  # queue behind one another. They write different files, and the push step rebases.
+  group: competitor
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run the competitor digest
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_FROM: ${{ secrets.RESEND_FROM }}
+          PYTHONPATH: src
+          PYTHONIOENCODING: utf-8
+          SEND_EMAIL: ${{ github.event.inputs.send_email || 'true' }}
+        run: |
+          # No LINKDAPI_API_KEY here: this digest never touches LinkedIn.
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/is_todays_run.py competitor || exit 0
+          fi
+          python -m tada_ci.run_competitor_digest
+
+      - name: Persist state caches
+        # Runners are wiped after each run. Without committing these back, every week would
+        # look like a first week: the competitor seen-list rebuilt from scratch, and the send
+        # marker lost so the day's later crons repeat the whole collection.
+        if: always()
+        run: |
+          git config user.name "newsjacking-bot"
+          git config user.email "noreply@github.com"
+          git add data/ || true
+          if git diff --staged --quiet; then
+            echo "No state changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update competitor state [skip ci]"
+          # The newsjacking digest may be committing its own state at the same time, and a
+          # hand-pushed commit makes this a non-fast-forward either way. Rebase and retry.
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "State pushed on attempt $attempt."
+              exit 0
+            fi
+            echo "Push rejected; rebasing onto origin/main and retrying."
+            git pull --rebase --autostash origin main || true
+            sleep $((attempt * 5))
+          done
+          echo "::error::Could not push competitor state after 3 attempts. The digest itself"
+          echo "::error::may have been sent — check the log above before re-running, since"
+          echo "::error::the send marker is not in the repo and another cron may repeat it."
+          exit 1
+
+      - name: Upload run log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: competitor-run-log
+          path: data/runs/competitor/
+          if-no-files-found: ignore
+          retention-days: 30

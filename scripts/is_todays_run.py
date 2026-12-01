@@ -1,24 +1,26 @@
-"""Should this scheduled run send today's digest?
+"""Should this scheduled run produce its digest today?
 
-Three crons fire each weekday, because GitHub's scheduler both lags badly and sometimes
-drops a run outright. Neither failure may silence the digest, and none of them may send it
-twice.
+Usage: python scripts/is_todays_run.py <newsjacking|competitor>
+Exit 0 to run, 1 to skip.
+
+Each digest has its own cadence and its own marker, so neither can block or trigger the
+other. Several crons fire for each, because GitHub's scheduler both lags badly and sometimes
+drops a run outright, and neither failure may silence a digest.
 
 Two earlier designs each failed in one direction:
 
   "Is it 08:xx in Chicago now?"  — 30 Nov: both crons ran over an hour late, both landed in
                                    the 08 hour, two digests went out.
   "Is this the cron that means   —  1 Dec: the 13:13 cron arrived 127 minutes late and was
-   08:13 in Chicago today?"          correctly skipped, the 14:13 cron was never delivered,
+   08:00 in Chicago today?"          correctly skipped, the 14:13 cron was never delivered,
                                      and no digest went out at all.
 
-So the duplicate is prevented by a record of what was actually sent, not by the clock, which
+So repetition is prevented by a record of what was already done, not by the clock, which
 leaves every cron free to act as a fallback for the others:
 
-  send when  the digest has not already gone out today (Chicago)
-       and   it is 08:13 or later in Chicago.
-
-Exit 0 to run, 1 to skip.
+  run when  today is one of this digest's days (in Chicago),
+       and  it has not already been settled today,
+       and  it is 08:00 or later in Chicago.
 """
 from __future__ import annotations
 
@@ -29,27 +31,43 @@ from zoneinfo import ZoneInfo
 
 CHICAGO = ZoneInfo("America/Chicago")
 SEND_AT = time(8, 0)
+DATA = Path(__file__).resolve().parents[1] / "data"
 
-# Written by the pipeline only after a digest has actually been mailed, and committed back
-# to the repo with the rest of the run state, so the next cron of the day can see it.
-MARKER = Path(__file__).resolve().parents[1] / "data" / "last_sent_date.txt"
+MON, TUE, WED, THU, FRI = range(5)
+
+# marker filename, and the Chicago weekdays this digest runs on.
+DIGESTS = {
+    "newsjacking": ("last_sent_newsjacking.txt", {MON, THU}),
+    "competitor": ("last_sent_competitor.txt", {TUE}),
+}
 
 
-def last_sent(marker: Path = MARKER) -> date | None:
-    """The Chicago date of the last successful send, or None if nothing is recorded."""
+def marker_path(digest: str) -> Path:
+    return DATA / DIGESTS[digest][0]
+
+
+def last_settled(digest: str, marker: Path | None = None) -> date | None:
+    """The Chicago date this digest was last settled, or None if nothing is recorded."""
     # utf-8-sig, because a marker written on Windows can carry a byte-order mark that
-    # strip() does not remove — and an unparsed marker reads as "nothing sent today",
-    # which is exactly how a duplicate digest goes out.
+    # strip() does not remove — and an unparsed marker reads as "not done today", which is
+    # exactly how a duplicate digest goes out.
+    path = marker or marker_path(digest)
     try:
-        return date.fromisoformat(marker.read_text(encoding="utf-8-sig").strip())
+        return date.fromisoformat(path.read_text(encoding="utf-8-sig").strip())
     except (OSError, ValueError):
         return None
 
 
-def should_run(now: datetime, already_sent: date | None) -> tuple[bool, str]:
+def should_run(digest: str, now: datetime, already_settled: date | None) -> tuple[bool, str]:
+    _, days = DIGESTS[digest]
     local = now.astimezone(CHICAGO)
-    if already_sent == local.date():
-        return False, f"Digest already sent today ({already_sent}). Skipping."
+    names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+    if local.weekday() not in days:
+        wanted = ", ".join(names[d] for d in sorted(days))
+        return False, f"{names[local.weekday()]} is not a {digest} day ({wanted}). Skipping."
+    if already_settled == local.date():
+        return False, f"The {digest} digest already ran today ({already_settled}). Skipping."
     if local.timetz().replace(tzinfo=None) < SEND_AT:
         return False, (f"It is {local:%H:%M} in Chicago, before {SEND_AT:%H:%M}. "
                        "An earlier cron on a day this one does not own. Skipping.")
@@ -57,6 +75,9 @@ def should_run(now: datetime, already_sent: date | None) -> tuple[bool, str]:
 
 
 if __name__ == "__main__":
-    go, why = should_run(datetime.now(CHICAGO), last_sent())
+    name = sys.argv[1] if len(sys.argv) > 1 else ""
+    if name not in DIGESTS:
+        sys.exit(f"Usage: is_todays_run.py <{'|'.join(DIGESTS)}>")
+    go, why = should_run(name, datetime.now(CHICAGO), last_settled(name))
     print(why)
     sys.exit(0 if go else 1)
