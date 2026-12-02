@@ -334,15 +334,31 @@ Source: {item.get('origin', '')}
 Published: {item.get('published_at', '') or 'date not stated'}
 Body: {(item.get('content') or '')[:2500]}
 
+This section reports what competitors DID. It is not the newsjacking digest: entries carry
+no POV, no "why it matters" and no content angle, so an item needs none of those to qualify.
+Do not ask whether there is something to argue with or a post to be written — if it is one
+of the events below and this competitor is its subject, keep it, even when it is a plain
+status note with no debatable claim. ANGLE may be NONE and the item still belongs.
+
 INCLUDE only if it is one of:
 - a product launch or major new capability
-- a customer win, especially a manufacturer
-- a partnership with an ERP or cloud platform (SAP, Oracle, Microsoft, AWS, Snowflake...)
+- a customer win where the customer is in a physical supply chain: industrial or discrete
+  manufacturing, process manufacturing, CPG, automotive, pharma, electronics, distribution,
+  wholesale, or a dealer network. A named deployment at a bank, insurer, hospital, retailer's
+  head office, energy producer or public body is NOT one — SAP and Oracle land those weekly
+  and they say nothing about the ground TADA competes on.
+- a partnership with an ERP or cloud platform (SAP, Oracle, Microsoft, AWS, Snowflake...),
+  or joining an industry alliance, consortium or standards body
 - funding, an acquisition, or layoffs
 - a Gartner, Forrester or IDC placement, or a major award
 - a C-suite or head-of-product change
-- a public position on a theme TADA owns: system of action, autonomous execution, AI agents
-  in planning, or execution versus visibility
+- a stated position on ground TADA competes on: autonomous execution, autonomous or agentic
+  planning and procurement, AI agents making operational decisions, systems of action versus
+  systems of record, or execution versus visibility. This counts even when the piece is a
+  vendor's own vision, interview or trade-press byline rather than a product announcement —
+  what the competitor SAYS it is building towards is the signal. "SAP's Vision for the
+  Future of Autonomous Procurement" is exactly this and must be kept. Generic best-practice
+  or how-to content that takes no position is not.
 - a security incident at the competitor itself: a breach, intrusion, source-code or token
   compromise, ransomware, a customer-data exposure, or a critical vulnerability in their
   product. Keep these whatever product line they touch — a planning vendor's own breach is
@@ -350,18 +366,24 @@ INCLUDE only if it is one of:
   generic advisories that merely mention them are not incidents.
 - anything named in this competitor's ALWAYS KEEP list
 
-SKIP everything else, including: other blog posts and thought leadership, job postings,
-webinars and event attendance, listicles that mention them in passing, and anything older
-than 24 hours.
+SKIP everything else, including: share price moves, analyst price targets, stock forecasts
+and quote pages; job postings; webinars and event attendance; listicles and passing
+mentions; and corporate culture or CSR posts.
+
+Skip anything where this competitor is not the subject. A third party announcing its own
+product, programme or service "for" the competitor's platform is that third party's news,
+not the competitor's — the competitor is only the platform it attaches to.
 
 If the item is a partnership between this competitor and SAP, Oracle or another platform,
 attribute it to this competitor — do not treat the platform as the subject.
 
-Answer with ONLY these labelled lines:
+Answer with ONLY these labelled lines, REASON first:
+REASON: [always present, whichever way you decide. Keeping: why it matters for TADA.
+         Skipping: which rule it failed, e.g. "analyst price target" or "customer is an
+         energy producer, not a physical supply chain".]
 INCLUDE: [true/false]
 CATEGORY: [launch | customer | partnership | funding | analyst | people | positioning | security | other]
 WHAT: [one sentence, paraphrased, no copied article text]
-WHY: [one line on why it matters for TADA]
 ANGLE: [one line content angle, or NONE if there is no real one]
 OVERLAP: [true/false — true if they claim something TADA also claims]"""
 
@@ -369,7 +391,7 @@ OVERLAP: [true/false — true if they claim something TADA also claims]"""
         raw = _claude(prompt, max_tokens=400)
     except Exception as exc:
         log.debug("competitor_watch classify failed: %s", exc)
-        return {"include": False}
+        return {"include": False, "why": f"not classified: {exc}"}
 
     parsed: dict[str, str] = {}
     for line in raw.splitlines():
@@ -378,7 +400,11 @@ OVERLAP: [true/false — true if they claim something TADA also claims]"""
             parsed[key.strip().upper()] = value.strip()
 
     if parsed.get("INCLUDE", "").lower() != "true":
-        return {"include": False}
+        # Carry the reason out even though nothing is published. It never reaches an email —
+        # it goes to the run log, so "why wasn't X in the digest?" has an answer afterwards
+        # instead of being re-derived by re-running classification.
+        return {"include": False,
+                "why": parsed.get("REASON") or parsed.get("WHY") or "no reason given"}
 
     angle = parsed.get("ANGLE", "")
     return {
@@ -388,7 +414,7 @@ OVERLAP: [true/false — true if they claim something TADA also claims]"""
         "published_at": item.get("published_at", ""),
         "category": parsed.get("CATEGORY", "other"),
         "what": parsed.get("WHAT", ""),
-        "why": parsed.get("WHY", ""),
+        "why": parsed.get("REASON") or parsed.get("WHY", ""),
         "angle": "" if angle.upper() in ("NONE", "") else angle,
         "overlap": parsed.get("OVERLAP", "").lower() == "true",
     }
