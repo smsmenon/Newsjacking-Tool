@@ -46,16 +46,58 @@ def marker_path(digest: str) -> Path:
     return DATA / DIGESTS[digest][0]
 
 
-def last_settled(digest: str, marker: Path | None = None) -> date | None:
-    """The Chicago date this digest was last settled, or None if nothing is recorded."""
+def _parse(text: str | None) -> date | None:
+    try:
+        return date.fromisoformat((text or "").strip())
+    except ValueError:
+        return None
+
+
+def _from_checkout(path: Path) -> date | None:
     # utf-8-sig, because a marker written on Windows can carry a byte-order mark that
     # strip() does not remove — and an unparsed marker reads as "not done today", which is
     # exactly how a duplicate digest goes out.
-    path = marker or marker_path(digest)
     try:
-        return date.fromisoformat(path.read_text(encoding="utf-8-sig").strip())
-    except (OSError, ValueError):
+        return _parse(path.read_text(encoding="utf-8-sig"))
+    except OSError:
         return None
+
+
+def _from_origin(digest: str) -> date | None:
+    """The marker as it stands on origin/main right now, not as it was at checkout.
+
+    On 3 Dec a manual run and a late scheduled run overlapped. The scheduled run checked the
+    repository out before the manual one had pushed its marker, so it saw "nothing sent
+    today", ran the whole pipeline and mailed a second digest that repeated three of the
+    four items. The checkout is a snapshot; the question "has today's digest gone out?" has
+    to be asked of the remote at the moment it is asked.
+    """
+    import subprocess
+    name = DIGESTS[digest][0]
+    try:
+        subprocess.run(["git", "fetch", "--quiet", "origin", "main"],
+                       cwd=DATA.parent, timeout=60, check=False,
+                       capture_output=True, text=True)
+        out = subprocess.run(["git", "show", f"origin/main:data/{name}"],
+                             cwd=DATA.parent, capture_output=True, text=True,
+                             timeout=30, check=False)
+        return _parse(out.stdout) if out.returncode == 0 else None
+    except Exception:
+        # No network, no git, no remote: fall back to the checkout rather than failing the
+        # run. A duplicate is worse than a missed one, but a crash here gives neither.
+        return None
+
+
+def last_settled(digest: str, marker: Path | None = None) -> date | None:
+    """The Chicago date this digest was last settled, by the freshest evidence available.
+
+    Takes the later of the checkout and origin/main, so a run that started before a
+    concurrent one pushed its marker still sees it.
+    """
+    if marker is not None:
+        return _from_checkout(marker)
+    dates = [d for d in (_from_checkout(marker_path(digest)), _from_origin(digest)) if d]
+    return max(dates) if dates else None
 
 
 def should_run(digest: str, now: datetime, already_settled: date | None) -> tuple[bool, str]:
