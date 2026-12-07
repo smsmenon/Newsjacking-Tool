@@ -90,9 +90,13 @@ def build_html(items: list[dict]) -> str:
                   body=body)
 
 
-def run_competitor_digest(root: Path, to_email: str,
+def run_competitor_digest(root: Path, to_email: str | list[str],
                           hours_window: int | None = None) -> dict[str, Any]:
-    """Collect a week of competitor news, group it by story, and mail it."""
+    """Collect a week of competitor news, group it by story, and mail it.
+
+    `to_email` may be one address or several; several go on one message rather than one
+    message each, so replies keep the thread together.
+    """
     from .run_log import write_competitor_log
 
     window = hours_window or COMPETITOR_WINDOW_HOURS

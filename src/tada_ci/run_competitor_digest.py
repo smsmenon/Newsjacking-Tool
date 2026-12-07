@@ -12,7 +12,7 @@ import logging
 import sys
 from pathlib import Path
 
-from tada_ci.run_newsjacking import _load_dotenv
+from tada_ci.run_newsjacking import _load_dotenv, recipients
 
 _ROOT = Path(__file__).resolve().parents[2]
 
@@ -23,7 +23,10 @@ def main() -> int:
 
     from tada_ci.services.competitor_digest import run_competitor_digest
 
-    result = run_competitor_digest(root=_ROOT, to_email="sidelle.menon@tadanow.com")
+    to = recipients("COMPETITOR_TO")
+    logging.info("Recipients: %d address(es) on one message", len(to))
+
+    result = run_competitor_digest(root=_ROOT, to_email=to)
 
     print(f"Subject: {result['subject']}")
     print(f"Send result: {result['send_result']}")

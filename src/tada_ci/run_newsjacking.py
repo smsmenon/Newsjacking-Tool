@@ -32,19 +32,22 @@ def _load_dotenv(root: Path) -> None:
             os.environ.setdefault(key, value)
 
 
-def recipients() -> list[str]:
-    """Who the digest goes to, from NEWSJACKING_TO — comma or semicolon separated.
+def recipients(env_var: str = "NEWSJACKING_TO") -> list[str]:
+    """Who a digest goes to, from `env_var` — comma or semicolon separated.
 
     Kept out of the source because this repository is public: a colleague's address
     committed here is published permanently, and git history cannot be unpublished. The
     fallback is the one address that is already in the history, so a missing secret narrows
     the distribution rather than breaking the send.
+
+    Each digest reads its own variable (NEWSJACKING_TO, COMPETITOR_TO) so the two audiences
+    can differ, and so adding someone to one list never silently signs them up to the other.
     """
     import os
-    raw = os.environ.get("NEWSJACKING_TO", "").replace(";", ",")
+    raw = os.environ.get(env_var, "").replace(";", ",")
     people = [p.strip() for p in raw.split(",") if p.strip()]
     if not people:
-        logging.warning("NEWSJACKING_TO is not set — sending to the default recipient only.")
+        logging.warning("%s is not set — sending to the default recipient only.", env_var)
         return ["sidelle.menon@tadanow.com"]
     return people
 

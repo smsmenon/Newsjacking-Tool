@@ -54,6 +54,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           RESEND_FROM: ${{ secrets.RESEND_FROM }}
+          # Comma-separated, all on one message. A secret rather than source, because this
+          # repository is public and a committed address cannot be unpublished.
+          COMPETITOR_TO: ${{ secrets.COMPETITOR_TO }}
           PYTHONPATH: src
           PYTHONIOENCODING: utf-8
           SEND_EMAIL: ${{ github.event.inputs.send_email || 'true' }}
