@@ -1,0 +1,649 @@
+{
+  "run_at": "2026-12-08T14:28:15.110685+00:00",
+  "subject": "Competitor Updates - December 8, 2026",
+  "sent": true,
+  "send_result": {
+    "success": true,
+    "id": "01a2560e-1c44-71d5-8c2c-54f542a36737"
+  },
+  "window_hours": 168,
+  "items": [
+    {
+      "include": true,
+      "competitor": "Kinaxis",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMWRaU0hDaW9RUkdQVGE0X1FMbWk5LWNmMnI4enRqRmhKUkdYVzIzV0VrX294MG1RMVV2bWdiQ1NxMXkxX2lsUUhVYk1EdXdLZmxISFFkQ0s4NFQ0NWxJaUtSd0RVY0E1TjFaM3pUbndPelVtVXNOVUNLUHZWV1I1Q0dHNlVWX0VaM3N2Nm1PSlVIaEoweHFJaTBIQTlrZzBaS18zYVFB?oc=5",
+      "published_at": "Mon, 07 Dec 2026 14:23:52 GMT",
+      "category": "positioning",
+      "what": "Kinaxis is publicly positioning concurrent planning as the successor to monthly S&OP cycles, arguing that continuous, simultaneous planning across horizons replaces the traditional periodic review cadence.",
+      "why": "Kinaxis is taking a stated position on concurrent/continuous planning as a replacement for periodic S&OP cycles \u2014 this is directly on ground TADA competes on (real-time planning and orchestration, L6 on the maturity ladder) and represents a competitor's public positioning claim about how planning should work. This qualifies under \"stated position on ground TADA competes on.\"",
+      "angle": "Concurrent planning is still a system of insight \u2014 running S&OP continuously doesn't make it a system of action; without a live enterprise state model and closed-loop execution, faster planning cycles still produce recommendations that require manual handoffs to execute.",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMWRaU0hDaW9RUkdQVGE0X1FMbWk5LWNmMnI4enRqRmhKUkdYVzIzV0VrX294MG1RMVV2bWdiQ1NxMXkxX2lsUUhVYk1EdXdLZmxISFFkQ0s4NFQ0NWxJaUtSd0RVY0E1TjFaM3pUbndPelVtVXNOVUNLUHZWV1I1Q0dHNlVWX0VaM3N2Nm1PSlVIaEoweHFJaTBIQTlrZzBaS18zYVFB?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "Kinaxis",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNjl3emwwMmdLN3FxbHB3bEdlaV9GU2lGVWhvWE9zb296RXdTQkl0VUdFTTFzNGNqTUZWaWdVdjI5UXhLVkZEV3lkOHgzUWFyTVVOd29kT2UwZjZHRzVNRENxNnJBRlhENXlWWjZ0NmFMMGVfWDRNbE5tTUpzSTFPb1hxUHZacG1SM3VhamZYc2hySjlVQWdBY1BBVkhLZ21XY0lVeTJTZ01tTXRjajFZcVRXQ0R0V3kxR0I5cTNKbVpGck9HQzlnOU45WQ?oc=5",
+      "published_at": "Mon, 07 Dec 2026 21:10:00 GMT",
+      "category": "positioning",
+      "what": "Kinaxis raised its outlook and signaled that agentic AI is now entering supply chain planning as a capability direction for the platform.",
+      "why": "Kinaxis is making a stated position on agentic AI reaching supply chain planning, which directly overlaps with ground TADA competes on \u2014 autonomous/agentic planning and AI agents making operational decisions. This is a positioning signal about where Kinaxis is heading with AI agents in supply chain, not merely a stock or earnings update. Keeping despite the Kalkine Media source (a financial/investor news outlet) because the headline substance is a capability/vision claim on TADA's core competitive ground.",
+      "angle": "Kinaxis framing \"agentic AI reaches supply chain planning\" as an outlook-lifting capability is exactly the L1 data-agent conflation TADA pushes against \u2014 query-and-language layers dressed as autonomous execution don't move manufacturers up the maturity ladder.",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNjl3emwwMmdLN3FxbHB3bEdlaV9GU2lGVWhvWE9zb296RXdTQkl0VUdFTTFzNGNqTUZWaWdVdjI5UXhLVkZEV3lkOHgzUWFyTVVOd29kT2UwZjZHRzVNRENxNnJBRlhENXlWWjZ0NmFMMGVfWDRNbE5tTUpzSTFPb1hxUHZacG1SM3VhamZYc2hySjlVQWdBY1BBVkhLZ21XY0lVeTJTZ01tTXRjajFZcVRXQ0R0V3kxR0I5cTNKbVpGck9HQzlnOU45WQ?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "Palantir",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNUJ2dmFOU1NTSERucS1iTkxLdlEzSGx4TUl4dXhHdlVUNl9jSnpJNUxzeEZkaTctdUhwclBBYWxLa0t5X1RVb2VXN1ZDRG0zczNVQ1VSbGJ2WEducFVTemc1cGd0VmRoTkJMZGxTTldCa0NMY1lVSTRiS2lOWVR6QUdLUHJWcG4zNE8tUGhkZ2syeU1lTEJIOXNhalRDTWFwbXJTTVh3YlR5WDdyYWRfeEtITk9kMkQ0eThyLTVFQjFiZk10WjJHaEFycmQ3Y2s4N0kxbVI3bWY?oc=5",
+      "published_at": "Tue, 01 Dec 2026 15:08:00 GMT",
+      "category": "customer",
+      "what": "Palantir signed a five-year agreement with pharmaceutical manufacturer FIS to deploy AI across its operations.",
+      "why": "Pharma manufacturing is a process manufacturing vertical that sits on TADA's competitive ground. A named deployment at a pharmaceutical manufacturer involving AI-powered intelligence for manufacturing operations qualifies as a customer win in physical/process manufacturing. FIS appears to be a pharma manufacturing partner (not the financial services company), and the deployment involves Palantir's AI platform in a manufacturing context \u2014 directly overlapping with TADA's industrial AI positioning. This is worth tracking as a competitive customer signal.",
+      "angle": "Palantir is expanding its commercial manufacturing footprint into pharma process operations \u2014 TADA can counter that AI-powered \"intelligence\" in manufacturing is still a System of Insight unless it closes the Detect\u2192Decide\u2192Do loop with deterministic, auditable execution, not probabilistic AI layered on plant data.",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1Q01lTnl2cHRYeDFoUXA1TDRpalRSZ2tLUG12U3lnakFoRUdORFQwVjJqTVI5NkYzRmtzTFRlWFMtdmUtOTVycWdoOTlVUUdRTHdUMU5rb2wxNHlPRGY3OWlIaEdBdXdOY3JnT082ejBEM2laTXc?oc=5",
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNUJ2dmFOU1NTSERucS1iTkxLdlEzSGx4TUl4dXhHdlVUNl9jSnpJNUxzeEZkaTctdUhwclBBYWxLa0t5X1RVb2VXN1ZDRG0zczNVQ1VSbGJ2WEducFVTemc1cGd0VmRoTkJMZGxTTldCa0NMY1lVSTRiS2lOWVR6QUdLUHJWcG4zNE8tUGhkZ2syeU1lTEJIOXNhalRDTWFwbXJTTVh3YlR5WDdyYWRfeEtITk9kMkQ0eThyLTVFQjFiZk10WjJHaEFycmQ3Y2s4N0kxbVI3bWY?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX3hfTDRGa01vM0lQUmlHY0JmUXR3c1JhY3ZiZ19vcEtzQ0x0V0k1aWtycjY3UjNEVkFsYmd2NWZKSkVtQWgzVTFsTG5lNGRqTm5nSXBqSkIwQzBCZlJlcGxkWWV6b19oVmtWWGQ2NzdidTFxb0ZiZkRQN290bFpDWHJOUm5VTWZwLUpSbE53QnVpTTkyMm9ocHhqZEtZQjFnbzRGSWJFdnJDdlhxSEQyZ3JYcmlBc0RPdU9pTA?oc=5",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZUR3QlU2RmxHZEhkcnVyRGtTVTZ1RzVzV2gyQlBrNjJ5ZG9RdktRNFQtUzVnOFl3bEdqWWZiSTcwZ3pnR2lqaFNGaXFJaWNfeFRqUE1SVE9nVDVQaUx6bGRTWUNEYlpiSHhucHVHNS12bE1fb21yWE42SkJCdVduREhNbEdfc095ZEdsckpvU04zakdKUlhkWGtNRG5qb2xadzJveFhZY1dhTDdYbDhoVTBWeXBIRDN1cEMxczd0VUFfckhNN0xXOVZCc3o1ZjJmZTliQjF5UG9uM2N4VHJsSFdBTnQycTN0eHNJ?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "Palantir",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ2JfM2NTR2x1S282WG93Vld4eU1GaXhadFo1TkRXQjVSVVkzQ0VYSXhIQ1ZRTmprQXdnZl9Icl94Mm4zMnhkOXhOZGRwWDVyOWVxN2lablFZZ24xekRCaC1vZ3QzNkw0MGVUWlRzc1ZyT05CLXMway1rQnR0WVJwWWFGaDRjNUd0dUxUZnFyU0hkOEFmcUFJTE1nbTV6RjhMVlI1elE3ZUh2aDgxcE55NzBFeW91SHFabmlmYmZUakxvRjRnUXhhMFNKUUR3aldRRWRSWA?oc=5",
+      "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "category": "partnership",
+      "what": "Palantir and NVIDIA announced a joint reference architecture for a Sovereign AI Operating System, combining Palantir's Foundry/AIP ontology layer with NVIDIA's AI computing stack.",
+      "why": "Palantir\u2013NVIDIA partnership announcement falls under the ALWAYS KEEP rule (partnership with a major cloud/AI platform) and also qualifies as a product/capability launch (Sovereign AI Operating System Reference Architecture). The ontology/Foundry platform underpins this, and the framing of an \"AI Operating System\" is a direct positioning statement on autonomous decision-making infrastructure \u2014 ground TADA competes on. NVIDIA's industrial and manufacturing customer base makes this commercially relevant beyond government.",
+      "angle": "Palantir is positioning its ontology as the semantic backbone of an \"AI Operating System\" \u2014 TADA can counter that an ontology built for language-model inference is structurally different from a live, deterministic Enterprise State Machine purpose-built for operational execution; calling it an \"operating system\" conflates a data-reasoning layer (L3-L4) with a true System of Action (L6-L7).",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ2JfM2NTR2x1S282WG93Vld4eU1GaXhadFo1TkRXQjVSVVkzQ0VYSXhIQ1ZRTmprQXdnZl9Icl94Mm4zMnhkOXhOZGRwWDVyOWVxN2lablFZZ24xekRCaC1vZ3QzNkw0MGVUWlRzc1ZyT05CLXMway1rQnR0WVJwWWFGaDRjNUd0dUxUZnFyU0hkOEFmcUFJTE1nbTV6RjhMVlI1elE3ZUh2aDgxcE55NzBFeW91SHFabmlmYmZUakxvRjRnUXhhMFNKUUR3aldRRWRSWA?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/",
+      "published_at": "2026-12-08T08:00:00Z",
+      "category": "customer",
+      "what": "Pirelli selected SAP Business Network for Supply Chain to digitize vendor-managed inventory and supplier collaboration.",
+      "why": "Pirelli is a tire manufacturer \u2014 discrete/process manufacturing in a physical supply chain. This is a named customer deployment of SAP Business Network for Supply Chain (VMI/supplier collaboration), which qualifies as a customer win in a physical supply chain vertical. The deployment addresses supplier visibility, inventory planning, and procurement process standardization \u2014 ground TADA competes on.",
+      "angle": "SAP frames structured supplier data-sharing as a \"new model of digital collaboration\" \u2014 but the described outcomes (visibility, reduced manual effort, faster identification of supply variations) are L3-L4 integration capabilities, not L6-L7 autonomous action; TADA can contrast what a live, behavior-aware network model does versus a common information layer that still requires humans to react.",
+      "overlap": true,
+      "sources": [
+        "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG1DQzJDRHVsNE1pR2FSMFV6c0g3MXc3MkoybnczWnBHV2VTMXR1RGhQdk9wQXNGVFFORzhyOTZKMms4Q2xueDc1MnBKanZ0UFFKV0Y3UklHb0VMUF91SmlYY1NfVzFQMEFBaEtoWHhja0JtRFF6MC1PekYxTThJaW5UMTFZTEI1TGtRT1JlbU5MTmlLaDk3bkVfazBRZFE5MDhiSGtSa2M?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3F2S2dqUDBvZy1faG1HMGNfaGdXV3pMVFB6cDlyaDZQdXZwN2dBendxX0JMV1RmUlo4clFrcnZhR2JmYXBLSjl1d255SHB6TFI1OW9NUEdMNmdoZWw1VVBMemxQZ0FCSnhNQkxBMENBYVgtQm1XbGFpYjBkcEtlYzZjckc3LUFMS1VJbHlxY25lUVJmS1R0a0kzaURWUXVhNDlnakVCWGRsZ3VpZHc?oc=5",
+      "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "category": "funding",
+      "what": "SAP announced plans to acquire Reltio, a cloud-native master data management and data unification platform, to make SAP and non-SAP enterprise data AI-ready.",
+      "why": "SAP acquiring Reltio (a master data management / data unification platform) falls squarely on the ALWAYS KEEP list \u2014 it is an acquisition of an AI/data company, and it directly competes with TADA's Digital Duplicate / Industry Action Graph positioning. Reltio specializes in making disparate enterprise data AI-ready through a unified data model, which overlaps with TADA's L4 \"one synchronized model of the enterprise\" and its broader claim of being a live semantic model of the value chain. This signals SAP is trying to close the gap between its L1-L2 systems of record and a true system of insight/action by buying MDM capability rather than building it.",
+      "angle": "SAP is buying its way toward a unified enterprise data model \u2014 the layer TADA's Digital Duplicate already occupies \u2014 but stitching MDM onto a system of record still lands at L3-L4 on the maturity ladder, not at the L6-L7 real-time orchestration and deterministic action TADA delivers.",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3F2S2dqUDBvZy1faG1HMGNfaGdXV3pMVFB6cDlyaDZQdXZwN2dBendxX0JMV1RmUlo4clFrcnZhR2JmYXBLSjl1d255SHB6TFI1OW9NUEdMNmdoZWw1VVBMemxQZ0FCSnhNQkxBMENBYVgtQm1XbGFpYjBkcEtlYzZjckc3LUFMS1VJbHlxY25lUVJmS1R0a0kzaURWUXVhNDlnakVCWGRsZ3VpZHc?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "o9 Solutions",
+      "url": "https://o9solutions.com/solutions/supply-chain-control-tower",
+      "published_at": "",
+      "category": "positioning",
+      "what": "o9 markets its Digital Brain Control Tower as a unified sense-decide-execute platform that translates disruptions into prescriptive actions and enables 70\u201390% touchless planning across the value chain.",
+      "why": "This is o9's own marketing page for their Supply Chain Control Tower, which describes a stated position on ground TADA competes on \u2014 specifically: real-time visibility, disruption sensing, prescriptive resolution options, execution within the platform, and autonomous/touchless planning. This is a direct positioning statement on autonomous execution, systems of action versus systems of record, and AI-assisted operational decisions. It qualifies under the \"stated position on ground TADA competes on\" rule.",
+      "angle": "o9 claims \"solve and execute in one flow\" but the architecture is still a visibility layer sitting on top of existing systems, prescribing options for humans to choose \u2014 that is a System of Insight with an execution button, not a System of Action with a live semantic model that reasons across demand, supply, capacity, and money simultaneously.",
+      "overlap": true,
+      "sources": [
+        "https://o9solutions.com/solutions/supply-chain-control-tower"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "o9 Solutions",
+      "url": "https://o9solutions.com/solutions/production-scheduling",
+      "published_at": "",
+      "category": "positioning",
+      "what": "o9 positions its Production Scheduling module as an AI-driven, execution-ready solution that dynamically responds to intra-day disruptions by integrating demand, inventory, and supply constraints directly into live manufacturing schedules.",
+      "why": "This is a product/capability page for o9's Production Scheduling solution, which takes an explicit position on autonomous, execution-ready, AI-driven planning \u2014 ground TADA directly competes on. The piece claims o9 bridges planning and execution, responds dynamically to intra-day disruptions, and eliminates manual \"grunt work\" via constraint-aware scheduling. That is a stated positioning claim on autonomous/agentic planning and operational execution, which meets the \"stated position on ground TADA competes on\" criterion regardless of whether it is a formal product launch or a marketing page.",
+      "angle": "o9 claims to close the planning-to-execution gap, but its drag-and-drop constraint scheduler still operates as a System of Insight that surfaces options \u2014 TADA's ESM-grounded Action Hub actually changes the state of the enterprise by executing decisions autonomously across partners, not just reprioritizing a Gantt chart.",
+      "overlap": true,
+      "sources": [
+        "https://o9solutions.com/solutions/production-scheduling"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "o9 Solutions",
+      "url": "https://o9solutions.com/solutions/supplier-collaboration",
+      "published_at": "",
+      "category": "positioning",
+      "what": "o9 is marketing a Supplier Collaboration module that claims to replace fragmented, transactional supplier relationships with continuous, multi-tier real-time orchestration across procurement, planning, and supply tiers \u2014 including tariff and disruption response.",
+      "why": "This is o9's own product page for their Supplier Collaboration capability, describing multi-tier supplier orchestration, real-time planning collaboration, and tariff/disruption response \u2014 a stated position on ground TADA competes on (autonomous/agentic planning, real-time network orchestration, systems of action vs. record). It qualifies as a competitor positioning signal even though it is a product marketing page rather than a press release.",
+      "angle": "o9 frames \"bringing suppliers into the planning process\" as network orchestration, but the capability described is a shared forecast/capacity workspace \u2014 still a system of insight (L3-L4 on the maturity ladder), not a closed Detect\u2192Decide\u2192Do loop with deterministic execution; TADA can challenge whether a shared workspace is the same as autonomous multi-tier orchestration.",
+      "overlap": true,
+      "sources": [
+        "https://o9solutions.com/solutions/supplier-collaboration"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "o9 Solutions",
+      "url": "https://o9solutions.com/solutions/supplier-risk-management-docs",
+      "published_at": "",
+      "category": "positioning",
+      "what": "o9 is marketing its Digital Brain platform as an AI-driven supplier risk management solution offering multi-tier visibility, financial impact quantification, and collaborative execution to shift enterprises from reactive alert-triage to structural supply chain resilience.",
+      "why": "This is o9's own product marketing page for their Supplier Risk Management capability on the \"Digital Brain\" platform. It makes explicit positioning claims about multi-tier visibility, financial impact analysis, collaborative execution, and moving from reactive to proactive/structural resilience \u2014 language that directly overlaps with TADA's Detect\u2192Decide\u2192Do loop and its own multi-tier disruption detection claims. It is a stated capability/product position on ground TADA competes on (autonomous/agentic planning, real-time network visibility, operational decision-making), not merely a generic how-to. No publish date is stated, but it qualifies as a positioning item under the \"stated position on ground TADA competes on\" rule regardless of freshness, since it reflects what o9 says it is building and selling.",
+      "angle": "o9 frames \"structural resilience\" as connecting risk signals to parts, suppliers, and orders \u2014 but without a deterministic, live enterprise state machine, that connection remains probabilistic and dashboard-level rather than executable; TADA's ESM grounds every signal in actual BOMs, routes, and capacities and closes the loop into action.",
+      "overlap": true,
+      "sources": [
+        "https://o9solutions.com/solutions/supplier-risk-management-docs"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "o9 Solutions",
+      "url": "https://o9solutions.com/solutions/sales-and-operations-planning",
+      "published_at": "",
+      "category": "positioning",
+      "what": "o9 markets its S&OP module as a real-time, financially integrated \"Digital Twin\" planning engine that replaces monthly cycles with continuous scenario-driven decisions across demand, supply, and finance.",
+      "why": "This is o9's own marketing/product page for their S&OP offering on the \"Digital Brain\" platform. It makes explicit positioning claims on ground TADA competes on \u2014 specifically: a \"Digital Twin\" of the enterprise, real-time planning replacing periodic cycles, financial outcomes embedded in planning decisions, and a single shared data foundation. These are direct claims about moving from reactive reporting to a live system of insight/action, which overlaps squarely with TADA's L4-L6 positioning and the System of Record \u2192 System of Insight \u2192 System of Action framing. It qualifies as a stated position on ground TADA competes on (real-time planning, scenario simulation, agentic/integrated planning). No publish date is stated, but as a product positioning page from a named competitor making explicit capability claims, it meets the \"stated position\" threshold regardless of freshness.",
+      "angle": "o9's \"Digital Brain\" S&OP page claims a live digital twin with financial decisions embedded \u2014 TADA can counter that a system still organized around S&OP cycles and forecast-driven planning is a System of Insight at best (L4-L5), not a System of Action; real-time orchestration requires deterministic execution across the network, not a better planning consensus meeting.",
+      "overlap": true,
+      "sources": [
+        "https://o9solutions.com/solutions/sales-and-operations-planning"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "o9 Solutions",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajJRMG1zNHUtYktSY3UyT1J5X0xiYVBtcW9RazhKY1BKa0NHc0t2T3RjdE1MeVo1akRTS0pSekg4X1VZTEptNmt0WG9xN1BMNFNTU2ZaVlVUS1JOMzhPcW5zMXhvbXluZUVVWlYwNmM1bWM2eFJ2NXkzYlIzVmxBQ25zWk9UQzh2V1ctRg?oc=5",
+      "published_at": "Tue, 08 Dec 2026 11:22:29 GMT",
+      "category": "positioning",
+      "what": "o9 Solutions published or was featured in a piece staking out its vision for AI-driven procurement's future, positioning itself as a leader in that transition.",
+      "why": "The title signals a stated position on AI-driven procurement and autonomous/agentic planning \u2014 ground TADA directly competes on. Even without the article body, the framing \"Securing Procurement's AI-Driven Future\" places o9 in a positioning piece about where AI in procurement is headed, which qualifies under the \"stated position on ground TADA competes on\" rule (autonomous or agentic planning and procurement). This is o9 as subject, taking a forward-looking stance on AI procurement \u2014 not a generic how-to, not a passing mention.",
+      "angle": "o9 is claiming the AI procurement future \u2014 TADA's counter is that vision-level positioning without deterministic, auditable execution is still a System of Insight dressed up as a System of Action; procurement AI that can't ground decisions in a live operational model is still probabilistic guesswork at the moment of commitment.",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajJRMG1zNHUtYktSY3UyT1J5X0xiYVBtcW9RazhKY1BKa0NHc0t2T3RjdE1MeVo1akRTS0pSekg4X1VZTEptNmt0WG9xN1BMNFNTU2ZaVlVUS1JOMzhPcW5zMXhvbXluZUVVWlYwNmM1bWM2eFJ2NXkzYlIzVmxBQ25zWk9UQzh2V1ctRg?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "FourKites",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONVBjTU5xRUtweUQ5Wks4TlBkNkVfdUc0T29vTGM1VXdaVlE5bjNxcHl5ZmQyVGh2TnNJNHJaaDMxb1I3UWJQM3I4T2VuVU9DZ2ZVUTR0R3owa3I5dEFNVEVmd1U5MXBfYWtodHVoSGd2enNUTHg3R01aNmtoSmJxbjVReFNKR0x4b3JyZE9HU0hLMUhfY0VpbjVUWHJHd0E5X0lRVU1UUXo0Q0tQ?oc=5",
+      "published_at": "Thu, 03 Dec 2026 01:17:30 GMT",
+      "category": "funding",
+      "what": "Tracxn published a summary of FourKites' funding rounds and investor list as of late 2026.",
+      "why": "This is a funding/investor tracking page from Tracxn about FourKites' historical funding rounds. It qualifies under the \"funding\" category as a signal about FourKites' financial backing and investor profile, which is relevant competitive intelligence for TADA.",
+      "angle": "",
+      "overlap": false,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxONVBjTU5xRUtweUQ5Wks4TlBkNkVfdUc0T29vTGM1VXdaVlE5bjNxcHl5ZmQyVGh2TnNJNHJaaDMxb1I3UWJQM3I4T2VuVU9DZ2ZVUTR0R3owa3I5dEFNVEVmd1U5MXBfYWtodHVoSGd2enNUTHg3R01aNmtoSmJxbjVReFNKR0x4b3JyZE9HU0hLMUhfY0VpbjVUWHJHd0E5X0lRVU1UUXo0Q0tQ?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFhKWlppdUcxc3Z1RldWRF8yV0VBZXVkY0sxZWpPUTd1TVpMem9qbzRldXUyUWJTbTZlVnlMYXpVck1XZUxDVkVkMEI0Zk54bUhydkdzYkd6alBjNEVqVHkxTkRrSzA5Rld0bHpzaFFMTHRkdFRhM1RkRUc2cEtjRFNhalpKWTg?oc=5",
+      "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "category": "security",
+      "what": "SAP has patched critical security vulnerabilities affecting S/4HANA and NetWeaver, two of its core enterprise platform products.",
+      "why": "This is a security patch notice for critical vulnerabilities in SAP S/4HANA and NetWeaver. The inclusion criteria require an actual security incident at the competitor \u2014 a breach, intrusion, data exposure, ransomware, or critical vulnerability in their product. Critical vulnerabilities in SAP's core ERP products (S/4HANA and NetWeaver) qualify under \"critical vulnerability in their product\" and are relevant because buyers raise platform security risk in deals, particularly when evaluating whether to deepen dependency on SAP's stack versus adopting complementary platforms like TADA's Digital Duplicate.",
+      "angle": "Critical flaws in the ERP backbone reinforce the risk of over-consolidating intelligence and execution inside a single vendor's stack \u2014 a live argument for TADA's non-rip-and-replace, sits-on-top positioning.",
+      "overlap": false,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFhKWlppdUcxc3Z1RldWRF8yV0VBZXVkY0sxZWpPUTd1TVpMem9qbzRldXUyUWJTbTZlVnlMYXpVck1XZUxDVkVkMEI0Zk54bUhydkdzYkd6alBjNEVqVHkxTkRrSzA5Rld0bHpzaFFMTHRkdFRhM1RkRUc2cEtjRFNhalpKWTg?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "o9 Solutions",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2NkSFRYOE9VXzRybEVHdlpjNVltdXRBdDl6UDB6bENfYWhPdkR6elplRzF3SGNoUkNMcWE3SURwdDdzb2wxalF1OGs1ZkJaQjBncENVS3JwVm5uTWlFUnRxZFJWTjNobXJXMlpwS2tkclcxcjVKMTdwZkprVHViNk4xUnp2TTlydGozelQ3TFVYNDFuS2gxNmhB?oc=5",
+      "published_at": "Wed, 02 Dec 2026 13:00:00 GMT",
+      "category": "partnership",
+      "what": "o9 Solutions has joined the Open Secure AI Alliance, a consortium focused on secure AI standards and interoperability.",
+      "why": "o9 joining an industry alliance (Open Secure AI Alliance) qualifies under the \"joining an industry alliance, consortium or standards body\" keep rule.",
+      "angle": "",
+      "overlap": false,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2NkSFRYOE9VXzRybEVHdlpjNVltdXRBdDl6UDB6bENfYWhPdkR6elplRzF3SGNoUkNMcWE3SURwdDdzb2wxalF1OGs1ZkJaQjBncENVS3JwVm5uTWlFUnRxZFJWTjNobXJXMlpwS2tkclcxcjVKMTdwZkprVHViNk4xUnp2TTlydGozelQ3TFVYNDFuS2gxNmhB?oc=5"
+      ]
+    }
+  ],
+  "verdicts": [
+    {
+      "competitor": "SAP",
+      "title": "SAP Is Part of the First United Nations Youth Townhall to Prepare the Next Generation for an AI-Shaped Future",
+      "url": "https://news.sap.com/2026/12/first-un-youth-townhall-prepare-next-generation-ai-shaped-future/",
+      "include": false,
+      "category": "",
+      "why": "Corporate culture/CSR post about SAP's involvement in a UN Youth Townhall focused on youth education and AI workforce preparation. This is a social responsibility and HR initiative, not a product launch, customer win, partnership, funding, acquisition, analyst placement, C-suite change, positioning statement, or security incident. It falls squarely into the \"corporate culture or CSR posts\" exclusion."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP Business Network Selected by Pirelli to Enhance Vendor-Managed Inventory Collaboration",
+      "url": "https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration/",
+      "include": true,
+      "category": "customer",
+      "why": "Pirelli is a tire manufacturer \u2014 discrete/process manufacturing in a physical supply chain. This is a named customer deployment of SAP Business Network for Supply Chain (VMI/supplier collaboration), which qualifies as a customer win in a physical supply chain vertical. The deployment addresses supplier visibility, inventory planning, and procurement process standardization \u2014 ground TADA competes on."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Keeping SAP\u2019s Background Processes Running",
+      "url": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running/",
+      "include": false,
+      "category": "",
+      "why": "This is Redwood Software's own news about its SAP integration product (RunMyJobs). The competitor under review is SAP, but SAP is merely the platform being attached to here \u2014 Redwood is the subject. Per the rules, a third party announcing its own product or service \"for\" the competitor's platform is that third party's news, not the competitor's. SAP made no announcement, launched no capability, and took no stated position here."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
+      "url": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger/",
+      "include": false,
+      "category": "",
+      "why": "Internal finance leadership reorganization within SAP's Global Finance and Administration function \u2014 not a C-suite or head-of-product change in supply chain, AI, or any area TADA competes on. Behrendt and Steiger are finance/CFO-track roles, not product, technology, or supply chain leadership. Fails all INCLUDE criteria: no product launch, no customer win, no partnership, no funding, no analyst placement, no relevant C-suite change, no positioning statement on competitive ground, no security incident, and nothing on the ALWAYS KEEP list."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Helping Build India\u2019s Future with Inclusive Social Impact Investments",
+      "url": "https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/",
+      "include": false,
+      "category": "",
+      "why": "Corporate CSR/social responsibility post about SAP India's education and skilling programs for disadvantaged communities. Explicitly excluded by the rule against \"corporate culture or CSR posts.\" No product launch, no customer win, no partnership, no funding, no analyst placement, no C-suite change, no security incident, no positioning statement on ground TADA competes on, and not on the ALWAYS KEEP list."
+    },
+    {
+      "competitor": "SAP",
+      "title": "RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP",
+      "url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/",
+      "include": false,
+      "category": "",
+      "why": "This is a customer win article for SAP S/4HANA Cloud Public Edition and SAP Integrated Product Development at RK Rose+Krieger, a German precision engineering/industrial automation manufacturer \u2014 a physical discrete manufacturing company that fits the supply chain customer category. However, the article is a SAP-published promotional piece about a small company (190 employees, ~\u20ac28M revenue) implementing ERP and PLM integration. It is not about supply chain planning, IBP, agentic AI, or any of the capability areas TADA competes on \u2014 it is a standard ERP + product lifecycle management deployment story. The customer is in the right industry but the deployment scope (CAD/PLM/ERP connectivity) is below the competitive ground TADA operates on, and the company is far too small to be relevant to TADA's $1B+ manufacturer audience. The article also originates from SAP's own channel and reads as a promotional case study with no debatable claim."
+    },
+    {
+      "competitor": "SAP",
+      "title": "COP31: After Antalya, the Economy Leads",
+      "url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
+      "include": false,
+      "category": "",
+      "why": "This is a COP31 climate diplomacy recap published on SAP's own channel. It covers geopolitical/sustainability narrative around clean energy and electrification commitments. It is not a product launch, customer win, partnership, funding event, analyst placement, C-suite change, security incident, or a stated position on autonomous execution, agentic planning, or any ground TADA competes on. It does not appear on the ALWAYS KEEP list. The passing reference to \"AI-driven sustainability solutions\" and \"Autonomous Enterprise\" is marketing framing attached to a CSR/climate post, not a substantive product or positioning claim."
+    },
+    {
+      "competitor": "SAP",
+      "title": "AI May Find the Perfect Gift, But Trusted Brands Still Win the Holidays",
+      "url": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
+      "include": false,
+      "category": "",
+      "why": "Consumer retail/CX story about holiday shopping behavior, AI gift recommendations, and brand loyalty. The subject is consumer retail commerce, not physical supply chain, industrial manufacturing, or any of TADA's competitive ground. No product launch, no supply chain customer win, no positioning on autonomous execution or agentic planning \u2014 it is a marketing/CX piece anchored to ShopGoodwill.com. Fails audience match (consumer retail, not $1B+ industrial manufacturer) and is not on the ALWAYS KEEP list."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Supply Chain Planning",
+      "url": "https://o9solutions.com/solutions/supply-chain-planning",
+      "include": false,
+      "category": "",
+      "why": "This is o9's own product marketing page for their Supply Chain Planning offering \u2014 it makes explicit capability claims (unified data model, touchless automation, agentic/AI-driven planning, scenario planning, operational execution) that directly overlap with ground TADA competes on, and includes stated business-value outcomes across manufacturing-adjacent industries. This qualifies as a stated position on autonomous/agentic planning and systems of action versus systems of record. However, it has no publish date and is a standing product page rather than a new launch, vision statement, or capability announcement \u2014 it describes existing marketed capabilities rather than a new move. The Food & Beverage customer examples are CPG-adjacent rather than heavy industrial. The page itself is not an event (no launch, no customer win announcement, no partnership, no funding, no Gartner placement, no people change, no security incident). It is generic product marketing collateral with no debatable thesis and no datable signal. It fails the \"is one of the qualifying event types\" test \u2014 it is not a product launch, not a named customer win in a qualifying vertical, not a partnership, not funding, not an analyst placement, not a people change, not a security incident, and while it touches positioning ground, it does so as evergreen marketing copy rather than a stated forward-looking position or vision piece."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Supply Chain Control Tower",
+      "url": "https://o9solutions.com/solutions/supply-chain-control-tower",
+      "include": true,
+      "category": "positioning",
+      "why": "This is o9's own marketing page for their Supply Chain Control Tower, which describes a stated position on ground TADA competes on \u2014 specifically: real-time visibility, disruption sensing, prescriptive resolution options, execution within the platform, and autonomous/touchless planning. This is a direct positioning statement on autonomous execution, systems of action versus systems of record, and AI-assisted operational decisions. It qualifies under the \"stated position on ground TADA competes on\" rule."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Production Scheduling",
+      "url": "https://o9solutions.com/solutions/production-scheduling",
+      "include": true,
+      "category": "positioning",
+      "why": "This is a product/capability page for o9's Production Scheduling solution, which takes an explicit position on autonomous, execution-ready, AI-driven planning \u2014 ground TADA directly competes on. The piece claims o9 bridges planning and execution, responds dynamically to intra-day disruptions, and eliminates manual \"grunt work\" via constraint-aware scheduling. That is a stated positioning claim on autonomous/agentic planning and operational execution, which meets the \"stated position on ground TADA competes on\" criterion regardless of whether it is a formal product launch or a marketing page."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Inventory Optimization",
+      "url": "https://o9solutions.com/solutions/multi-echelon-inventory-optimization",
+      "include": false,
+      "category": "",
+      "why": "This is o9's own product marketing page for their Multi-Echelon Inventory Optimization (MEIO) capability on the Digital Brain platform. It describes scenario planning for disruptions, end-to-end network visibility, and \"touchless planning\" (autonomous/minimal-human-intervention execution) \u2014 all ground TADA competes on directly. The positioning of MEIO as a network-wide, real-time, scenario-capable system touches TADA's Detect/Decide/Do loop and autonomous planning claims. However, this is undated product marketing content, not a launch, a named customer win in a qualifying physical supply chain, a partnership, funding event, analyst placement, people change, or a stated competitive position on autonomous execution/agentic planning. The business value examples are anonymous (no named customers) and skew toward Food & Beverage/CPG rather than industrial/discrete manufacturing. It is generic capability marketing with no debatable claim and no qualifying event trigger. It fails the \"product launch or major new capability\" test because there is no announced release date or new feature \u2014 this reads as evergreen positioning copy. It also fails the \"stated position on autonomous/agentic planning\" test because it describes optimization features, not a vision or claim about autonomy or systems of action."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Supplier Collaboration",
+      "url": "https://o9solutions.com/solutions/supplier-collaboration",
+      "include": true,
+      "category": "positioning",
+      "why": "This is o9's own product page for their Supplier Collaboration capability, describing multi-tier supplier orchestration, real-time planning collaboration, and tariff/disruption response \u2014 a stated position on ground TADA competes on (autonomous/agentic planning, real-time network orchestration, systems of action vs. record). It qualifies as a competitor positioning signal even though it is a product marketing page rather than a press release."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Supplier Risk Management",
+      "url": "https://o9solutions.com/solutions/supplier-risk-management-docs",
+      "include": true,
+      "category": "positioning",
+      "why": "This is o9's own product marketing page for their Supplier Risk Management capability on the \"Digital Brain\" platform. It makes explicit positioning claims about multi-tier visibility, financial impact analysis, collaborative execution, and moving from reactive to proactive/structural resilience \u2014 language that directly overlaps with TADA's Detect\u2192Decide\u2192Do loop and its own multi-tier disruption detection claims. It is a stated capability/product position on ground TADA competes on (autonomous/agentic planning, real-time network visibility, operational decision-making), not merely a generic how-to. No publish date is stated, but it qualifies as a positioning item under the \"stated position on ground TADA competes on\" rule regardless of freshness, since it reflects what o9 says it is building and selling."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Integrated Business Planning",
+      "url": "https://o9solutions.com/solutions/integrated-business-planning",
+      "include": false,
+      "category": "",
+      "why": "This is a product marketing/capability page from o9's own channel with no stated publish date. It describes o9's IBP platform features (Enterprise Knowledge Graph, unified P&L model, scenario planning) and claims business value metrics across industries including Food & Beverage. The content makes explicit positioning claims on ground TADA competes on \u2014 specifically, a live graph connecting enterprise data, real-time financial translation of operational decisions, and scenario planning \u2014 that directly overlap with TADA's Industry Action Graph, ESM, and Decide layer claims. However, the customer examples cited are Food & Beverage (CPG-adjacent), not industrial/discrete manufacturing. The piece itself is an undated product page, not a launch announcement or new capability. It does not represent a new product launch, a named supply-chain customer win in a qualifying vertical, a partnership, funding, analyst placement, personnel change, or security incident. It is essentially evergreen marketing collateral. Despite the positioning overlap, it fails to meet any of the discrete inclusion categories \u2014 it is a static capability/marketing page, not an event or stated position shift that TADA needs to track."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Sales & Operations Planning",
+      "url": "https://o9solutions.com/solutions/sales-and-operations-planning",
+      "include": true,
+      "category": "positioning",
+      "why": "This is o9's own marketing/product page for their S&OP offering on the \"Digital Brain\" platform. It makes explicit positioning claims on ground TADA competes on \u2014 specifically: a \"Digital Twin\" of the enterprise, real-time planning replacing periodic cycles, financial outcomes embedded in planning decisions, and a single shared data foundation. These are direct claims about moving from reactive reporting to a live system of insight/action, which overlaps squarely with TADA's L4-L6 positioning and the System of Record \u2192 System of Insight \u2192 System of Action framing. It qualifies as a stated position on ground TADA competes on (real-time planning, scenario simulation, agentic/integrated planning). No publish date is stated, but as a product positioning page from a named competitor making explicit capability claims, it meets the \"stated position\" threshold regardless of freshness."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Revenue Growth Management",
+      "url": "https://o9solutions.com/solutions/revenue-growth-management",
+      "include": false,
+      "category": "",
+      "why": "This is a product/capability page for o9's Revenue Growth Management offering. It describes a commercial planning product (pricing, promotions, portfolio, trade promotion management) integrated with IBP. The content is oriented toward Consumer and Retail audiences (the linked event is explicitly \"Consumer and Retail\"), not industrial/discrete manufacturing supply chain. It makes no claim on autonomous execution, agentic planning, or systems of action versus systems of record. It is essentially a product marketing page with an event announcement attached \u2014 no debatable thesis, no customer win in a physical supply chain, no partnership, no funding, no analyst placement, no C-suite change, and no security incident. The \"real-time scenario modeling\" and \"AI-powered\" language overlaps loosely with TADA claims, but the product domain (commercial/revenue planning for CPG/retail) is not ground TADA competes on. This fails the \"product launch or major new capability\" bar because it is a standing capability/marketing page with no stated publish date, and it fails every other inclusion category."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "Trade Promotion Management",
+      "url": "https://o9solutions.com/solutions/promotion-management-simulation-optimization",
+      "include": false,
+      "category": "",
+      "why": "This is a product capability overview page for o9's Trade Promotion Management offering \u2014 no launch date, no customer win, no partnership, no funding event, and no C-suite change. It is a generic capability/marketing description of an existing product area. The content is CPG/consumer-facing by explicit design (\"trade promotions remain one of the largest commercial investments for consumer-facing organizations\") and does not address autonomous execution, agentic planning, or systems of action versus systems of record. It takes no debatable position on ground TADA competes on \u2014 it is a product feature summary, not a launch announcement or a stated competitive positioning. Fails \"product launch or major new capability\" (no launch event stated), fails \"positioning\" (no claim about autonomous execution or systems of action), and the audience (CPG/consumer-facing) is outside TADA's core competitive ground."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "About Palantir - Palantir",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUzFRTEh6c3RWVzI4NG1ybDMxeHhmRVVNU1VmaFJLOE0ycWpSN052bnNNWkZYOElpMlh4am90Rl9WU0V0Nk5wcFlZalg5dmpROTNCVVZyZF96Ukc1QjlqVUVkQUQ5akJVWm5CSlYtdVhTX21TbkV4c2NsMmtTdHZ3azZxWHlCMnhxUkpvdVZOb2xCb1RKbXByN3ZWamxrUWF1NExOY0NHWGxXM096Z01jTXV6T1BSMHVSa2NDYjFUYVM0MmVIVnBHZnR0M2lRbTMySWgyTUJrZ3BKNmc?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The article body is empty \u2014 there is no content to evaluate beyond a title that appears to be a generic \"About Palantir\" corporate page, which is a corporate profile/boilerplate page, not a news event. It falls into none of the qualifying categories (product launch, customer win, partnership, funding, analyst placement, people change, positioning statement, or security incident). No actionable signal present."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Shares Climb 6% as Italy's FIS Signs Five-Year AI Manufacturing Pact - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1Q01lTnl2cHRYeDFoUXA1TDRpalRSZ2tLUG12U3lnakFoRUdORFQwVjJqTVI5NkYzRmtzTFRlWFMtdmUtOTVycWdoOTlVUUdRTHdUMU5rb2wxNHlPRGY3OWlIaEdBdXdOY3JnT082ejBEM2laTXc?oc=5",
+      "include": true,
+      "category": "customer",
+      "why": "Keeping \u2014 FIS (Fabbrica Italiana Sintetici or similar Italian manufacturer) signing a five-year AI manufacturing pact with Palantir is a named customer win in a physical manufacturing vertical, which falls squarely within the customer-win inclusion criteria. This is a commercial (non-government) industrial manufacturing deployment, directly on ground TADA competes on."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir\u2019s Louis Mosley reveals his AI fear: \u2018What if we no longer live in a world where the West can be sovereign over its own fate?\u2019 - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlR3hEczYxdFktQzVHRThFQXdyREFnQVNwVmZCVVozSUpYTkxqaWlmNzNidWVzY01nNnZIYU9zNWdzTzlYVkxQR0I0R08zdXZ2TnZfU3QyY3h5UXMtaGt4VThGdlNtUEpQVWV0cm13?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is an executive interview focused on Louis Mosley's geopolitical and sovereignty fears about AI \u2014 a macro/political opinion piece with no product announcement, no customer win, no platform partnership, no positioning statement on autonomous execution or supply chain, and no claim on ground TADA competes on. It does not fall into any of the ALWAYS KEEP categories for Palantir (no Foundry/AIP announcement, no ontology/digital-twin statement, no commercial expansion, no manufacturing customer, no ERP partnership, no autonomous decision-making positioning, no acquisition). The subject is Western AI sovereignty anxiety, not supply chain or industrial operations."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Is Down 13% From Its High. Here's the Price at Which I'd Buy - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFdzMDJadE0zbTZ2RW9VcC00WHU3SWFDazZtS012RHBMcno2YURJbFFkQVFBR2RaR1Z1MV8yNDlQSUFIbzNrMnBpcnh3V1l0aDlTMFotSUcyU2ZOOWJWaFctTVJYZk5jcExLMkhjNk1hN2pUdGg5cERPT0VxclVSdDdwM1NGT2VzaHpURTFqdjhTVWRJWUtEc3hoSjlOd1M2N08tODFja2d5T3BiY3ZF?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Share price movement and buy/sell price target from a retail investment publication \u2014 explicitly a stock forecast/analyst price target, not a product, customer, partnership, or positioning story."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "A $100 Billion Reason to Buy Palantir Stock Now - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMDlFRTFqei1MR0J5ZHZxWFN3Y0Z5dGJ6dVdUVnRGczBjUkhPZEF0WHlJM0hTVEZFRk1SbXp6dkx2WkpuQmFlUHJuZFRSUHJmbXlKTVFpaWVqVV9qSXl6ckxIVU5CQ29RZlNPQTFCTm8wTFNZaTh0V242dGxGcGcxWDhPMXF0Q2taRXpvV1cxSTRoRlBo?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Analyst price target / stock forecast with no product, customer, partnership, or positioning content \u2014 explicitly excluded by the skip rules."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6% - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRnZNMzVhMjZqY280blFoOHdZbEMyWE9Nd1d2dnNpODRQMk9UTERtYlY1azlPZ21DSGpMeGFQaXdud0JfUnpFdHVTazVxNTB6cVFZTE1aaWY2R095SHBGNEZFQ2pfVlFqcXRfdTdnRkcyaHNSZzFMNFdfUEJibFF0QVRkd2hxSFFpZEJ3eDdtNW55cG11VEk2V01waGgwLU94d250N3pzNnMtOFJJVFBlVjNpUEdWcjZtZ3ZDcVBDdkhMVzZMRmxoWHpodFFnaVdGWkhIT3lyVEN5SzBsZXM1aTdxcFk2Y2tYOHJmMklR?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a stock market story about Ondas Holdings gaining share price after unveiling a Palantir-backed AI battle planning platform for drones/defence. The subject is Ondas, not Palantir \u2014 Palantir is merely a backer/partner mentioned in passing. The article is a share price move and analyst price target story about a drone/defence company, not about Palantir's supply chain, manufacturing, or industrial positioning. It fails on multiple grounds: share price moves are explicitly excluded, the subject is not Palantir, and the content is defence/drone battle planning with no supply chain or logistics angle."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Foundry News Publishes a Searchable Record of Every Palantir US Patent - The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb3k5Rkh5SHZybWJ0NmhVaVNVeHB2UHhId09RU3R4bUZuM0pWRWJBb1owUmtwMUhqNzZlc0lidVBBR1B5dVVGNi1HZjM3dmpPa1hla3dyM3BNeUdJR3pieWcxTWZ3eXFTd0hvajN0X3RJS1M4VGpEZnVaZ051MEZiTzBSN2pOSmwyd3F4LVAyaThFYjFpSDVkdGxMdTJwaUNFSldRR0dfdi0teVpDRE1WekRIVkh2OVA4YjdaRnRpT1VoVEpvSXlwbUlxTjU?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a news item about a third-party publication (Foundry News) compiling a searchable database of Palantir's patents. Palantir is not the subject making an announcement; a third party is publishing a reference index. This is a passing mention/listicle-style item with no product launch, customer win, partnership, funding event, executive change, security incident, or positioning statement. It contains no debatable claim and no signal on ground TADA competes on."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Technologies Tokenized Stock (Robinhood) price today, PLTR to USD live price, marketcap and chart - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUpxQXF0c1A1bU1GYW5RN1NwaDlKWjdDZ2pEWUxFbTBJcktnWS1wVWc2d2o3X0pzNm5xNHpJYjhCNi03UEVwSldlSkMzUmxQbGRzazdaVG1weGNIbzFEeWhoMkQ2T1J2NmE3Yk5jejZjaE95R3lSZUxNU2Z1Q0tqR2E3V2U3X1RVdTRudlZR?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Share price / market data quote page \u2014 explicitly listed as a skip rule (\"share price moves, analyst price targets, stock forecasts and quote pages\")."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Technologies Inc. (PLTR) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tS1BCeDc3NzRoYzdyWWFJU29fU09PYmN2MGFmS2hXMktYNFdtNFJUMWtxT0duOVpXU2QyTVRjcFptbGwtU04tVWlJbkFncURiaHc?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a Yahoo Finance stock quote/price history page for Palantir (PLTR) \u2014 it is a share price and financial data page with no article body, no product news, no customer win, no partnership, and no strategic claim. It fails the explicit \"share price moves\" and \"quote pages\" skip rule."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1EwajdPUmZZM2FlZTA1LW5QdVk2WWZQWU1wZVkyX0QwaElUZHk5ZjdubVFwOHlrbExWdnY0R1FZM3ZscEpLTGZ3Z2hKZnNNRHZrbFd5NUV1OUZLWFNGRmRYV0lkOTJqbjB4WE9fT1ZiTm1fay1LSnZfaEFRb1gySjhLSUNIRE1jcFVPNlNIWmZSckJ4?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Share price analysis and stock valuation article \u2014 this is exactly the \"share price moves, analyst price targets, stock forecasts and quote pages\" exclusion."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNUJ2dmFOU1NTSERucS1iTkxLdlEzSGx4TUl4dXhHdlVUNl9jSnpJNUxzeEZkaTctdUhwclBBYWxLa0t5X1RVb2VXN1ZDRG0zczNVQ1VSbGJ2WEducFVTemc1cGd0VmRoTkJMZGxTTldCa0NMY1lVSTRiS2lOWVR6QUdLUHJWcG4zNE8tUGhkZ2syeU1lTEJIOXNhalRDTWFwbXJTTVh3YlR5WDdyYWRfeEtITk9kMkQ0eThyLTVFQjFiZk10WjJHaEFycmQ3Y2s4N0kxbVI3bWY?oc=5",
+      "include": true,
+      "category": "customer",
+      "why": "Pharma manufacturing is a process manufacturing vertical that sits on TADA's competitive ground. A named deployment at a pharmaceutical manufacturer involving AI-powered intelligence for manufacturing operations qualifies as a customer win in physical/process manufacturing. FIS appears to be a pharma manufacturing partner (not the financial services company), and the deployment involves Palantir's AI platform in a manufacturing context \u2014 directly overlapping with TADA's industrial AI positioning. This is worth tracking as a competitive customer signal."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir signs five-year deal with FIS to bring AI to pharmaceutical manufacturing (PLTR:NASDAQ) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX3hfTDRGa01vM0lQUmlHY0JmUXR3c1JhY3ZiZ19vcEtzQ0x0V0k1aWtycjY3UjNEVkFsYmd2NWZKSkVtQWgzVTFsTG5lNGRqTm5nSXBqSkIwQzBCZlJlcGxkWWV6b19oVmtWWGQ2NzdidTFxb0ZiZkRQN290bFpDWHJOUm5VTWZwLUpSbE53QnVpTTkyMm9ocHhqZEtZQjFnbzRGSWJFdnJDdlhxSEQyZ3JYcmlBc0RPdU9pTA?oc=5",
+      "include": true,
+      "category": "customer",
+      "why": "Pharma manufacturing is a process manufacturing vertical that sits on the ground TADA competes on; a named five-year deployment at FIS (a pharma manufacturer) for AI-driven manufacturing operations is a qualifying customer win in physical/process manufacturing."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Strikes Five-Year AI Deal With Bain Capital-Backed FIS To Optimize Drug Manufacturing - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZUR3QlU2RmxHZEhkcnVyRGtTVTZ1RzVzV2gyQlBrNjJ5ZG9RdktRNFQtUzVnOFl3bEdqWWZiSTcwZ3pnR2lqaFNGaXFJaWNfeFRqUE1SVE9nVDVQaUx6bGRTWUNEYlpiSHhucHVHNS12bE1fb21yWE42SkJCdVduREhNbEdfc095ZEdsckpvU04zakdKUlhkWGtNRG5qb2xadzJveFhZY1dhTDdYbDhoVTBWeXBIRDN1cEMxczd0VUFfckhNN0xXOVZCc3o1ZjJmZTliQjF5UG9uM2N4VHJsSFdBTnQycTN0eHNJ?oc=5",
+      "include": true,
+      "category": "customer",
+      "why": "Pharma manufacturing is process manufacturing and falls within the physical supply chain customer types listed. FIS (a Bain Capital-backed firm) deploying Palantir to optimize drug manufacturing is a named customer win in process manufacturing \u2014 a sector TADA competes in (Stryker is a TADA reference customer). This qualifies as a customer win in a physical supply chain vertical."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Announces Five-Year AI Manufacturing Partnership with FIS - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWUV3NmJiSk55R1dxRUozWTBiRndkUzFFeUhhNUhIZHRYeEplUDlnN2lVRjdoeURBU0JOUVNXU09yaW5ITkRqbzJEMk1PYkJQNWJ5U2xFb3V2SXRtVnF1Q2VYMWNHTHc0cDdzME55djh4LWVpeExOa2Jxa3B6TTdya0xTcm12R3VlQ1V5eGdwSWxUUQ?oc=5",
+      "include": false,
+      "category": "",
+      "why": "\"FIS\" most likely refers to Fidelity National Information Services, a financial technology/payments company \u2014 not a physical supply chain, manufacturing, or industrial company. A Palantir AI manufacturing partnership with a fintech firm does not land on ground TADA competes on (discrete/process manufacturing, industrial, distribution, etc.). Even if \"FIS\" refers to another entity, the article body is empty and the title gives no indication of a physical supply chain customer. Fails the customer-in-physical-supply-chain test; financial services is explicitly excluded (\"a named deployment at a bank, insurer...is NOT one\")."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir and NVIDIA Team to Deliver Sovereign AI Operating System Reference Architecture - Palantir IR",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ2JfM2NTR2x1S282WG93Vld4eU1GaXhadFo1TkRXQjVSVVkzQ0VYSXhIQ1ZRTmprQXdnZl9Icl94Mm4zMnhkOXhOZGRwWDVyOWVxN2lablFZZ24xekRCaC1vZ3QzNkw0MGVUWlRzc1ZyT05CLXMway1rQnR0WVJwWWFGaDRjNUd0dUxUZnFyU0hkOEFmcUFJTE1nbTV6RjhMVlI1elE3ZUh2aDgxcE55NzBFeW91SHFabmlmYmZUakxvRjRnUXhhMFNKUUR3aldRRWRSWA?oc=5",
+      "include": true,
+      "category": "partnership",
+      "why": "Palantir\u2013NVIDIA partnership announcement falls under the ALWAYS KEEP rule (partnership with a major cloud/AI platform) and also qualifies as a product/capability launch (Sovereign AI Operating System Reference Architecture). The ontology/Foundry platform underpins this, and the framing of an \"AI Operating System\" is a direct positioning statement on autonomous decision-making infrastructure \u2014 ground TADA competes on. NVIDIA's industrial and manufacturing customer base makes this commercially relevant beyond government."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing - Digital Health News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Pharma manufacturing is a process-manufacturing vertical that sits on the ground TADA competes on; a five-year Palantir\u2013FIS partnership targeting pharmaceutical manufacturing is a named deployment/partnership in a physical supply chain context. However, FIS is a financial technology company (banking/payments infrastructure), not a pharma manufacturer or ERP/cloud platform in TADA's partnership sense \u2014 FIS is the subject here, not a platform TADA's positioning references. The partnership appears to be FIS using Palantir's AI for its own fintech operations or to offer services to pharma clients, rather than Palantir winning a pharma manufacturing customer or partnering with an ERP/cloud platform. Without the article body it is difficult to be certain, but the framing \"FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing\" with FIS as a fintech intermediary means Palantir is not the direct customer-of-record in a pharma plant, and FIS is not an ERP/cloud platform from the always-keep list. This does not meet the customer-win test (FIS is not a physical supply chain operator) nor the ERP/cloud-platform partnership test, and there is no article body to surface a positioning statement or capability announcement that would qualify under other criteria."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP Business Network Selected by Pirelli to Enhance Vendor-Managed Inventory Collaboration - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG1DQzJDRHVsNE1pR2FSMFV6c0g3MXc3MkoybnczWnBHV2VTMXR1RGhQdk9wQXNGVFFORzhyOTZKMms4Q2xueDc1MnBKanZ0UFFKV0Y3UklHb0VMUF91SmlYY1NfVzFQMEFBaEtoWHhja0JtRFF6MC1PekYxTThJaW5UMTFZTEI1TGtRT1JlbU5MTmlLaDk3bkVfazBRZFE5MDhiSGtSa2M?oc=5",
+      "include": true,
+      "category": "customer",
+      "why": "Pirelli is a discrete/process manufacturer (tyres) \u2014 a physical supply chain customer win. SAP Business Network selected for vendor-managed inventory collaboration is a named deployment in manufacturing, which qualifies. However, this is a transactional business-development announcement with no debatable claim and no positioning statement \u2014 it is a plain customer win entry for the competitor tracking log, which is exactly what the INCLUDE criteria allow (customer win in a physical supply chain). Keep as customer win."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Amazon Business, DPW &amp; SAP: Top 5 Procurement Stories - Procurement Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVjQ1WWc2Q0lURjhqNWpVeDY2WWRsWEh1SXhMcE8yQ19xanBoamVmcGtETW1qSTFfLTVkSWUxVTJnOUk4c1MtazhfUjdJZ1hTZk1kb0o0LTFYY2FBMElETk1tVmhIbnFpeWpCRHdmYXBRLXhUbU9HUWEzSV9jQk9xLWZSVm1MaEdadnZSVXlUcTB1UQ?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a listicle/roundup (\"Top 5 Procurement Stories\") covering multiple companies including Amazon Business, DPW, and SAP. It fails the multi-thread/listicle rule \u2014 it's a digest of disparate stories rather than a single-thesis piece about SAP. The body is empty, and the title confirms it's a roundup format. Even if SAP appears, it's a passing mention in a multi-subject listicle, which is an explicit skip rule."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP SE (SAP) Grew Its Cloud Backlog by 26%: Is AI Disruption Becoming Less of a Concern? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUROaEl6UUtKLWVwQ2Z0c1hIaHVrMWxXdGw1V29LYmNNOHlEOWdCYWFXeTFDd2xVc21sNUJPVEpIbUJNdzFVMkxjS0xmQkNmeFJiUjhoSFROQmZROTc3a2d2YngyLWRQcmpuTHVWYVhiUEpabTgwUXBFOW5Iemt6bXBtMkY0WGpOVExwZDYzMA?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a stock/financial analyst piece assessing SAP's cloud backlog growth and AI disruption risk \u2014 it is a share price and financial performance story, not a product launch, customer win, partnership, capability announcement, or stated position on ground TADA competes on. It falls squarely under the skip rule for \"share price moves, analyst price targets, stock forecasts and quote pages.\""
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP Backs Technical University Of Munich Start-ups In Quantum, AI And Defense - Quantum Zeitgeist",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Qb2RjcWxlYnVmcVVvUVhqWWo5QW0zbzk2VTdKalhXX0lUS1daTUxYZ1pSMXEtNzNUV0lSRFVyQUNrT2Z1RzljV0lyc1ZVS0dab2pyWDdmQ01TOVlaZ04zWjJ5RXpjNFNGM3JVVlItYXVQdUFXb25zU3BR?oc=5",
+      "include": false,
+      "category": "",
+      "why": "SAP backing university startups in quantum, AI, and defense is a funding/investment story, but it is not a product launch, customer win, acquisition, C-suite change, analyst placement, security incident, or any item on the ALWAYS KEEP list. It is a corporate sponsorship/CSR-adjacent announcement with no debatable claim about supply chain, autonomous execution, agents, or any ground TADA competes on. No ALWAYS KEEP trigger applies."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Artificio Launches SAP AI Consulting Services to Help Enterprises Turn AI Strategy into Real Business Results - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcHlpcW1HR1JQRkNRcnFPcDBUc0tzNnBEV3psYlZPMjIzanRqVC1KTDVBQTlRUmhaSEJKTmJ0cmJ3UkhWVEYzYTdMTEdNeFlSelZITDRRMmVYNmZEeTk2RFctbUhvUDdXMXhDOU1zUk56aGgxVWlabk9VZ1FsS21uMVRHb0JTWGNYaFJQTkZ2LXUyRTU1LTE0WmZLOWFrVDI4WW5GVDR6eHA1dzdEaE9tUE5RZWI1SW5jNWlONjdRNHYySkQzWU5oTlI0Z2tha3lOakQ3eFVNOEFwWGQyQ0J0cXVTR2EwVDg3UkJaSkVvN1BRTTU0?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Artificio is a third-party SAP consulting firm announcing its own AI consulting services that happen to be built around SAP's platform. SAP is merely the platform being referenced, not the subject of the announcement. Per the screening rules, \"a third party announcing its own product, programme or service 'for' the competitor's platform is that third party's news, not the competitor's.\""
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP to Acquire Reltio to Make SAP and Non-SAP Data AI-Ready - HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3F2S2dqUDBvZy1faG1HMGNfaGdXV3pMVFB6cDlyaDZQdXZwN2dBendxX0JMV1RmUlo4clFrcnZhR2JmYXBLSjl1d255SHB6TFI1OW9NUEdMNmdoZWw1VVBMemxQZ0FCSnhNQkxBMENBYVgtQm1XbGFpYjBkcEtlYzZjckc3LUFMS1VJbHlxY25lUVJmS1R0a0kzaURWUXVhNDlnakVCWGRsZ3VpZHc?oc=5",
+      "include": true,
+      "category": "funding",
+      "why": "SAP acquiring Reltio (a master data management / data unification platform) falls squarely on the ALWAYS KEEP list \u2014 it is an acquisition of an AI/data company, and it directly competes with TADA's Digital Duplicate / Industry Action Graph positioning. Reltio specializes in making disparate enterprise data AI-ready through a unified data model, which overlaps with TADA's L4 \"one synchronized model of the enterprise\" and its broader claim of being a live semantic model of the value chain. This signals SAP is trying to close the gap between its L1-L2 systems of record and a true system of insight/action by buying MDM capability rather than building it."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Artificio Introduces SAP AI Agent Readiness Program to Help Enterprises Move from AI Pilots to Production - The Courier-Journal",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVlNYcG4wRUt3bmxVTjBwQzhBQmktdjgxTDlLdE56X2lIZ2tVYVhyWUh6VEZIUlN2aTlXREFKV0lBblYzNkNwcU1CQkJCUlhLMHdLVVJlZXB3TkdwTWNOTzZVN0M2ekZHNURLSnY2UC1qTndvUmNEa2VkdF9xOGU0bHhYTkRYMjA4OGY3U2pMQXB3MUh4bDZINXJyU251ZnoyRGNMYzNqSnRIUWRxU2tjWWhaN21GRFp6cVNPckpzb2tpdWVEajVsS0U0X05IWTBnOHJONGxaQ25UeVpRU2xJcDhSbEdpZnZnQm9uZUpRM3BkYUhma3hUaw?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Artificio is a third party announcing its own programme built on SAP's platform. The subject of this item is Artificio, not SAP \u2014 SAP is merely the platform it attaches to. Per the screening rules, \"a third party announcing its own product, programme or service 'for' the competitor's platform is that third party's news, not the competitor's.\""
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP AI Practice: Who to Hire First and How to Pay - IgniteSAP",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FRk1MZlFHSnpzX2hjdHRUMFZxM0RzQ0VNenVrdlFBZjRMaWgxbm1lVmp5OE1Ic2RkZEY3TmhYbmFUaGxtS3g3ZVZjZHo5Z0hvaUJqQVpCNjU?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a hiring and compensation guide for SAP AI practitioners published by IgniteSAP, a third-party SAP ecosystem/recruitment-focused site. SAP is merely the platform context, not the subject \u2014 the article is about workforce/HR advice for consultants and firms building SAP AI practices. It is not a product launch, customer win, partnership, funding event, analyst placement, C-suite change, positioning statement on autonomous execution, or security incident. It is generic how-to/career content that takes no position on ground TADA competes on."
+    },
+    {
+      "competitor": "SAP",
+      "title": "New Relic Unveils New Relic Observability for SAP - Cloud Edition to Accelerate Cloud Modernization on AWS While Protecting Uptime - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRWlzU19IMWJXdWs3R2hOb0Ezd21IUVJmNUJ0UVFsM0Nkbk1YSW5xeWxUOWZHX29DN1FHcXJhdGZjZEVDaUhiWFRGa0xuRHhTNElZU3dCaTVvNl8xOXZiU1B5QWRQQy1GVGVueUJtT1k0aUhXZW5yVzFDWlhDaHQwR0RsRFVzbS1kZk1obHE5SHUwZTFkeHhza2YwS0pXMWJ1R2VPNmgtQ3ZNNW9sVDdwYWRyb0hIVzBWVVBmcWxKeXUxeFhLcmd4RnBZaV9HbzZORWpnUHV4TXU2aktpNE42ZUllX09ldklTU1B6enNsYU9DeENHVjZQaS1GMldkc0NJbG83SWZVcVp2UnJMN3ZxSEsxMVlCdw?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Third-party (New Relic) announcing its own observability product for SAP's platform on AWS \u2014 SAP is merely the platform being attached to, not the subject of the announcement. Per the filtering rule, this is New Relic's news, not SAP's."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP Patches Critical S/4HANA and NetWeaver Flaws - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFhKWlppdUcxc3Z1RldWRF8yV0VBZXVkY0sxZWpPUTd1TVpMem9qbzRldXUyUWJTbTZlVnlMYXpVck1XZUxDVkVkMEI0Zk54bUhydkdzYkd6alBjNEVqVHkxTkRrSzA5Rld0bHpzaFFMTHRkdFRhM1RkRUc2cEtjRFNhalpKWTg?oc=5",
+      "include": true,
+      "category": "security",
+      "why": "This is a security patch notice for critical vulnerabilities in SAP S/4HANA and NetWeaver. The inclusion criteria require an actual security incident at the competitor \u2014 a breach, intrusion, data exposure, ransomware, or critical vulnerability in their product. Critical vulnerabilities in SAP's core ERP products (S/4HANA and NetWeaver) qualify under \"critical vulnerability in their product\" and are relevant because buyers raise platform security risk in deals, particularly when evaluating whether to deepen dependency on SAP's stack versus adopting complementary platforms like TADA's Digital Duplicate."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "o9 Solutions Joins the Open Secure AI Alliance - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2NkSFRYOE9VXzRybEVHdlpjNVltdXRBdDl6UDB6bENfYWhPdkR6elplRzF3SGNoUkNMcWE3SURwdDdzb2wxalF1OGs1ZkJaQjBncENVS3JwVm5uTWlFUnRxZFJWTjNobXJXMlpwS2tkclcxcjVKMTdwZkprVHViNk4xUnp2TTlydGozelQ3TFVYNDFuS2gxNmhB?oc=5",
+      "include": true,
+      "category": "partnership",
+      "why": "o9 joining an industry alliance (Open Secure AI Alliance) qualifies under the \"joining an industry alliance, consortium or standards body\" keep rule."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "O9 Solutions: Securing Procurement\u2019s AI-Driven Future - Procurement Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajJRMG1zNHUtYktSY3UyT1J5X0xiYVBtcW9RazhKY1BKa0NHc0t2T3RjdE1MeVo1akRTS0pSekg4X1VZTEptNmt0WG9xN1BMNFNTU2ZaVlVUS1JOMzhPcW5zMXhvbXluZUVVWlYwNmM1bWM2eFJ2NXkzYlIzVmxBQ25zWk9UQzh2V1ctRg?oc=5",
+      "include": true,
+      "category": "positioning",
+      "why": "The title signals a stated position on AI-driven procurement and autonomous/agentic planning \u2014 ground TADA directly competes on. Even without the article body, the framing \"Securing Procurement's AI-Driven Future\" places o9 in a positioning piece about where AI in procurement is headed, which qualifies under the \"stated position on ground TADA competes on\" rule (autonomous or agentic planning and procurement). This is o9 as subject, taking a forward-looking stance on AI procurement \u2014 not a generic how-to, not a passing mention."
+    },
+    {
+      "competitor": "Kinaxis",
+      "title": "Kinaxis Stock Price Forecast. Should You Buy KXS.TO? - StockInvest.us",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYNl93ang1WGtyNklVQ183VmFuZEdrYThaSUU4R1puTGNGdDBZRmV5SkZUUkVWdExUT1FsQmM2U1JkNWJBUmxJeURVdw?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Stock price forecast and analyst price target article \u2014 explicitly excluded by the skip rules."
+    },
+    {
+      "competitor": "Kinaxis",
+      "title": "Kinaxis: How Concurrent Planning Is Replacing Monthly S&amp;OP - Supply Chain Digital",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMWRaU0hDaW9RUkdQVGE0X1FMbWk5LWNmMnI4enRqRmhKUkdYVzIzV0VrX294MG1RMVV2bWdiQ1NxMXkxX2lsUUhVYk1EdXdLZmxISFFkQ0s4NFQ0NWxJaUtSd0RVY0E1TjFaM3pUbndPelVtVXNOVUNLUHZWV1I1Q0dHNlVWX0VaM3N2Nm1PSlVIaEoweHFJaTBIQTlrZzBaS18zYVFB?oc=5",
+      "include": true,
+      "category": "positioning",
+      "why": "Kinaxis is taking a stated position on concurrent/continuous planning as a replacement for periodic S&OP cycles \u2014 this is directly on ground TADA competes on (real-time planning and orchestration, L6 on the maturity ladder) and represents a competitor's public positioning claim about how planning should work. This qualifies under \"stated position on ground TADA competes on.\""
+    },
+    {
+      "competitor": "Kinaxis",
+      "title": "Kinaxis Inc.: Why This Mid-Cap Growth Stock Is in Focus (TSX:KXS) - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXNkbG9uU0RVTGJCcjlwcjFCcm8wRVdkeThiU010SzBxaXItSXhjQlF2aW1KYS1xMU9fN0pHYzhFTWtyc19rNVZqaFEwbGl4WkVlTHM5cF81bnhZcmQ4akZ1bWtueW1NN0VrdTE2clZpQmNib1VFaWNMaUdJYWR5eFdHT3dRa3ZIZ3RDVlE5YnhWdG10TWVvWkpBcw?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Stock analysis/investor focus article \u2014 this is a share price and analyst price target piece about Kinaxis as a mid-cap growth stock. Fails the \"share price moves, analyst price targets, stock forecasts and quote pages\" exclusion rule explicitly."
+    },
+    {
+      "competitor": "Kinaxis",
+      "title": "Kinaxis (TSX:KXS) Lifts Outlook as Agentic AI Reaches Supply Chain Planning - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNjl3emwwMmdLN3FxbHB3bEdlaV9GU2lGVWhvWE9zb296RXdTQkl0VUdFTTFzNGNqTUZWaWdVdjI5UXhLVkZEV3lkOHgzUWFyTVVOd29kT2UwZjZHRzVNRENxNnJBRlhENXlWWjZ0NmFMMGVfWDRNbE5tTUpzSTFPb1hxUHZacG1SM3VhamZYc2hySjlVQWdBY1BBVkhLZ21XY0lVeTJTZ01tTXRjajFZcVRXQ0R0V3kxR0I5cTNKbVpGck9HQzlnOU45WQ?oc=5",
+      "include": true,
+      "category": "positioning",
+      "why": "Kinaxis is making a stated position on agentic AI reaching supply chain planning, which directly overlaps with ground TADA competes on \u2014 autonomous/agentic planning and AI agents making operational decisions. This is a positioning signal about where Kinaxis is heading with AI agents in supply chain, not merely a stock or earnings update. Keeping despite the Kalkine Media source (a financial/investor news outlet) because the headline substance is a capability/vision claim on TADA's core competitive ground."
+    },
+    {
+      "competitor": "Kinaxis",
+      "title": "Kinaxis Inc.: Mid Cap Growth Stock on the S&amp;P/TSX Composite Watchlist \u2014 What Investors Need to Know (TSX:KXS) - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2MtLXJYbDIxU1piVXhNajNGdTkxd3Zsb1BHUjlaMzhqNVRYbnI1bnhhYm4tbzJDVW56ZGtma19XbFl3NE9Vd3o1YzJqUTJvNVAyZWlrVV9vTlpmTHBqVGZCcjNtcW56aVB2a2xLSTQ1S2dzVTBadFY4dF84NjJRLXQ2Ymh0a1NlOTNoVWVFZE55eG8ycmI5U0NBM1VCUlNBelNhWGxkbHhkYnBTcldUaUVydUg2dTVFc0FyZkR4U2MyVzJ1VWNua21OVXlvaU83?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a stock market / investor watchlist article about Kinaxis's equity classification on the TSX. It falls squarely into the \"share price moves, analyst price targets, stock forecasts and quote pages\" exclusion category \u2014 it contains no product launch, customer win, partnership, funding event, analyst placement (Gartner/Forrester/IDC), leadership change, positioning statement, or security incident."
+    },
+    {
+      "competitor": "FourKites",
+      "title": "FourKites - 2026 Funding Rounds &amp; List of Investors - Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONVBjTU5xRUtweUQ5Wks4TlBkNkVfdUc0T29vTGM1VXdaVlE5bjNxcHl5ZmQyVGh2TnNJNHJaaDMxb1I3UWJQM3I4T2VuVU9DZ2ZVUTR0R3owa3I5dEFNVEVmd1U5MXBfYWtodHVoSGd2enNUTHg3R01aNmtoSmJxbjVReFNKR0x4b3JyZE9HU0hLMUhfY0VpbjVUWHJHd0E5X0lRVU1UUXo0Q0tQ?oc=5",
+      "include": true,
+      "category": "funding",
+      "why": "This is a funding/investor tracking page from Tracxn about FourKites' historical funding rounds. It qualifies under the \"funding\" category as a signal about FourKites' financial backing and investor profile, which is relevant competitive intelligence for TADA."
+    }
+  ],
+  "counts": {
+    "classified": 52,
+    "kept": 19,
+    "stories_after_grouping": 15
+  }
+}
