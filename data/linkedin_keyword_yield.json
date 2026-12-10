@@ -54,9 +54,9 @@
     "tiered": 14
   },
   "SEARCH:AI supply chain planning": {
-    "fetched": 69,
+    "fetched": 70,
     "qualified": 0,
-    "runs": 11,
+    "runs": 12,
     "tiered": 2
   },
   "SEARCH:ERP data quality": {
@@ -102,9 +102,9 @@
     "tiered": 1
   },
   "SEARCH:inventory visibility": {
-    "fetched": 120,
+    "fetched": 130,
     "qualified": 0,
-    "runs": 12,
+    "runs": 13,
     "tiered": 0
   },
   "SEARCH:landed cost visibility": {
@@ -198,10 +198,10 @@
     "tiered": 4
   },
   "Sanjay Brahmawar": {
-    "fetched": 1068,
+    "fetched": 1157,
     "qualified": 1,
-    "runs": 12,
-    "tiered": 3
+    "runs": 13,
+    "tiered": 4
   },
   "Scott Luton": {
     "fetched": 1200,
