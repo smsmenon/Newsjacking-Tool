@@ -1,9 +1,9 @@
 {
   "Carolyn Healey": {
-    "fetched": 1200,
-    "qualified": 40,
-    "runs": 12,
-    "tiered": 85
+    "fetched": 1300,
+    "qualified": 42,
+    "runs": 13,
+    "tiered": 91
   },
   "Daniel Stanton, DBA": {
     "fetched": 1200,
@@ -18,16 +18,16 @@
     "tiered": 74
   },
   "Kai Hoberg": {
-    "fetched": 1200,
+    "fetched": 1300,
     "qualified": 0,
-    "runs": 12,
+    "runs": 13,
     "tiered": 3
   },
   "Knut Alicke": {
-    "fetched": 1100,
+    "fetched": 1200,
     "qualified": 2,
-    "runs": 11,
-    "tiered": 16
+    "runs": 12,
+    "tiered": 17
   },
   "Liz Young": {
     "fetched": 1100,
@@ -42,9 +42,9 @@
     "tiered": 11
   },
   "Michael Schank": {
-    "fetched": 1190,
+    "fetched": 1289,
     "qualified": 1,
-    "runs": 12,
+    "runs": 13,
     "tiered": 1
   },
   "SEARCH:AI agents supply chain": {
@@ -54,10 +54,10 @@
     "tiered": 14
   },
   "SEARCH:AI supply chain planning": {
-    "fetched": 70,
+    "fetched": 71,
     "qualified": 0,
-    "runs": 12,
-    "tiered": 2
+    "runs": 13,
+    "tiered": 3
   },
   "SEARCH:ERP data quality": {
     "fetched": 70,
@@ -72,9 +72,9 @@
     "tiered": 8
   },
   "SEARCH:critical minerals supply chain": {
-    "fetched": 120,
+    "fetched": 130,
     "qualified": 0,
-    "runs": 12,
+    "runs": 13,
     "tiered": 0
   },
   "SEARCH:demand forecast accuracy": {
@@ -82,6 +82,12 @@
     "qualified": 0,
     "runs": 11,
     "tiered": 7
+  },
+  "SEARCH:demand volatility manufacturing": {
+    "fetched": 1,
+    "qualified": 0,
+    "runs": 1,
+    "tiered": 0
   },
   "SEARCH:export controls supply chain": {
     "fetched": 91,
@@ -114,9 +120,9 @@
     "tiered": 0
   },
   "SEARCH:nearshoring manufacturing": {
-    "fetched": 100,
+    "fetched": 110,
     "qualified": 0,
-    "runs": 10,
+    "runs": 11,
     "tiered": 0
   },
   "SEARCH:port congestion": {
@@ -126,10 +132,10 @@
     "tiered": 0
   },
   "SEARCH:sanctions supply chain": {
-    "fetched": 110,
+    "fetched": 112,
     "qualified": 0,
-    "runs": 12,
-    "tiered": 2
+    "runs": 13,
+    "tiered": 3
   },
   "SEARCH:shipping chokepoint": {
     "fetched": 120,
@@ -150,9 +156,9 @@
     "tiered": 4
   },
   "SEARCH:supplier risk management": {
-    "fetched": 110,
+    "fetched": 120,
     "qualified": 0,
-    "runs": 11,
+    "runs": 12,
     "tiered": 4
   },
   "SEARCH:supply chain AI pilot": {
@@ -192,27 +198,27 @@
     "tiered": 0
   },
   "SEARCH:working capital inventory": {
-    "fetched": 110,
+    "fetched": 120,
     "qualified": 0,
-    "runs": 11,
+    "runs": 12,
     "tiered": 4
   },
   "Sanjay Brahmawar": {
-    "fetched": 1157,
+    "fetched": 1246,
     "qualified": 1,
-    "runs": 13,
-    "tiered": 4
+    "runs": 14,
+    "tiered": 5
   },
   "Scott Luton": {
+    "fetched": 1300,
+    "qualified": 0,
+    "runs": 13,
+    "tiered": 34
+  },
+  "Yossi Sheffi": {
     "fetched": 1200,
     "qualified": 0,
     "runs": 12,
-    "tiered": 30
-  },
-  "Yossi Sheffi": {
-    "fetched": 1100,
-    "qualified": 0,
-    "runs": 11,
     "tiered": 0
   }
 }
