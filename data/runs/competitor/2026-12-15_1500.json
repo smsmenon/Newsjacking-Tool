@@ -1,0 +1,577 @@
+{
+  "run_at": "2026-12-15T15:00:06.370015+00:00",
+  "subject": "Competitor Updates - December 15, 2026",
+  "sent": true,
+  "send_result": {
+    "success": true,
+    "id": "01a27a37-ca48-7175-8ae4-3ee0b5266cdc"
+  },
+  "window_hours": 168,
+  "items": [
+    {
+      "include": true,
+      "competitor": "Aera Technology",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNak84NjdGekxESmtQem50UnpGdWN1Z19rM1ZaNTFzU3V0OTF2aE1oNGpDbmFid1pLTjctZmFYREctOVJxanBNMTI2OTh3VVM5alJCYnhXRGxuOTJfcllJNnZ4UTU2aE1PV3pYb3V5Y2tCRzEyMWl1M0RTQlJ1TzZ5SHdKcWV1cVZfYTNRV0VtZUo0c1h5LVdici1qVGwtSG84YnBVVXhKakhCRWZEV2s2azlCVWNuRDdOUVVpM3VEVEFmSUo0THVvcURJaw?oc=5",
+      "published_at": "Wed, 09 Dec 2026 14:00:00 GMT",
+      "category": "analyst",
+      "what": "Aera Technology was named to the 2027 ProcureTech100 list under the Decision Intelligence category.",
+      "why": "Aera Technology being named to the ProcureTech100 for Decision Intelligence qualifies as a major analyst/industry recognition placement, comparable to a Gartner/Forrester placement, and directly positions them on ground TADA competes on (decision intelligence in procurement/supply chain operations).",
+      "angle": "",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNak84NjdGekxESmtQem50UnpGdWN1Z19rM1ZaNTFzU3V0OTF2aE1oNGpDbmFid1pLTjctZmFYREctOVJxanBNMTI2OTh3VVM5alJCYnhXRGxuOTJfcllJNnZ4UTU2aE1PV3pYb3V5Y2tCRzEyMWl1M0RTQlJ1TzZ5SHdKcWV1cVZfYTNRV0VtZUo0c1h5LVdici1qVGwtSG84YnBVVXhKakhCRWZEV2s2azlCVWNuRDdOUVVpM3VEVEFmSUo0THVvcURJaw?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZEdKMnpMbHdMN09mSTVoMTdieFFmUDh2eFk4T3k4R2trT1diZXNKaUI2QWtoaTJCajlTWXVkU1NnSXYtbGdYU3hpcGg3R2JVcmZaQlhzUGtjZ1NBT0JTcGZGN0FEX1l5QXB2VlFwZnp1TWVxOHZGQ25VYlRhdGtIZWd3QXVqRUJyMWUtd01jZ3JKLXoxRWxrdlhWMDJOYWFBUm1xb1EyQzRPVVF1OHpIb2szZjliZWFmTGc3dFhNVHZwYlphcWUxTlQ2QTllTEtxaGQ0S19ENEg0VjJpWXphZ2E5VXJLTWM3cC0wMFRvU0NmSVByY2VxaFhVd1E0ZjB4a25Gek1LMkg?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "Palantir",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMzltUDVWbWQtZDc5b3N6Y2NfbnB2SnFGVUIwZElrZF9uajdIQmVzczRGZFlZTlNLZmItLURpVm50OXJ4bURVN0ktUWJiMHdPTjQ0LVNNOFRjbTVfQnZjc3cyV3FJcm9MX1FqVHB2Y0lPemtCX3c?oc=5",
+      "published_at": "Thu, 10 Dec 2026 18:55:00 GMT",
+      "category": "launch",
+      "what": "Palantir is integrating Thinking Machines' open-weight models into its enterprise AI platform to extend AIP's capabilities for commercial deployments.",
+      "why": "Palantir partnering with Thinking Machines to integrate open-weight models into its enterprise AI platform (AIP/Foundry) is a product capability expansion and a positioning statement on how it grounds AI in enterprise operations \u2014 directly overlapping with TADA's claim that deterministic, grounded AI (not probabilistic LLM inference) is the right architecture for operational decisions. The model integration approach and what it implies about Palantir's AI architecture is contestable on TADA's core thesis.",
+      "angle": "Palantir's bet on open-weight LLMs for enterprise decisions is exactly the probabilistic-inference architecture TADA argues is unfit for operational execution \u2014 adding lighter models to an ontology layer doesn't make decisions deterministic or auditable.",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMzltUDVWbWQtZDc5b3N6Y2NfbnB2SnFGVUIwZElrZF9uajdIQmVzczRGZFlZTlNLZmItLURpVm50OXJ4bURVN0ktUWJiMHdPTjQ0LVNNOFRjbTVfQnZjc3cyV3FJcm9MX1FqVHB2Y0lPemtCX3c?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "Palantir",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWtmOFJULTBreWdTN3dJZmJiYzhKRV9MRS1za1RldXZGcE83UzBYa0FGNFJfQXRMQ1ctZ3VtYWhVNUhBMDlOS3BPRWxSdG5iOS0tcVZVcTF1NUxmQmlUNElGU2VwMnIxbzhONC1TMmlZamZWa29pTGRrbFVxQnFxNUhNZVhKbG1NY2hPS0hPQkREZw?oc=5",
+      "published_at": "Thu, 10 Dec 2026 13:10:02 GMT",
+      "category": "launch",
+      "what": "Palantir is integrating \"Inkling Models\" into its AIP platform and planning an opt-in \"Tinker\" access tier, expanding AIP's modeling and experimentation capabilities.",
+      "why": "The article describes Palantir adding \"Inkling Models\" to AIP and planning a \"Tinker\" access program \u2014 these are new capability/product additions to the AIP platform. Inkling Models and Tinker access suggest expanded AI modeling and experimentation capabilities within AIP, which is Palantir's core platform (Foundry/AIP) that competes directly with TADA's Digital Duplicate on the ontology/operational-model ground. This qualifies as a product launch or major new capability, and falls under the ALWAYS KEEP rule for Foundry/AIP platform announcements. The body is empty so detail is limited, but the title is sufficient to classify the event type.",
+      "angle": "If Inkling Models add probabilistic/generative modeling into AIP's ontology layer, TADA can contrast this with its deterministic, hallucination-free AIX approach \u2014 more modeling flexibility is not the same as auditability and zero-error operational decisions.",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWtmOFJULTBreWdTN3dJZmJiYzhKRV9MRS1za1RldXZGcE83UzBYa0FGNFJfQXRMQ1ctZ3VtYWhVNUhBMDlOS3BPRWxSdG5iOS0tcVZVcTF1NUxmQmlUNElGU2VwMnIxbzhONC1TMmlZamZWa29pTGRrbFVxQnFxNUhNZVhKbG1NY2hPS0hPQkREZw?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
+      "published_at": "2026-12-15T13:00:00Z",
+      "category": "positioning",
+      "what": "SAP's Chief Product Officer argues that a shared system of record is the essential prerequisite for agentic AI to coordinate demand, inventory, and supply-chain response across the full enterprise.",
+      "why": "SAP's own channel byline takes a direct position on the System of Record as the foundation for agentic AI to close the demand-response gap \u2014 explicitly arguing that a \"single system of record\" is the prerequisite for AI agents to coordinate across supply chain, inventory, and finance. This is a stated positioning claim on ground TADA competes on (agentic AI, operational decision-making, systems of record vs. systems of action), and it repeats the System of Record framing that TADA's maturity ladder explicitly argues is insufficient for real-time orchestration. It qualifies under the \"stated position on ground TADA competes on\" rule. The retail/CPG examples (jerseys, toys, consumer electronics) are soft audience matches, but the underlying architectural claim \u2014 shared system of record as the AI foundation \u2014 is the competitive signal regardless of the vertical used to illustrate it.",
+      "angle": "SAP is selling the System of Record as the AI foundation \u2014 TADA's counter is that a System of Record (L1-L2) is exactly where most industrials are already stalled, and layering agents on top of it produces L1 data agents that reason about data, not operations; closing the demand-response gap requires an L6-L7 System of Action built on a live operational model, not a better single source of truth.",
+      "overlap": true,
+      "sources": [
+        "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+      "published_at": "2026-12-10T11:15:00Z",
+      "category": "positioning",
+      "what": "SAP is presenting seven papers at NeurIPS 2026 advancing enterprise AI capabilities including explainable predictions from structured data, synthetic enterprise data generation via autonomous agents, and reliable AI system deployment \u2014 framing these as prerequisites for enterprise AI that agents can act on.",
+      "why": "SAP is presenting AI research at NeurIPS 2026 focused on enterprise AI capabilities including explainable predictions, synthetic data generation, and reliable AI system behavior \u2014 this is a stated position on ground TADA competes on (deterministic/explainable AI, agent behavior, autonomous execution) and falls under the ALWAYS KEEP rule for company-wide AI or agent announcements signaling a strategic shift in how SAP positions AI, autonomy, and decision-making.",
+      "angle": "SAP is investing in probabilistic/LLM-lineage research (NeurIPS, transformer-era methods) to build \"explainable\" enterprise AI \u2014 TADA's contrarian position is that explainability bolted onto probabilistic models is fundamentally different from TADA's deterministic-by-construction AIX, which never requires post-hoc explanation because there is no inference to explain.",
+      "overlap": true,
+      "sources": [
+        "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/",
+      "published_at": "2026-12-09T07:00:00Z",
+      "category": "positioning",
+      "what": "SAP Services and Support has restructured its success plans around a six-stage AI adoption path \u2014 from first use case through to autonomous operations \u2014 positioning guided adoption of Joule and AI agents as the bridge between SAP innovation and measurable business outcomes.",
+      "why": "SAP is articulating a staged, outcome-based adoption path for its AI and autonomous-agent capabilities (Joule, embedded AI, AI agents) across its cloud portfolio, including a six-stage journey toward \"autonomous operations.\" This is a stated position on the ground TADA competes on \u2014 autonomous/agentic execution and AI agents making operational decisions \u2014 and falls squarely in the ALWAYS KEEP category for company-wide AI/agent announcements. It also signals how SAP frames the gap between innovation and value realization, which is directly comparable to TADA's own maturity-ladder positioning.",
+      "angle": "SAP's own six-stage ramp to \"autonomous operations\" implicitly admits that most customers are nowhere near autonomy today \u2014 TADA can contrast its 10\u201315 week path to live L6 orchestration against SAP's multi-stage, services-heavy journey that still ends with customers needing structured hand-holding to reach what TADA treats as the starting point.",
+      "overlap": true,
+      "sources": [
+        "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rMzQwTFVEUzRwSUxkczI2Y2RHY1BEYTRNQ2NnUDZuamFLNzdKOVM5c3ktYUJOaGhrejdaTm5rdXVfamd6YjdHQnVvSEZvUWV0djAxZ3AtRWFQdGNsSDIwdnBpZm4tUlk?oc=5",
+      "published_at": "Wed, 09 Dec 2026 07:03:00 GMT",
+      "category": "positioning",
+      "what": "SAP Israel's country lead stated in an interview that SAP is preparing to release around 400 AI agents across its portfolio.",
+      "why": "Keeping \u2014 SAP's head of Israel operations publicly stating that SAP is releasing approximately 400 agents is a direct, named-executive position on autonomous/agentic AI at scale, squarely on ground TADA competes on (AI agents making operational decisions). Falls under the ALWAYS KEEP rule for company-wide AI/agent announcements and is a stated position on agentic execution. The sheer number cited (400 agents) is itself a debatable claim TADA can push against \u2014 quantity of agents is not the same as operational depth or deterministic grounding.",
+      "angle": "400 agents is a volume story, not a capability story \u2014 TADA's contrarian position is that flooding an enterprise with hundreds of shallow L1 data-query agents does not constitute autonomous operational decision-making, and the number itself signals a breadth-over-depth architecture that leaves the hard supply-chain decisions (rebalancing, re-sourcing, disruption response) still on the planner's desk.",
+      "overlap": true,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rMzQwTFVEUzRwSUxkczI2Y2RHY1BEYTRNQ2NnUDZuamFLNzdKOVM5c3ktYUJOaGhrejdaTm5rdXVfamd6YjdHQnVvSEZvUWV0djAxZ3AtRWFQdGNsSDIwdnBpZm4tUlk?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "Palantir",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ21nRU9qMjJKby01a3NGN19SaFlySkVGMWY5aVczc0JvZUFVdTFzd1dfOGVDLVBQaTFOb2trRFNpV3hNUndQMVlMR3BmUTdCLUJBcUZuZmRPZmhNVm1CYzBGWjlxOUU4R29aRmpHaHNtQ21faHNITmdEVXgwaHNsMzlVREFzcFZBamhN?oc=5",
+      "published_at": "Thu, 10 Dec 2026 18:14:03 GMT",
+      "category": "other",
+      "what": "Palantir is reportedly accelerating investment in its fastest-growing business segment, understood to be its commercial division.",
+      "why": "The article body is empty, so the specific claim cannot be verified. However, the title \"Palantir Doubles Down on Its Fastest-Growing Business\" almost certainly refers to their commercial business segment, which is explicitly named in TADA's ALWAYS KEEP list (\"Earnings commentary ONLY where it names commercial or manufacturing traction\" and \"Commercial (non-government) expansion news \u2014 their commercial growth is the competitive threat\"). A Palantir piece framed around doubling down on their fastest-growing business unit is a commercial traction/positioning signal relevant to TADA's competitive landscape, and the title alone constitutes an earnings/commercial growth commentary worth flagging. Without the body, no deeper claim can be assessed, but the item clears the threshold for inclusion on the commercial expansion criterion.",
+      "angle": "NONE \u2014 no body text to extract a debatable claim from; monitor for full article content to assess whether a positioning or autonomous-AI angle emerges.",
+      "overlap": false,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ21nRU9qMjJKby01a3NGN19SaFlySkVGMWY5aVczc0JvZUFVdTFzd1dfOGVDLVBQaTFOb2trRFNpV3hNUndQMVlMR3BmUTdCLUJBcUZuZmRPZmhNVm1CYzBGWjlxOUU4R29aRmpHaHNtQ21faHNITmdEVXgwaHNsMzlVREFzcFZBamhN?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
+      "published_at": "2026-12-15T11:15:00Z",
+      "category": "customer",
+      "what": "Meyer Turku, a Finnish cruise-ship manufacturer responsible for ~17% of global cruise-ship builds, is migrating from on-premise SAP to SAP Cloud ERP Private via RISE with SAP in 2027, with IBM as implementation partner, citing AI enablement as a key objective.",
+      "why": "Meyer Turku is a shipbuilder \u2014 discrete/industrial manufacturing with complex project-based supply chains \u2014 so the customer-win inclusion test is met. This is a named RISE with SAP deployment (SAP Cloud ERP Private) at a physical-supply-chain manufacturer, with IBM as implementation partner. It is a straightforward customer win and ERP cloud migration story with no debatable claim or positioning statement, but the inclusion rules require no angle for a customer win to qualify.",
+      "angle": "",
+      "overlap": false,
+      "sources": [
+        "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
+      "published_at": "2026-12-09T21:05:00Z",
+      "category": "customer",
+      "what": "Angelini Technologies \u2013 Fameccanica, a global industrial machinery manufacturer operating in 72 countries, has selected RISE with SAP to migrate to S/4HANA Cloud Private Edition, with planned extensions into SAP Ariba for procurement and SAP EWM for warehouse management.",
+      "why": "Customer win where the customer (Angelini Technologies \u2013 Fameccanica) is a discrete/industrial manufacturer (machinery for consumer goods production, logistics, battery manufacturing). However, the customer's own industry is manufacturing equipment/machinery, which is a physical supply chain. The deployment covers finance, supply chain, HR on S/4HANA Cloud Private Edition via RISE with SAP, plus SAP Ariba and SAP EWM \u2014 supply chain-relevant modules. This qualifies as a customer win in a physical supply chain (industrial machinery manufacturer). It is a plain announcement with no debatable claim, but the competitor rules explicitly allow ANGLE: NONE for customer wins.",
+      "angle": "",
+      "overlap": false,
+      "sources": [
+        "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "published_at": "2026-12-09T13:00:00Z",
+      "category": "launch",
+      "what": "SAP and Palantir have made their joint AI-accelerated data migration tool generally available as an SAP Solution Extension, using Palantir's AIP alongside SAP's agent-led toolchain to compress S/4HANA cloud migration cycles for large, complex enterprise landscapes.",
+      "why": "This is a product launch / partnership announcement between SAP and Palantir, making it an SAP-subject event (SAP is the subject, Palantir is the partner). It falls under the ALWAYS KEEP list item \"Acquisitions of any AI, data or automation company\" (not an acquisition, but) more directly under \"Business Technology Platform or data fabric announcements\" and \"Cloud and compute partnerships.\" It is also a product launch of a generally available SAP Solution Extension. The underlying strategic signal is that SAP is positioning AI-led, agent-orchestrated data migration as part of its \"Autonomous Enterprise\" vision and RISE with SAP modernization path \u2014 directly relevant to the S/4HANA migration forcing event TADA sells into, and to SAP's stated positioning on autonomous/agentic execution. This is not a supply-chain customer win, but it qualifies on multiple ALWAYS KEEP grounds.",
+      "angle": "SAP is framing cloud ERP migration itself as an agentic, AI-orchestrated process \u2014 which means the modernization event TADA sells into is increasingly being captured inside SAP's own toolchain before a customer ever evaluates an independent platform like TADA.",
+      "overlap": false,
+      "sources": [
+        "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQzV3S2VaajNncmIxUW5zX3E4MlJQM0UxZjBtZHhSUWdSUWVSY09PWmR5dEcwT2hlZlVmWDFxVEJ1d3l5RDRTRkQyNndMUi1EbV9feVdUaFdJNENjeUc5bnctR0taSVlIODFGNkhpalU4S0pBMzYtU1NSQ2lKbFNubzBJZW42a2JUX2tQNWEzR210QW81bzQ2VEo3czdsWlk?oc=5",
+      "published_at": "Wed, 09 Dec 2026 13:00:08 GMT",
+      "category": "customer",
+      "what": "Pirelli deployed SAP Business Network to gain shared supplier visibility across its supply chain.",
+      "why": "Pirelli is an industrial/discrete manufacturer (automotive tires) \u2014 a physical supply chain customer win. However, the article body is empty, so the nature of the deployment cannot be verified. Based on the title alone, this appears to be a supply chain collaboration announcement between Pirelli and SAP, which would qualify as a named customer deployment in a physical supply chain (automotive/manufacturing). The source is EME Outlook Magazine via Google News, which is a trade publication. Customer win in automotive/manufacturing supply chain qualifies under the inclusion criteria.",
+      "angle": "NONE \u2014 no article body available to identify a debatable claim or specific capability being positioned.",
+      "overlap": false,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQzV3S2VaajNncmIxUW5zX3E4MlJQM0UxZjBtZHhSUWdSUWVSY09PWmR5dEcwT2hlZlVmWDFxVEJ1d3l5RDRTRkQyNndMUi1EbV9feVdUaFdJNENjeUc5bnctR0taSVlIODFGNkhpalU4S0pBMzYtU1NSQ2lKbFNubzBJZW42a2JUX2tQNWEzR210QW81bzQ2VEo3czdsWlk?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1ItNGRHZXNEb2pHRTdwZnFnRjhoSHRYLVhiVjhjOVYzN29PRjc3ZVBvUnQyd0MyYU95WlV6bEI1ckFhRVNsZnJ6aHpzS3ZGYV9FbDFBd1B3VXdSajExNFRHT2NWMTZOQ2Y4YzNxYkw1RTJha2dLT1hEWE54MHZqNTF1c1hLQ09Od3g3ZzN3QjVyN1VhS1d0LXdRcmlOay1PQlpDbmloYndVQXNSQ2Zn?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "SAP",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2FTX1Q2cHpqMGpSQU1DLVNpamFhcUQwYTMwejRhdDVNSGc4ZkE4X0tSWW1YOEcxR0JZcXo2QW10WmVfbEFXcmx1bzVNenhyZFNQWHg5cFBvRVRDOHg1Zk94SFlJcVVxbU1jLUItVExpVURZdkl3MHlseGlNTFYzS0wtc3lIelo1OC1oUHNLS0pwSHdHSHJ5WTk4UWhubzVJdkFxQ29sR1dnSThsY1FCN2ZESjl6SU5vU291S0pDMEE1cFlXc3c?oc=5",
+      "published_at": "Mon, 14 Dec 2026 05:41:09 GMT",
+      "category": "partnership",
+      "what": "SAP's public cloud ERP offering (SAP GROW) is now available on AWS infrastructure in the Asia Pacific Tokyo region, expanding SAP's hyperscaler-hosted ERP footprint in that geography.",
+      "why": "This is a cloud/infrastructure partnership between SAP and AWS \u2014 SAP GROW (public cloud ERP) becoming available on AWS in the Tokyo region qualifies under the partnership with a cloud platform rule. It is also relevant to TADA's positioning because SAP expanding its public cloud ERP footprint on AWS in Asia Pacific signals continued push to lock manufacturers into the SAP-on-AWS stack, which is the installed base TADA sits on top of.",
+      "angle": "Every new SAP GROW deployment on AWS is another manufacturer locked into an L1-L3 stack that SAP will position as sufficient \u2014 TADA's argument is that cloud ERP on a hyperscaler is still a system of record, not a system of action, and the Tokyo expansion changes nothing about that ceiling.",
+      "overlap": false,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2FTX1Q2cHpqMGpSQU1DLVNpamFhcUQwYTMwejRhdDVNSGc4ZkE4X0tSWW1YOEcxR0JZcXo2QW10WmVfbEFXcmx1bzVNenhyZFNQWHg5cFBvRVRDOHg1Zk94SFlJcVVxbU1jLUItVExpVURZdkl3MHlseGlNTFYzS0wtc3lIelo1OC1oUHNLS0pwSHdHSHJ5WTk4UWhubzVJdkFxQ29sR1dnSThsY1FCN2ZESjl6SU5vU291S0pDMEE1cFlXc3c?oc=5"
+      ]
+    },
+    {
+      "include": true,
+      "competitor": "o9 Solutions",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3V3alJRaktFX2xKWkVuWmZBZnYwRXVWVnFidXJtQkZJcXlIN3RvTENiZWJWMXZja0N2QmdDdHd3REt5QTA1UEw4eVJjLVR3QmktN2xzeGFKbGhWZGhJOFBRVkZZV1NMbFVFVHhMR3VOeFVkeDVRcmRHRHlDOEIwYzZOTDJLU082WHp2RUZHMnJvODVqZXhoVTRRN3kyNGJjR04zWlJNMVN0a1h1X1dibQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:18:51 GMT",
+      "category": "funding",
+      "what": "o9 Solutions received additional funding in 2026, as tracked by Tracxn's investor and funding-round database.",
+      "why": "Funding round for o9 Solutions \u2014 qualifies under the \"funding, an acquisition, or layoffs\" inclusion rule.",
+      "angle": "",
+      "overlap": false,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3V3alJRaktFX2xKWkVuWmZBZnYwRXVWVnFidXJtQkZJcXlIN3RvTENiZWJWMXZja0N2QmdDdHd3REt5QTA1UEw4eVJjLVR3QmktN2xzeGFKbGhWZGhJOFBRVkZZV1NMbFVFVHhMR3VOeFVkeDVRcmRHRHlDOEIwYzZOTDJLU082WHp2RUZHMnJvODVqZXhoVTRRN3kyNGJjR04zWlJNMVN0a1h1X1dibQ?oc=5"
+      ]
+    }
+  ],
+  "verdicts": [
+    {
+      "competitor": "SAP",
+      "title": "The Most Expensive Holiday Gift Is the One Nobody Wants",
+      "url": "https://news.sap.com/2026/12/most-expensive-holiday-gift-one-nobody-wants/",
+      "include": true,
+      "category": "positioning",
+      "why": "SAP's own channel byline takes a direct position on the System of Record as the foundation for agentic AI to close the demand-response gap \u2014 explicitly arguing that a \"single system of record\" is the prerequisite for AI agents to coordinate across supply chain, inventory, and finance. This is a stated positioning claim on ground TADA competes on (agentic AI, operational decision-making, systems of record vs. systems of action), and it repeats the System of Record framing that TADA's maturity ladder explicitly argues is insufficient for real-time orchestration. It qualifies under the \"stated position on ground TADA competes on\" rule. The retail/CPG examples (jerseys, toys, consumer electronics) are soft audience matches, but the underlying architectural claim \u2014 shared system of record as the AI foundation \u2014 is the competitive signal regardless of the vertical used to illustrate it."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Meyer Turku Sets Course for SAP Cloud ERP",
+      "url": "https://news.sap.com/2026/12/meyer-turku-sets-course-for-sap-cloud-erp/",
+      "include": true,
+      "category": "customer",
+      "why": "Meyer Turku is a shipbuilder \u2014 discrete/industrial manufacturing with complex project-based supply chains \u2014 so the customer-win inclusion test is met. This is a named RISE with SAP deployment (SAP Cloud ERP Private) at a physical-supply-chain manufacturer, with IBM as implementation partner. It is a straightforward customer win and ERP cloud migration story with no debatable claim or positioning statement, but the inclusion rules require no angle for a customer win to qualify."
+    },
+    {
+      "competitor": "SAP",
+      "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil\u2019s First SAP GROW Fast Customer",
+      "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
+      "include": false,
+      "category": "",
+      "why": "The customer (CEEC Brazil) is an energy company (engineering and energy sector, solar plants), not a physical supply chain manufacturer, distributor, or industrial/discrete/process manufacturer. Energy producers are explicitly excluded from the customer win criteria. Additionally, this is a transactional SAP GROW Fast deployment announcement with no debatable claim or positioning statement on ground TADA competes on."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP CX Wins TrustRadius Buyer\u2019s Choice 2027: Unveiling the SAP Autonomous Enterprise",
+      "url": "https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/",
+      "include": false,
+      "category": "",
+      "why": "SAP CX (Sales Cloud, Service Cloud, Commerce Cloud) award win is a CRM/customer-experience story with no supply chain, manufacturing, or operational content. Fails the scope filter \u2014 CRM and customer experience are explicitly out of scope for this competitor brief. No supply chain, IBP, agent-for-operations, or TADA-competing claim present."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Enabling Enterprise AI at Scale: SAP\u2019s Research at NeurIPS 2026",
+      "url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+      "include": true,
+      "category": "positioning",
+      "why": "SAP is presenting AI research at NeurIPS 2026 focused on enterprise AI capabilities including explainable predictions, synthetic data generation, and reliable AI system behavior \u2014 this is a stated position on ground TADA competes on (deterministic/explainable AI, agent behavior, autonomous execution) and falls under the ALWAYS KEEP rule for company-wide AI or agent announcements signaling a strategic shift in how SAP positions AI, autonomy, and decision-making."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Angelini Technologies \u2013 Fameccanica Selects RISE with SAP to Drive Future Growth",
+      "url": "https://news.sap.com/2026/12/angelini-technologies-fameccanica-selects-rise-with-sap-drive-future-growth/",
+      "include": true,
+      "category": "customer",
+      "why": "Customer win where the customer (Angelini Technologies \u2013 Fameccanica) is a discrete/industrial manufacturer (machinery for consumer goods production, logistics, battery manufacturing). However, the customer's own industry is manufacturing equipment/machinery, which is a physical supply chain. The deployment covers finance, supply chain, HR on S/4HANA Cloud Private Edition via RISE with SAP, plus SAP Ariba and SAP EWM \u2014 supply chain-relevant modules. This qualifies as a customer win in a physical supply chain (industrial machinery manufacturer). It is a plain announcement with no debatable claim, but the competitor rules explicitly allow ANGLE: NONE for customer wins."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP Data Migration Acceleration by Palantir Now Generally Available in SAP Solution Extensions",
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "include": true,
+      "category": "launch",
+      "why": "This is a product launch / partnership announcement between SAP and Palantir, making it an SAP-subject event (SAP is the subject, Palantir is the partner). It falls under the ALWAYS KEEP list item \"Acquisitions of any AI, data or automation company\" (not an acquisition, but) more directly under \"Business Technology Platform or data fabric announcements\" and \"Cloud and compute partnerships.\" It is also a product launch of a generally available SAP Solution Extension. The underlying strategic signal is that SAP is positioning AI-led, agent-orchestrated data migration as part of its \"Autonomous Enterprise\" vision and RISE with SAP modernization path \u2014 directly relevant to the S/4HANA migration forcing event TADA sells into, and to SAP's stated positioning on autonomous/agentic execution. This is not a supply-chain customer win, but it qualifies on multiple ALWAYS KEEP grounds."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Promocean Puts AI to Work on Procurement with SAP Business AI",
+      "url": "https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/",
+      "include": false,
+      "category": "",
+      "why": "The subject of this article is Promocean, a promotional merchandise and brand-activation company (a Li & Fung subsidiary). The deployment described is SAP Business AI applied to procurement email/PO follow-up automation at a ~100-person company with \u20ac50M procurement volume. Per the inclusion rules, a customer win only qualifies if the customer is in a physical supply chain: industrial or discrete manufacturing, process manufacturing, CPG, automotive, pharma, electronics, distribution, wholesale, or a dealer network. Promocean is a promotional merchandise fulfillment intermediary \u2014 not a manufacturer and not in any of those qualifying verticals. Additionally, the article is published on SAP's own channel as a customer story/award nomination piece, not a product launch or positioning statement. The article's subject is Promocean's deployment, not SAP announcing a capability. This is a third-party (Promocean) story that happens to use SAP's platform \u2014 the competitor (SAP) is the platform it attaches to, not the subject. The inclusion rules explicitly state: \"A third party announcing its own product, programme or service 'for' the competitor's platform is that third party's news, not the competitor's.\""
+    },
+    {
+      "competitor": "SAP",
+      "title": "Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions",
+      "url": "https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/",
+      "include": false,
+      "category": "",
+      "why": "The customer (Techem) is a building energy services company \u2014 an energy producer/services firm, not a physical supply chain, industrial/discrete manufacturing, process manufacturing, CPG, automotive, pharma, electronics, distribution, wholesale, or dealer network. This fails the customer-win inclusion rule directly. Additionally, while the Thomas Saueressig quote touches on agentic AI and autonomous enterprise framing, the quote appears embedded in a customer/deal announcement rather than standing as a stated position piece in its own right. The announcement is a transactional customer-win writeup for a non-qualifying vertical."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Innovation Creates the Opportunity and Adoption Creates the Value: What\u2019s New in SAP Services and Support",
+      "url": "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/",
+      "include": true,
+      "category": "positioning",
+      "why": "SAP is articulating a staged, outcome-based adoption path for its AI and autonomous-agent capabilities (Joule, embedded AI, AI agents) across its cloud portfolio, including a six-stage journey toward \"autonomous operations.\" This is a stated position on the ground TADA competes on \u2014 autonomous/agentic execution and AI agents making operational decisions \u2014 and falls squarely in the ALWAYS KEEP category for company-wide AI/agent announcements. It also signals how SAP frames the gap between innovation and value realization, which is directly comparable to TADA's own maturity-ladder positioning."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "UN Food Agency\u2019s Palantir Contract Threatens Humanitarian Principles and Digital Sovereignty - Tech Policy Press",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVVBKcnlxU1FQTC1UOXg0Z2kzZGhuT2FobVVCWE1QUHBTX0dBcGhMVnNSRXBUZklmeWQ1MHhudzRianNHR2VKckgtd2Zlc3VPMEtQSllDaEhFckpIdVVlZzlVOVg4S2JiYmN2ajhMYl85RVY5Zk9NX1plY1FqU05yWnNoUGZLdDR4Q2NJNzlzWGp6Y2xla3BPcEQzMXJxZG5Qd1RGRnVTTm5kTmp2YXZMdkYzOVpLOWgwUHdxODR3?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a humanitarian/NGO contract controversy about a UN food agency's use of Palantir \u2014 the customer is a public/humanitarian body, not a physical supply chain, manufacturing, or industrial operation. It does not fall under any of the ALWAYS KEEP criteria (no Foundry/AIP platform announcement, no ontology/digital-twin positioning, no commercial expansion, no defence logistics, no manufacturing customer win, no ERP/cloud partnership, no autonomous decision-making statement, no acquisition, no security incident). It is a policy and ethics dispute about a government/humanitarian contract, which is explicitly out of scope."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Doubles Down on Its Fastest-Growing Business - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ21nRU9qMjJKby01a3NGN19SaFlySkVGMWY5aVczc0JvZUFVdTFzd1dfOGVDLVBQaTFOb2trRFNpV3hNUndQMVlMR3BmUTdCLUJBcUZuZmRPZmhNVm1CYzBGWjlxOUU4R29aRmpHaHNtQ21faHNITmdEVXgwaHNsMzlVREFzcFZBamhN?oc=5",
+      "include": true,
+      "category": "other",
+      "why": "The article body is empty, so the specific claim cannot be verified. However, the title \"Palantir Doubles Down on Its Fastest-Growing Business\" almost certainly refers to their commercial business segment, which is explicitly named in TADA's ALWAYS KEEP list (\"Earnings commentary ONLY where it names commercial or manufacturing traction\" and \"Commercial (non-government) expansion news \u2014 their commercial growth is the competitive threat\"). A Palantir piece framed around doubling down on their fastest-growing business unit is a commercial traction/positioning signal relevant to TADA's competitive landscape, and the title alone constitutes an earnings/commercial growth commentary worth flagging. Without the body, no deeper claim can be assessed, but the item clears the threshold for inclusion on the commercial expansion criterion."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir CEO Alex Karp on Nvidia\u2019s Jensen Huang: \u201cThe Titan of This Industry for Decades\u201d - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQm9hTzdvcmpnZENrS0RablFqYWdITXFnXzhRUkdUM2s4a1BTbkZtcnc1azNDVXdXUFVGRnROcXNPVi1ORHBPZWUtaDVsUVEwZkFhb0RtTkZ1TVpnekFJX1Bza0FFU3o1Y3Y0X0xudnpKTWpWd0FTT0dDRTlQdTlGeWVlUUx2QmgwRDhRTUFIWjZLVHZiemhEX2RQdnVsaGh3OFVWb3d1NkRIdlllUXh1d1NiQThGRlppUktpVnlOLUNOYUhIVzhsTQ?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a quote/commentary piece about Palantir's CEO praising Nvidia's Jensen Huang \u2014 no product launch, no customer win, no partnership announcement, no positioning statement on autonomous execution or supply chain. It is a share-of-voice/relationship piece with no operational or competitive signal relevant to TADA. Fails \"passing mention / corporate culture\" and contains no debatable claim on ground TADA competes on."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir now offers Thinking Machines' open-weights models on its AIP - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcTNTcm1nYUtkSkp5MkZ3UlR2ZlZnUTR3ZjZ3bTduNGRQUWxHc3o2OFZuVUFGLUFpcW13YkIwLU1SNFJKcUMzQ0dvcEtTUjluckdzS3JtMVV1UHZkOEVCSEhBZjhfZFNBelpGQTdSeHc5NDRaREFBOHA1TS04WUdkTHpGWXdPdVNuWGJFdGUtR2NsZjFkcnRCZWpQN1g3Nnh1UVE4eFdVVVM5UQ?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Thinking Machines' open-weights models being offered on AIP is a third-party model provider's news attaching to Palantir's platform \u2014 Thinking Machines is the subject announcing its own product availability, not Palantir launching a new capability of its own. This falls under the explicit skip rule: \"A third party announcing its own product, programme or service 'for' the competitor's platform is that third party's news, not the competitor's.\""
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Stock Rises on AI Platform Upgrade - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbnpBOS1Mamlqam84S2hzbWlUYVhHYy1Ia2htZkpvMjg2cVRqMlZFYW80NFllTTdJY3JIc1Y4LUl3RjEtdExCemlTUFpVcWc0VHBBWEFJbWVrb0tVOS10ajNibmItRDFvRXVsUEYzcGZnODFuNC10TGlYa2xFTGxLY09ZUVFkMXlEUHduVGgweTJ5NFNvTnZaYVRUWlpUdjIya2ktVTZ3?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The article title references a \"AI Platform Upgrade\" which could qualify as a product launch or positioning statement on ground TADA competes on. However, the body is entirely empty \u2014 there is no content to evaluate beyond a stock-price movement headline. With no description of what the platform upgrade actually is, no customer context, no capability claims, and no operational positioning, this cannot be assessed as a product launch or anything else on the include list. It reduces to a share price move story with an AI mention in the headline, which is explicitly excluded."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir's U.S. Commercial Revenues Soar 148%: Will the Momentum Last? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNWlxZ3hvVXRoUE9ESkJfM1o3WVJGb1N6RTBTcDBmQm0tUkotd085UmhDZU9qbEhKbGVWRVhWeU5HeTl6YzM2N25TamVQOG1WdFZSbElpcmNXbFFjUU5rYWM1dEExZGY2WTR6NDJ5aXFjcWhDVDFGWXc4bGpielVUMkwyN0RoMmJ2VWlRdEdpTEF5ckZZLTdn?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a commercial revenue growth story (148% U.S. commercial growth) which falls under the ALWAYS KEEP rule for \"Earnings commentary ONLY where it names commercial or manufacturing traction.\" However, the body is empty \u2014 there is no detail about which verticals are driving growth, no named manufacturing or industrial customers, and no product or positioning claims. The headline alone reports a revenue figure and a rhetorical question about sustainability. With no body content, this cannot be evaluated for manufacturing/supply-chain traction, product announcements, or positioning statements. It reads as a stock/analyst commentary piece (the source is Nasdaq), which is the kind of share-price and analyst-forecast content the skip rules explicitly exclude. The \"earnings commentary\" keep rule requires it to name commercial or manufacturing traction \u2014 an empty body with only a revenue percentage in the headline does not satisfy that condition."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Taps Thinking Machines' Open-Weight Models for Enterprise AI Push - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMzltUDVWbWQtZDc5b3N6Y2NfbnB2SnFGVUIwZElrZF9uajdIQmVzczRGZFlZTlNLZmItLURpVm50OXJ4bURVN0ktUWJiMHdPTjQ0LVNNOFRjbTVfQnZjc3cyV3FJcm9MX1FqVHB2Y0lPemtCX3c?oc=5",
+      "include": true,
+      "category": "launch",
+      "why": "Palantir partnering with Thinking Machines to integrate open-weight models into its enterprise AI platform (AIP/Foundry) is a product capability expansion and a positioning statement on how it grounds AI in enterprise operations \u2014 directly overlapping with TADA's claim that deterministic, grounded AI (not probabilistic LLM inference) is the right architecture for operational decisions. The model integration approach and what it implies about Palantir's AI architecture is contestable on TADA's core thesis."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Adds Inkling Models to AIP and Plans Opt-In Tinker Access - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWtmOFJULTBreWdTN3dJZmJiYzhKRV9MRS1za1RldXZGcE83UzBYa0FGNFJfQXRMQ1ctZ3VtYWhVNUhBMDlOS3BPRWxSdG5iOS0tcVZVcTF1NUxmQmlUNElGU2VwMnIxbzhONC1TMmlZamZWa29pTGRrbFVxQnFxNUhNZVhKbG1NY2hPS0hPQkREZw?oc=5",
+      "include": true,
+      "category": "launch",
+      "why": "The article describes Palantir adding \"Inkling Models\" to AIP and planning a \"Tinker\" access program \u2014 these are new capability/product additions to the AIP platform. Inkling Models and Tinker access suggest expanded AI modeling and experimentation capabilities within AIP, which is Palantir's core platform (Foundry/AIP) that competes directly with TADA's Digital Duplicate on the ontology/operational-model ground. This qualifies as a product launch or major new capability, and falls under the ALWAYS KEEP rule for Foundry/AIP platform announcements. The body is empty so detail is limited, but the title is sufficient to classify the event type."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Partners with Thinking Machines Lab to Advance Enterprise AI - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVEVwSDl5WlVrSDhFZDFKVVVBTFJSTEJFTTRFTnZqTjJUQlJ3Uzd3V0xyalpyekU1cTRPcnB2bldkRW9CZUlLNEpDbUZ0UGxocTc1Y1hfRVpWUEFrMWY4VjdPTFlqazJCMC1RNUtQR2NKVGxFb0g5M3BGZHkyRTN6Y2NrRWhkMlhDSkkxY0hKVjF6WXlSQ0c2TGtya25qVGl6b2ZuTThFYUtXTnNtZTM5c0ZDYno5bTMzdGFoX0VVbFhJTDBNSGc?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The body is empty so the exact nature of the partnership is unknown, but \"Thinking Machines Lab\" is an AI research/enterprise AI entity and the partnership is framed as advancing \"Enterprise AI\" \u2014 this falls under Palantir's stated positioning on agentic/AI capabilities in enterprise contexts, which overlaps with TADA's ground on autonomous decision-making and AI agents. However, without any body text, the partnership cannot be confirmed as involving ERP/cloud platforms, a physical supply chain customer, or a product launch. Thinking Machines Lab is not an ERP or cloud platform partner (SAP, Oracle, Microsoft, AWS, Snowflake), and this reads as a third-party AI lab announcing its own collaboration using Palantir's platform \u2014 the subject is ambiguous but leans toward being the third party's news rather than a Palantir product or capability announcement. With no body content to verify a qualifying event, this cannot be confirmed as a product launch, positioning statement on autonomous execution, or ALWAYS KEEP item."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir and Thinking Machines Lab partner on AI model training - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFJrS2JTaGZZNl93WWtaRHlkZDRNLTlfOTFJWjQwR2x2Z3NLY1FTLUp3d0pxU21ZOU5wWm1xSjAtSHlSazdYSmVGd2NBd2duWHhyNjhGUWdwaUZFRTg3dWN5SlgybTdVQXNraXJ5Y0V1UkI3ODJ1QXM0Sk9ncjlab2UwNGFIZW5BcjBtd2xHbWJ0MWhtVEE4M2hEcWdXNEN0THdLbmJHT2dfZF9XY3VuLUpWTzRUZjBmNGRTYm1CVQ?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The article body is empty, so the actual content of the partnership cannot be verified. Based on the title alone, this is a partnership between Palantir and Thinking Machines Lab focused on AI model training. Thinking Machines Lab is an AI research/model company, not an ERP or cloud platform (SAP, Oracle, Microsoft, AWS, Snowflake), so this does not qualify as an ERP/cloud partnership keep. AI model training is not a supply chain, manufacturing, or industrial customer win, nor a product launch, funding event, analyst placement, C-suite change, or security incident. It does not fall under the ALWAYS KEEP list (no ontology/Foundry positioning, no commercial supply chain expansion, no autonomous decision-making statement, no manufacturing customer). Without article body, there is no evidence of a stated position on autonomous execution or systems of action. A model-training infrastructure partnership with an AI lab is out of scope for TADA's competitive monitoring."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Fastly vs. Palantir Technologies: Which Stock Is a Better Buy for 2027? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbURFdFByMzkxTFFWckxYd2ZmUjUxTVEzUFdrNWhkOHVJLVM4Umk4V2o1REdFY1V2ZUFMRkNPeENXYU9VeGFNQzYxTENJWDYxOHFwT3NfTy1TcnBGTTNPV2xPZDlYY283cS1LbGFld3B3Z015aHNpN1NiS2FGa2pOeHNaWndYMGp2eE5fQnZDd2Y3c0o4MGc?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Stock comparison article \u2014 analyst price target / stock forecast content with no product, customer, partnership, or positioning information about Palantir's supply chain or manufacturing capabilities."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Technologies (NasdaqGS:PLTR) Aktienprognose &amp; Analystensch\u00e4tzungen - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUxSVmNVbVFJREZkbnRwU3Brem8yT2dVLU1Pc1I0YXU4MHE4T1JEVTMxRG50cGdTRnBFZEFBWWttekZkQVdJMldlaHBKNEw0Q3BvRHNranpWNy0xS1pNSzhtNmV2NUg4YXBIRE8xNFg4S0hOY0VmN3FzTjZHdDA1Q0VCSHc0UDVMS0ZjYQ?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Stock forecast and analyst price target page \u2014 explicitly excluded by the skip rules (\"share price moves, analyst price targets, stock forecasts and quote pages\"). No product, customer, partnership, or positioning content present."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Technologies Showcases New AI Partnerships and Real-World Uses at Conference - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjZNaTJkS1pXenAzYV9YT0NZS1JkcjRNODljSlZvZUJpX09TbHVFNDVEZ0FETDgzSDdIdFh4Vjh3NU5ILU9xX0V0bnk4UnZkQjBGcURtSXhNUk4tMkdCaG1oN0puT0EzWTYxWnpWRFBCTkJwTVJldnk0Q2pqdnJMOUI4TS11RllqQmlSMDBmU0taNWdtcW1lRkRVbnV4ZHp3NUNQYm1PTG00ZzItUUVBMXNXOEg?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The article title references \"AI Partnerships and Real-World Uses\" showcased at a conference, which could contain product launch, partnership, or positioning signals relevant to TADA's competitive ground. However, the body is empty \u2014 there is no content to evaluate beyond the headline. Without knowing what partnerships or use cases are described, there is no way to confirm whether this involves physical supply chain customers, ERP/cloud platform partnerships, autonomous decision-making positioning, or any other qualifying category. A headline alone is insufficient to include an item, as it could just as easily be a webinar/event attendance recap or a passing-mention listicle \u2014 both of which are explicitly excluded. Cannot verify the substance; must skip."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "A New Surge of Customers Deliver Sovereign AI at Palantir AIPCon 12 - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMTB2ZUJNY3NnTVQyTEd4ZEFMd25tZzVkWnNUYlFfSExFLVpJQjZWdjRFTDc3NjFiZXJzQWdwaG5CRmRQOHZfV0RJeklfZjZBYXFXMFpUbDhKN3JiQzNqY3ZDNW14eVpxaERncTA1bFVoa2RKUlpPYmhESDBwZEl6a3BfN21ETmVpR3ZWZElxWWw0OFdtQ0Y2Z0ZMSTJqeThGUkE?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The title references \"AIPCon 12\" and \"Sovereign AI\" customer deployments, which could include manufacturing or industrial customers and touches on Palantir's AIP platform positioning \u2014 both items on the ALWAYS KEEP list. However, the body is completely empty, making it impossible to determine whether any named customers are in physical supply chains, whether the content involves Foundry/ontology positioning, or whether there is any autonomous decision-making claim. Without body content, there is no way to verify it meets any inclusion criterion, and the source is Quantisnow (a press-release aggregator), not a credible trade publication. The item cannot be evaluated and should not be included on the basis of a title alone."
+    },
+    {
+      "competitor": "Palantir",
+      "title": "Palantir Just Crossed A Historical Moment (NASDAQ:PLTR) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVFRyYnJyRno3RnhVMFBwS2FuQlJGOTlVWXRQX3hWYV9HYURFdnlaUlc4U3FUTHlDcldFQ2xTMlM2LXA2LU1ybkV6NnZXTnFjZ2g5MDJBRTUxUTI4TnZYU3pNNDZkc1NuTF96UWlCeGxpbjJhN0Jld0lmdjZqUFo4dUNUZGpLektFQ0E?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The title \"Palantir Just Crossed A Historical Moment\" with no body content is almost certainly a stock/financial milestone piece (a common Seeking Alpha article format), and the source is Seeking Alpha, which is an investor/stock analysis platform. With no body text to confirm otherwise, this reads as a share price, valuation, or financial milestone story \u2014 exactly the type of analyst price target / stock forecast content the rules require skipping. There is no indication of a product launch, customer win, partnership, or positioning statement on supply chain or autonomous decision-making ground."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Pirelli and SAP Connect Supply Chain Collaboration - EME Outlook Magazine",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQzV3S2VaajNncmIxUW5zX3E4MlJQM0UxZjBtZHhSUWdSUWVSY09PWmR5dEcwT2hlZlVmWDFxVEJ1d3l5RDRTRkQyNndMUi1EbV9feVdUaFdJNENjeUc5bnctR0taSVlIODFGNkhpalU4S0pBMzYtU1NSQ2lKbFNubzBJZW42a2JUX2tQNWEzR210QW81bzQ2VEo3czdsWlk?oc=5",
+      "include": true,
+      "category": "customer",
+      "why": "Pirelli is an industrial/discrete manufacturer (automotive tires) \u2014 a physical supply chain customer win. However, the article body is empty, so the nature of the deployment cannot be verified. Based on the title alone, this appears to be a supply chain collaboration announcement between Pirelli and SAP, which would qualify as a named customer deployment in a physical supply chain (automotive/manufacturing). The source is EME Outlook Magazine via Google News, which is a trade publication. Customer win in automotive/manufacturing supply chain qualifies under the inclusion criteria."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP GROW, SAP\u2019s public cloud ERP, is now available on AWS in the Asia Pacific (Tokyo) Region - Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2FTX1Q2cHpqMGpSQU1DLVNpamFhcUQwYTMwejRhdDVNSGc4ZkE4X0tSWW1YOEcxR0JZcXo2QW10WmVfbEFXcmx1bzVNenhyZFNQWHg5cFBvRVRDOHg1Zk94SFlJcVVxbU1jLUItVExpVURZdkl3MHlseGlNTFYzS0wtc3lIelo1OC1oUHNLS0pwSHdHSHJ5WTk4UWhubzVJdkFxQ29sR1dnSThsY1FCN2ZESjl6SU5vU291S0pDMEE1cFlXc3c?oc=5",
+      "include": true,
+      "category": "partnership",
+      "why": "This is a cloud/infrastructure partnership between SAP and AWS \u2014 SAP GROW (public cloud ERP) becoming available on AWS in the Tokyo region qualifies under the partnership with a cloud platform rule. It is also relevant to TADA's positioning because SAP expanding its public cloud ERP footprint on AWS in Asia Pacific signals continued push to lock manufacturers into the SAP-on-AWS stack, which is the installed base TADA sits on top of."
+    },
+    {
+      "competitor": "SAP",
+      "title": "The Most Expensive Holiday Gift Is the One Nobody Wants - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84d0hUbGlWUHBUNVdESUVRcTFuSksteERXQkxZMWFZbDhZaDRXSHFfQng5MU5KUXJ5QmhxM283SXZyazdKVk83d0ttcEpnajBkekRfS3lOZ21GR2JWNHVTSFZzWWFfT01lQ3BvaHNMZ1MzQzYxUDFiOEktX1BnOTQ?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The title \"The Most Expensive Holiday Gift Is the One Nobody Wants\" from SAP News Center reads as a consumer/retail seasonal content piece (likely about returns, unwanted gifts, or holiday inventory) rather than any of the qualifying event types \u2014 not a product launch, customer win in a physical supply chain, partnership, funding, analyst placement, C-suite change, positioning statement on ground TADA competes on, or security incident. The body is empty so no hidden qualifying content can be confirmed, but the headline alone signals a CSR/marketing/consumer-interest post, which falls squarely in the \"skip\" category."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP Taulia Passes US$1tn as Working Capital Demand Grows - Procurement Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXBjcTk4RmlWNmxrcHkwWlBRZHczSTk0VFFsS1hVcDNhTzJTZXBfeFNaT2dDaHNkb1JrOVI5UVNERzZTdHE3UU02OXJxTHJzY2Y1alZBbmZTX0h6NVBndTQ5VmhXRk9CX040aEMzSFo0M25mOUF0cHo2NmgwanlUVzkwUXdBWjR4SERGRktHVUl3b3JqVjVMdEVtcllPSmlTWThLVS04Tmc?oc=5",
+      "include": false,
+      "category": "",
+      "why": "SAP Taulia crossing $1 trillion in working capital financed is a milestone/status update for a financial supply chain (supply chain finance / dynamic discounting) product. This is not a product launch, customer win in a physical supply chain, partnership, funding, acquisition, analyst placement, C-suite change, positioning statement on autonomous execution, or security incident. It is a transactional volume milestone for a fintech/payments product that sits outside the scope defined for SAP supply chain, IBP, manufacturing, and AI/agent positioning. No ALWAYS KEEP trigger applies."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP Israel: \"We have something like 400 agents that are going to be released\" - CTech",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rMzQwTFVEUzRwSUxkczI2Y2RHY1BEYTRNQ2NnUDZuamFLNzdKOVM5c3ktYUJOaGhrejdaTm5rdXVfamd6YjdHQnVvSEZvUWV0djAxZ3AtRWFQdGNsSDIwdnBpZm4tUlk?oc=5",
+      "include": true,
+      "category": "positioning",
+      "why": "Keeping \u2014 SAP's head of Israel operations publicly stating that SAP is releasing approximately 400 agents is a direct, named-executive position on autonomous/agentic AI at scale, squarely on ground TADA competes on (AI agents making operational decisions). Falls under the ALWAYS KEEP rule for company-wide AI/agent announcements and is a stated position on agentic execution. The sheer number cited (400 agents) is itself a debatable claim TADA can push against \u2014 quantity of agents is not the same as operational depth or deterministic grounding."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP vs The Specialists: Who Wins The CSO's Budget? - Sustainability Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2NyVC0wYlI3Yk10bExETzROVFRURjBrb09OeE9NYlFoSWt1emJXbEFmZ0MzRDdRZWdJb1pVQmg5bE9VVTQ1UXlVS0c5b2xXM05jUEhqRmhZNHY2TzJZbVI5cTJ5SjlVdk4yMnRkM0ZOUTBXZlE2N3BPdUlucTdjS0dlYTdoZkh2ZnZHUXFn?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Sustainability Magazine article about SAP's competition with specialist sustainability vendors for CSO budget. This is a sustainability/ESG budget story, not a supply chain, IBP, manufacturing, or AI/agent positioning story. It does not fall under any of the ALWAYS KEEP categories (no Joule/agent announcement, no S/4HANA deadline, no pricing shift, no BTP/data fabric, no acquisition, no cloud partnership, no C-suite change, no AI positioning, no restructuring, no analyst placement in a relevant category). The subject matter \u2014 who wins the CSO's sustainability budget \u2014 is out of scope for TADA's competitive monitoring of SAP."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP SE (SAP) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DN1VtWW15ODl6QU1haVRRZmp6Ykd6VWs2cEFLaFc1VHBPem5HMk42MlZPanZSdENKZUZMMDJGNmpZSHBjTkNjbnVYbVU3R0hC?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a Yahoo Finance stock quote/price history page for SAP \u2014 a share price and financial data page with no product, customer, partnership, or strategic content. Fails the \"share price moves, analyst price targets, stock forecasts and quote pages\" skip rule explicitly."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Mitsubishi Power accelerates move to SAP S/4HANA to help power transformation - Capgemini",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN3BtOG00Rm1hTHZYN0Z1Yi1LS3lvQ0dhZEc3Q3JHMndlbUdSa1JkSTZycXNYempmd0xvcTFYdEJ6SFZ5MkNOenlCSFhZZU5mQzJ4VzhLWE45U21neFZwOVpYY1R3MEFhS05QdV8wSjhCMXlRUEkxcGhUZkFFRUF2ckVYYzF0Q3g5ZENtdkJFS1JSQ1BSS1IzR1FyenZVaEppREduNl95V2FxTjJIWjFFeVFrZ3FtQW9iRlhPX1l1eWtKLXhJYm9zRzdR?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The subject of this announcement is Capgemini (the implementer), not SAP \u2014 Mitsubishi Power's S/4HANA migration is Capgemini's customer win and delivery story. SAP is only the platform being deployed onto; it is not the subject of the announcement. Per the rules, a third party announcing its own programme or service for the competitor's platform is that third party's news, not the competitor's."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP stock sees ERP Private Cloud go live on Alibaba Cloud - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc2xkSWpVT2xaUXhqcEVVT2hiYkl6MGtseU1VQzk4SnlpSHlhS19YMEpGT2FiRFNKT25DQ0YtOXo2VEhOR2NJMjFuY1ZXUTRmSGdKZ1pLLWptVnZSMndPUU9WN3FhLXhSa01CaHpnY2cwbkIxOGs0dDhwb2xjVmRid2wzblJEbXhOYkpDWjBxc2hzRV9OMnZWZVlMRm5PN0VzRF9XOUx0RDNXbmpwOEdTREJPNm1mdE15d01ieg?oc=5",
+      "include": false,
+      "category": "",
+      "why": "Share price / stock news with no product, capability, customer, or strategic content \u2014 the item is a stock market notice about SAP ERP Private Cloud going live on Alibaba Cloud, but the body is empty and the headline reads as a financial/stock announcement (\"AD HOC NEWS\") rather than a product launch or partnership announcement with substantive detail. Even if read generously as a cloud partnership note, there is no information to assess beyond a one-line headline, and \"AD HOC NEWS\" filings are investor disclosure instruments, not product or strategic announcements. Fails the \"share price moves / stock forecast / quote page\" skip rule; also fails minimum substance threshold."
+    },
+    {
+      "competitor": "SAP",
+      "title": "Pirelli &amp; SAP Business Network: Shared Supplier Visibility - Manufacturing Digital",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1ItNGRHZXNEb2pHRTdwZnFnRjhoSHRYLVhiVjhjOVYzN29PRjc3ZVBvUnQyd0MyYU95WlV6bEI1ckFhRVNsZnJ6aHpzS3ZGYV9FbDFBd1B3VXdSajExNFRHT2NWMTZOQ2Y4YzNxYkw1RTJha2dLT1hEWE54MHZqNTF1c1hLQ09Od3g3ZzN3QjVyN1VhS1d0LXdRcmlOay1PQlpDbmloYndVQXNSQ2Zn?oc=5",
+      "include": true,
+      "category": "customer",
+      "why": "Pirelli is a discrete/process manufacturer (tyres), so this is a physical supply chain customer win for SAP Business Network's shared supplier visibility capability \u2014 qualifies on the customer win criterion."
+    },
+    {
+      "competitor": "SAP",
+      "title": "SAP SE (SAP.DE) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1naGVhdC0zb1Q4eHZ1TWlCTXBFZlYzVUdzaWJxZGEwbmlFdmxOT3pDa29yMHV5aW82OGNGdmlRaWx0NkxOQTd6d0JWUWI0MURQS2k1Tg?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a Yahoo Finance stock quote/price page for SAP \u2014 it contains no news, no product announcement, no customer win, no positioning statement, and no actionable signal. It fails the \"share price moves, analyst price targets, stock forecasts and quote pages\" skip rule explicitly."
+    },
+    {
+      "competitor": "SAP",
+      "title": "CEEC Moves to SAP Cloud ERP and Becomes Brazil\u2019s First SAP GROW Fast Customer - SAP News Center",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QNWRmTldyNkJMTkJMQlhGTVY5OHdlZDNId1JrM2NCM3BnZWVsUldHZHFFSzhPem5FbDI4SXd3a1VKeFMydFBMVEtYd19PczJ2bXRjcTlYYklWa19aS1M5Y2txM0FxQWlvdUFhcXE2bU5SaHZ6SDUySV9RQQ?oc=5",
+      "include": false,
+      "category": "",
+      "why": "CEEC is described as becoming Brazil's first SAP GROW Fast Customer for cloud ERP \u2014 this is a named customer deployment, but CEEC is not identified as an industrial/discrete manufacturer, CPG, automotive, pharma, electronics, distribution, or wholesale company. The article title gives no indication of a physical supply chain vertical; SAP GROW targets SMEs broadly and this reads as a generic cloud ERP migration announcement with no supply-chain-relevant operational claim. Customer is not in a qualifying physical supply chain vertical based on available information."
+    },
+    {
+      "competitor": "SAP",
+      "title": "How AWS is Scaling SAP HANA Workloads in New Zealand - Technology Magazine",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQWtzMkRjNl81Sks2MGYwX0FqRU01TGRVQ09VRFRsWm83VzZaSGtZVWdhSE5saGtwRjRLZUM3Z2F3WXhvd3QycFZERGFoaFdnc004ODhKSHNwQ2NrVlhFM1RuUjRaU0l3YkYwLUlDSXg3NThrcF9yZTRBMlZhLUE0M0dFVVpyZFAwRFpsTE5GcWptYlVkWmpScmpZb1pEdTZhM2cyWnVZSFZZYldhNjBsU1J4d2RGUQ?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a third-party story about AWS scaling SAP HANA workloads in New Zealand \u2014 AWS is the subject announcing its own infrastructure/service capability, with SAP as the platform it attaches to. Per the rules, this is AWS's news, not SAP's. Additionally, it is a regional infrastructure/cloud scaling story with no product launch, customer win in a physical supply chain, positioning statement, or any other qualifying category."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "o9 Solutions: Why the DRAM Shortage Favours Contract Buyers - Supply Chain Digital",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdzJmZkRoN2JxZFd3Zm8zaVltcEFYNGl3dmlNazFpX3dBMTVadlJkWWhkNW5INjAwcklIRnpfV2NQcDBEbWh5VkxNdkRrbzRqNFFjU2lCQUNSSnFIT2FfcUNoMXNmT3A0UHRXeXFNSEZCQjYyVUk1aFd5TG5jVHJKWm5KT09PUUQ0b3poNVQxZld5cXNINml6MU5rTTEwLVNlX2h3V0MtQkhfYnhwaW4ta3FaV3psc01IMGowVnFNczBTQk9vcGc?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The title references o9 Solutions taking a position on DRAM shortages and contract buying strategy \u2014 however, DRAM/semiconductor procurement is a consumer electronics / tech hardware topic, not industrial or discrete manufacturing ground TADA competes on. More critically, the article body is empty, making it impossible to verify whether o9 is actually the subject making a supply-chain positioning claim versus this being a passing mention or misattributed result. With no body text, there is no verifiable product launch, customer win, partnership, funding event, analyst placement, people change, or stated position on autonomous execution/agentic planning to assess. The empty body alone is sufficient to skip."
+    },
+    {
+      "competitor": "o9 Solutions",
+      "title": "o9 Solutions - 2026 Funding Rounds &amp; List of Investors - Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3V3alJRaktFX2xKWkVuWmZBZnYwRXVWVnFidXJtQkZJcXlIN3RvTENiZWJWMXZja0N2QmdDdHd3REt5QTA1UEw4eVJjLVR3QmktN2xzeGFKbGhWZGhJOFBRVkZZV1NMbFVFVHhMR3VOeFVkeDVRcmRHRHlDOEIwYzZOTDJLU082WHp2RUZHMnJvODVqZXhoVTRRN3kyNGJjR04zWlJNMVN0a1h1X1dibQ?oc=5",
+      "include": true,
+      "category": "funding",
+      "why": "Funding round for o9 Solutions \u2014 qualifies under the \"funding, an acquisition, or layoffs\" inclusion rule."
+    },
+    {
+      "competitor": "Kinaxis",
+      "title": "KINAXIS INC ORD (KXSCF) Stock Price and Data - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51blRERE5xcGpENWZ5WWhtdkVwYjFfUVFqLUhsUlBqMlltUG9WNUFHNkpqUUt4cFBWWVdFS1R1OF9IVlpsWUU0am5qd29mdkREZFR5Y1kxNER2RENXY29WTTJ2UlpvRFR3bkE?oc=5",
+      "include": false,
+      "category": "",
+      "why": "This is a stock price and data page from Business Insider \u2014 it is a share price/quote page with no event content. Fails the \"skip share price moves, analyst price targets, stock forecasts and quote pages\" rule explicitly."
+    },
+    {
+      "competitor": "Kinaxis",
+      "title": "S&amp;P/TSX Composite Watch: Kinaxis \u2014 Supply-Chain AI Faces a Growth Test (TSX:KXS) - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEFpOWRBZHlMZUwtMlozcTY5bHVTQ0JhUEUxR1k3RDFWTU9qbVhtZGVsbTIwOFhRREV5WEJMSlg4RFlEZUFKOUZ1RmJSOF9lRElWMHB2eTZQbTAzZEtRMVdTeTZ2UUhvbnYzcDNrRjNYMDkzOExXbFRVRnMyZWJzZ0xneVJBUXpYU3lnYjdVNUpVWV9BREU5TG5ZQllzQmh2ZXlyMHAtWjFRTE0?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The title references \"Supply-Chain AI Faces a Growth Test\" for Kinaxis (TSX:KXS), but the body is empty and the source (kalkine.ca) is a stock/financial analysis site. The content, based on the title framing, is an analyst price target or stock/financial outlook piece \u2014 exactly the type explicitly excluded (\"share price moves, analyst price targets, stock forecasts and quote pages\")."
+    },
+    {
+      "competitor": "Kinaxis",
+      "title": "TSX:KXS \u2013 Kinaxis Inc. Advances AI-Driven Supply Chain Orchestration - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUt3T01PN1VEM2E4UmFRMWRDZ3B5M1IxMVhnX3RZWnVldGFtS2JoWE5UeFJBa0d4YjMyWlJBVjBGZW1Neno2cDlCR05fekhLYy1uUHJtblZRZVRYM1RqNXJVcjdHX1lPT0V2Nmx5UmkzZWVHZmVrTVhqTzFER3YxSmV6TUpNNk92NHdscVAwWGZja0VpcDV4OVFpWVkwTXZ2UmV0VlpfUVZSN21vY1pnOHBfZjVNaU44TlFZOXlGMno?oc=5",
+      "include": false,
+      "category": "",
+      "why": "The title references \"AI-Driven Supply Chain Orchestration\" which touches ground TADA competes on (autonomous/agentic planning, orchestration, systems of action), making this a positioning signal. However, the body is entirely empty \u2014 there is no actual content to evaluate whether Kinaxis is making a substantive claim about autonomous execution, agentic planning, or any other competitive position. Without body text, this cannot be verified as a product launch, customer win, partnership, or credible positioning statement. It is effectively a headline-only stub, likely a stock/financial page snippet from Kalkine Media (a financial news aggregator known for investor-focused stock coverage), which also raises the concern that it is primarily a share-price or analyst-target piece dressed as a capability story. Skipping on the basis of: empty body with no verifiable claim, source is a financial aggregator whose primary output is stock commentary, and no evidence of a qualifying event (launch, customer, partnership, funding, analyst placement, or substantive positioning statement)."
+    },
+    {
+      "competitor": "Aera Technology",
+      "title": "Aera Technology Named to the 2027 ProcureTech100 for Decision Intelligence - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNak84NjdGekxESmtQem50UnpGdWN1Z19rM1ZaNTFzU3V0OTF2aE1oNGpDbmFid1pLTjctZmFYREctOVJxanBNMTI2OTh3VVM5alJCYnhXRGxuOTJfcllJNnZ4UTU2aE1PV3pYb3V5Y2tCRzEyMWl1M0RTQlJ1TzZ5SHdKcWV1cVZfYTNRV0VtZUo0c1h5LVdici1qVGwtSG84YnBVVXhKakhCRWZEV2s2azlCVWNuRDdOUVVpM3VEVEFmSUo0THVvcURJaw?oc=5",
+      "include": true,
+      "category": "analyst",
+      "why": "Aera Technology being named to the ProcureTech100 for Decision Intelligence qualifies as a major analyst/industry recognition placement, comparable to a Gartner/Forrester placement, and directly positions them on ground TADA competes on (decision intelligence in procurement/supply chain operations)."
+    },
+    {
+      "competitor": "Aera Technology",
+      "title": "Aera Technology Named to the 2027 ProcureTech100 for Decision Intelligence - The Joplin Globe",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZEdKMnpMbHdMN09mSTVoMTdieFFmUDh2eFk4T3k4R2trT1diZXNKaUI2QWtoaTJCajlTWXVkU1NnSXYtbGdYU3hpcGg3R2JVcmZaQlhzUGtjZ1NBT0JTcGZGN0FEX1l5QXB2VlFwZnp1TWVxOHZGQ25VYlRhdGtIZWd3QXVqRUJyMWUtd01jZ3JKLXoxRWxrdlhWMDJOYWFBUm1xb1EyQzRPVVF1OHpIb2szZjliZWFmTGc3dFhNVHZwYlphcWUxTlQ2QTllTEtxaGQ0S19ENEg0VjJpWXphZ2E5VXJLTWM3cC0wMFRvU0NmSVByY2VxaFhVd1E0ZjB4a25Gek1LMkg?oc=5",
+      "include": true,
+      "category": "analyst",
+      "why": "Aera Technology named to the ProcureTech100 for Decision Intelligence qualifies as a major industry award/analyst recognition, which is an explicit include category."
+    }
+  ],
+  "counts": {
+    "classified": 45,
+    "kept": 16,
+    "stories_after_grouping": 14
+  }
+}
