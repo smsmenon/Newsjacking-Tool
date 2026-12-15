@@ -68,8 +68,9 @@ def _trade_articles(root: Path, hours_window: int) -> list[dict]:
 
 def build_html(items: list[dict]) -> str:
     def block(item: dict, index: int) -> str:
-        flag = ('<span style="color:#b45309;" title="Claims something TADA also claims">⚠️ </span>'
-                if item.get("overlap") else "")
+        # The overlap mark is no longer shown. It fired on 12 of 15 items, so it read as an
+        # alarm on nearly everything rather than as a signal. The verdict is still recorded
+        # on each item and kept in the run log — only the email stops displaying it.
         date = (item.get("published_at") or "")[:10]
         meta = " · ".join(part for part in (item.get("competitor", ""), date) if part)
         urls = [u for u in (item.get("sources") or [item.get("url", "")]) if u]
@@ -80,7 +81,7 @@ def build_html(items: list[dict]) -> str:
         )
         return f"""
         <div style="margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #e2e8f0;">
-          <p style="margin:0 0 6px;font-size:15px;font-weight:600;color:#0f172a;line-height:1.4;">{index}. {flag}{item.get('what','')}</p>
+          <p style="margin:0 0 6px;font-size:15px;font-weight:600;color:#0f172a;line-height:1.4;">{index}. {item.get('what','')}</p>
           <p style="margin:0;font-size:12px;color:#94a3b8;">{meta} &nbsp;·&nbsp; {links}</p>
         </div>"""
 
