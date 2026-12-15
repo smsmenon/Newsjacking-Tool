@@ -131,7 +131,7 @@ def _build_html(website_articles: list[dict], linkedin_groups: list[dict]) -> st
         pov = a.get("tada_pov", "")
         gate = a.get("source_gate", {})
         flag = "" if gate.get("pass") and not gate.get("overridden") else \
-            '<p style="margin:0 0 6px;font-size:11px;color:#b45309;">⚠ fallback pick — no article fully cleared TADA\'s criteria today</p>'
+            '<p style="margin:0 0 6px;font-size:11px;color:#b45309;">Fallback pick — no article fully cleared TADA\'s criteria today</p>'
 
         # Each outlet links to its own version. The names are the point here, unlike
         # LinkedIn: breadth of pickup is a signal, and the reader may want a particular
