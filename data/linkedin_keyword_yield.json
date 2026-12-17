@@ -1,146 +1,146 @@
 {
   "Carolyn Healey": {
-    "fetched": 1300,
-    "qualified": 42,
-    "runs": 13,
-    "tiered": 91
+    "fetched": 1400,
+    "qualified": 44,
+    "runs": 14,
+    "tiered": 98
   },
   "Daniel Stanton, DBA": {
-    "fetched": 1200,
+    "fetched": 1300,
     "qualified": 1,
-    "runs": 12,
-    "tiered": 18
+    "runs": 13,
+    "tiered": 19
   },
   "Jeff Winter ": {
-    "fetched": 1200,
-    "qualified": 10,
-    "runs": 12,
-    "tiered": 74
+    "fetched": 1300,
+    "qualified": 11,
+    "runs": 13,
+    "tiered": 79
   },
   "Kai Hoberg": {
-    "fetched": 1300,
+    "fetched": 1400,
     "qualified": 0,
-    "runs": 13,
-    "tiered": 3
+    "runs": 14,
+    "tiered": 4
   },
   "Knut Alicke": {
-    "fetched": 1200,
+    "fetched": 1300,
     "qualified": 2,
-    "runs": 12,
-    "tiered": 17
+    "runs": 13,
+    "tiered": 18
   },
   "Liz Young": {
-    "fetched": 1100,
+    "fetched": 1200,
     "qualified": 0,
-    "runs": 11,
+    "runs": 12,
     "tiered": 2
   },
   "Lora Cecere": {
-    "fetched": 1100,
+    "fetched": 1200,
     "qualified": 1,
-    "runs": 11,
+    "runs": 12,
     "tiered": 11
   },
   "Michael Schank": {
-    "fetched": 1289,
+    "fetched": 1388,
     "qualified": 1,
-    "runs": 13,
+    "runs": 14,
     "tiered": 1
   },
   "SEARCH:AI agents supply chain": {
-    "fetched": 104,
+    "fetched": 114,
     "qualified": 0,
-    "runs": 11,
-    "tiered": 14
+    "runs": 12,
+    "tiered": 15
   },
   "SEARCH:AI supply chain planning": {
-    "fetched": 71,
+    "fetched": 76,
     "qualified": 0,
-    "runs": 13,
-    "tiered": 3
+    "runs": 14,
+    "tiered": 4
   },
   "SEARCH:ERP data quality": {
-    "fetched": 70,
+    "fetched": 75,
     "qualified": 0,
-    "runs": 11,
-    "tiered": 2
+    "runs": 12,
+    "tiered": 3
   },
   "SEARCH:S&OP process": {
-    "fetched": 120,
+    "fetched": 130,
     "qualified": 1,
-    "runs": 12,
-    "tiered": 8
+    "runs": 13,
+    "tiered": 9
   },
   "SEARCH:critical minerals supply chain": {
-    "fetched": 130,
+    "fetched": 140,
     "qualified": 0,
-    "runs": 13,
+    "runs": 14,
     "tiered": 0
   },
   "SEARCH:demand forecast accuracy": {
-    "fetched": 95,
+    "fetched": 105,
     "qualified": 0,
-    "runs": 11,
+    "runs": 12,
     "tiered": 7
   },
   "SEARCH:demand volatility manufacturing": {
-    "fetched": 1,
+    "fetched": 2,
     "qualified": 0,
-    "runs": 1,
+    "runs": 2,
     "tiered": 0
   },
   "SEARCH:export controls supply chain": {
-    "fetched": 91,
+    "fetched": 98,
     "qualified": 1,
-    "runs": 10,
+    "runs": 11,
     "tiered": 2
   },
   "SEARCH:freight capacity": {
-    "fetched": 110,
-    "qualified": 0,
-    "runs": 11,
-    "tiered": 1
-  },
-  "SEARCH:geopolitical risk supply chain": {
-    "fetched": 111,
-    "qualified": 0,
-    "runs": 12,
-    "tiered": 1
-  },
-  "SEARCH:inventory visibility": {
-    "fetched": 130,
-    "qualified": 0,
-    "runs": 13,
-    "tiered": 0
-  },
-  "SEARCH:landed cost visibility": {
-    "fetched": 72,
-    "qualified": 0,
-    "runs": 12,
-    "tiered": 0
-  },
-  "SEARCH:nearshoring manufacturing": {
-    "fetched": 110,
-    "qualified": 0,
-    "runs": 11,
-    "tiered": 0
-  },
-  "SEARCH:port congestion": {
-    "fetched": 109,
-    "qualified": 0,
-    "runs": 11,
-    "tiered": 0
-  },
-  "SEARCH:sanctions supply chain": {
-    "fetched": 112,
-    "qualified": 0,
-    "runs": 13,
-    "tiered": 3
-  },
-  "SEARCH:shipping chokepoint": {
     "fetched": 120,
     "qualified": 0,
     "runs": 12,
+    "tiered": 1
+  },
+  "SEARCH:geopolitical risk supply chain": {
+    "fetched": 116,
+    "qualified": 0,
+    "runs": 13,
+    "tiered": 1
+  },
+  "SEARCH:inventory visibility": {
+    "fetched": 140,
+    "qualified": 0,
+    "runs": 14,
+    "tiered": 0
+  },
+  "SEARCH:landed cost visibility": {
+    "fetched": 79,
+    "qualified": 0,
+    "runs": 13,
+    "tiered": 0
+  },
+  "SEARCH:nearshoring manufacturing": {
+    "fetched": 120,
+    "qualified": 0,
+    "runs": 12,
+    "tiered": 2
+  },
+  "SEARCH:port congestion": {
+    "fetched": 119,
+    "qualified": 0,
+    "runs": 12,
+    "tiered": 0
+  },
+  "SEARCH:sanctions supply chain": {
+    "fetched": 115,
+    "qualified": 0,
+    "runs": 14,
+    "tiered": 3
+  },
+  "SEARCH:shipping chokepoint": {
+    "fetched": 130,
+    "qualified": 0,
+    "runs": 13,
     "tiered": 2
   },
   "SEARCH:single source supplier risk": {
@@ -150,46 +150,46 @@
     "tiered": 2
   },
   "SEARCH:supplier financial health": {
-    "fetched": 110,
+    "fetched": 120,
     "qualified": 0,
-    "runs": 11,
+    "runs": 12,
     "tiered": 4
   },
   "SEARCH:supplier risk management": {
-    "fetched": 120,
+    "fetched": 130,
     "qualified": 0,
-    "runs": 12,
+    "runs": 13,
     "tiered": 4
   },
   "SEARCH:supply chain AI pilot": {
-    "fetched": 27,
+    "fetched": 30,
     "qualified": 3,
-    "runs": 10,
-    "tiered": 3
+    "runs": 11,
+    "tiered": 4
   },
   "SEARCH:supply chain decoupling": {
-    "fetched": 48,
+    "fetched": 51,
     "qualified": 0,
-    "runs": 10,
+    "runs": 11,
     "tiered": 2
   },
   "SEARCH:supply chain resilience": {
-    "fetched": 109,
+    "fetched": 119,
     "qualified": 0,
-    "runs": 11,
+    "runs": 12,
     "tiered": 0
   },
   "SEARCH:supply chain volatility": {
-    "fetched": 110,
-    "qualified": 0,
-    "runs": 11,
-    "tiered": 1
-  },
-  "SEARCH:tariff supply chain": {
     "fetched": 120,
     "qualified": 0,
     "runs": 12,
-    "tiered": 3
+    "tiered": 1
+  },
+  "SEARCH:tariff supply chain": {
+    "fetched": 130,
+    "qualified": 0,
+    "runs": 13,
+    "tiered": 5
   },
   "SEARCH:trade war supply chain": {
     "fetched": 16,
@@ -198,27 +198,27 @@
     "tiered": 0
   },
   "SEARCH:working capital inventory": {
-    "fetched": 120,
+    "fetched": 130,
     "qualified": 0,
-    "runs": 12,
+    "runs": 13,
     "tiered": 4
   },
   "Sanjay Brahmawar": {
-    "fetched": 1246,
+    "fetched": 1335,
     "qualified": 1,
-    "runs": 14,
-    "tiered": 5
+    "runs": 15,
+    "tiered": 6
   },
   "Scott Luton": {
+    "fetched": 1400,
+    "qualified": 0,
+    "runs": 14,
+    "tiered": 38
+  },
+  "Yossi Sheffi": {
     "fetched": 1300,
     "qualified": 0,
     "runs": 13,
-    "tiered": 34
-  },
-  "Yossi Sheffi": {
-    "fetched": 1200,
-    "qualified": 0,
-    "runs": 12,
     "tiered": 0
   }
 }
